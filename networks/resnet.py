@@ -109,22 +109,36 @@ class INPO(nn.Module):
         )
 
     def _preprocess_fft(self, x, scale=8):
+        """
+        :param x: 输入图像张量，形状为 (B, C, H, W)
+        """
+        import torch
+        from torch.nn import functional as F
+
         x_fft = torch.fft.fft2(x, norm="ortho")
-        x_fft = torch.fft.fftshift(x_fft, dim=[-2, -1])
-
+        x_fft = torch.fft.fftshift(x_fft, dim=[-2, -1]) 
         b, c, h, w = x_fft.shape
-        mask = torch.ones_like(x_fft, dtype=torch.bool)
-        mask[:, :, h // 2 - h // scale:h // 2 + h // scale, w // 2 - w // scale:w // 2 + w // scale] = 0
-        x_fft_high = x_fft * mask
+        mask = torch.ones_like(x_fft, dtype=torch.bool) 
+        mask[:, :, h // 2 - h // scale:h // 2 + h // scale, w // 2 - w // scale:w // 2 + w // scale] = 0  # 中心低频区域置零
+        x_fft = x_fft * mask 
 
-        x_filtered = torch.fft.ifftshift(x_fft_high, dim=[-2, -1])
+        magnitude = torch.abs(x_fft)
+        mean_val = torch.mean(magnitude, dim=(-2, -1), keepdim=True)  
+        std_val = torch.std(magnitude, dim=(-2, -1), keepdim=True)  
+        adaptive_threshold = mean_val + 0.65 * std_val  
+
+        
+        x_fft = torch.where(magnitude > adaptive_threshold, x_fft, torch.tensor(0.0, device=x.device))
+        x_filtered = torch.fft.ifftshift(x_fft, dim=[-2, -1])
         x_filtered = torch.fft.ifft2(x_filtered, norm="ortho")
-        x_filtered = torch.real(x_filtered)
+        x_filtered = torch.real(x_filtered)  
+        x_filtered = F.relu(x_filtered, inplace=True)
 
         return x_filtered
-
+    
     def forward(self, x):
-        fft = self._preprocess_fft(x)
+        fft=self._preprocess_fft(x)
+        
         return fft
 
 
