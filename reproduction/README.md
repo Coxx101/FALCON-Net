@@ -32,3 +32,7 @@ python evaluate.py
 ## 高分辨率实验
 
 参见 [高分辨率实验报告](highres/README.md)。上面的训练与评估命令仅适用于 CIFAKE。两个实验分别保存权重。Git 标签 v1.0-cifake 为基线，v2.0-highres 为配对实验。Git 不跟踪数据和权重，随包文件可直接评估。
+
+## JPEG 编码历史与分支实验
+
+第三阶段见 [实验说明](jpeg/README.md) 和 [中文报告](jpeg/JPEG-study.pdf)。Git 标签为 v3.0-jpeg。该阶段沿用 highres/160 中的双分支权重，另行训练 INP 与 LVP 单分支。全部预测和汇总在 jpeg 目录中。

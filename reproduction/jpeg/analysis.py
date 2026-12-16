@@ -41,7 +41,9 @@ def collect():
             scores[mode,a,b] = p
         for a in FIRST:
             assert np.array_equal(scores[mode,a,0],scores[mode,0,a])
-    for r in read('../highres/predictions.csv'):
+    previous=read('../highres/predictions.csv')
+    assert sum(r['test_px']=='160' for r in previous)==400
+    for r in previous:
         if r['test_px']!='160': continue
         i = next(i for i,x in enumerate(inputs) if x['source']==r['source'])
         p = scores['both',90,0 if r['quality']=='base' else int(r['quality'])][i]
@@ -89,6 +91,21 @@ def summarize():
             w,l = sum(orig & ~other),sum(~orig & other)
             contrasts.append(dict(q1=a,q2=b,vs=mode,both_only=w,single_only=l,p=paired(w,l)))
     write('comparisons.csv',contrasts)
+    # Compare each first encoding with Q90 at a fixed second-stage quality.
+    histories=[]
+    for mode,b in product(MODES,SECOND):
+        ref=(scores[mode,90,b]>=.5)==y
+        for a in (0,75,95):
+            candidate=(scores[mode,a,b]>=.5)==y
+            gains=candidate & ~ref
+            losses=ref & ~candidate
+            w,l=int(gains.sum()),int(losses.sum())
+            histories.append(dict(mode=mode,q2=b,reference_q1=90,alternative_q1=a,
+                                  gain=w,loss=l,acc_change_pp=w-l,
+                                  real_change_pp=200*(candidate[y==0].sum()-ref[y==0].sum())/len(y),
+                                  ai_change_pp=200*(candidate[y==1].sum()-ref[y==1].sum())/len(y),
+                                  p=paired(w,l)))
+    write('history_contrasts.csv',histories)
     print('Verified all 9,600 predictions, including 400 V2 decisions.')
 
 if __name__=='__main__':
