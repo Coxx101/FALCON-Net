@@ -35,9 +35,9 @@ def model(mode):
 @torch.no_grad()
 def scores(m,x):
     m.eval()
-    return torch.cat([m(b).flatten().sigmoid() for b in x.split(64)])
+    return torch.cat([m(b).flatten().sigmoid() for b in x.split(16)])
 
-def train(mode):
+def train(mode,batch=64,epochs=8):
     torch.manual_seed(42)
     m=model(mode)
     opt=torch.optim.AdamW(m.parameters(),lr=.0005)
@@ -47,11 +47,11 @@ def train(mode):
     best=-1
     with open(mode+'.csv','w') as f:
         print('epoch,train_loss,val_accuracy,seconds',file=f)
-        for epoch in range(1,9):
+        for epoch in range(1,epochs+1):
             start=time.time()
             m.train()
             total=0
-            for idx in torch.randperm(len(x)).split(64):
+            for idx in torch.randperm(len(x)).split(batch):
                 opt.zero_grad()
                 err=loss(m(x[idx]).flatten(),y[idx])
                 err.backward()
