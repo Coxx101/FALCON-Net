@@ -28,3 +28,7 @@ python evaluate.py
 [模型源码](https://github.com/humiaomiaohaha/FALCON-Net-Feature-Aggregation-of-Local-Patterns-for-AI-Generated-Image-Detection/tree/757238c106953b3e4d0165830e3942c4d6c35225) 的 networks/resnet.py 原样保存为 resnet.py。参考 Zhang 等，FALCON-Net，DOI 10.1109/TIFS.2026.3683286。另写 CPU 训练与评估入口。原代码 torch.meshgrid 可能提示未来版本需要 indexing 参数，在本次版本下不影响运行。
 
 [数据集 CIFAKE](https://www.kaggle.com/datasets/birdy654/cifake-real-and-ai-generated-synthetic-images)，Bird 与 Lotfi。真实图像来自 CIFAR-10，生成图像来自 Stable Diffusion。请遵守原数据及代码的授权要求。仅供课程研究，不能据此鉴定图像真伪。
+
+## 高分辨率实验
+
+参见 [高分辨率实验报告](highres/README.md)。上面的训练与评估命令仅适用于 CIFAKE。两个实验分别保存权重。Git 标签 v1.0-cifake 为基线，v2.0-highres 为配对实验。Git 不跟踪数据和权重，随包文件可直接评估。
