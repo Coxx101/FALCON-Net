@@ -1,0 +1,5 @@
+0 4 gain 26 loss 14 paired p 0.0806904677519924
+4 5 gain 4 loss 1 paired p 0.375
+4 6 gain 13 loss 5 paired p 0.09625244140625
+4 7 gain 18 loss 8 paired p 0.07551869750022888
+4 8 gain 18 loss 12 paired p 0.36159460805356514
