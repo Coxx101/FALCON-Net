@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FALCON-Net · JPEG 实验室</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f6f0;color:#172f32;font-family:Arial,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}main{max-width:1100px;margin:auto;padding:0 32px 64px}header,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}header{height:74px;border-bottom:1px solid #cfd6cd}header b{letter-spacing:2px;font-size:15px}header b:before{content:'◩';color:#067566;margin-right:10px}a{color:#116659;font-size:14px;text-underline-offset:4px}h1{font-size:clamp(26px,4vw,40px);letter-spacing:-1px;margin:32px 0 6px}p{font-size:14px;color:#506568;line-height:1.8;margin:6px 0 16px}button{cursor:pointer;border:0;font:inherit;color:inherit}nav{justify-content:flex-start;background:#e6ebe4;gap:2px;padding:4px;border-radius:10px;width:max-content;margin:24px 0 18px}nav button{background:transparent;padding:9px 21px;font-size:14px;border-radius:7px}nav [aria-pressed=true]{background:#153f3e;color:white}article,details{border:1px solid #dce1d9;border-radius:15px;background:white;padding:24px}article{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(235px,1fr);gap:28px}h2{font-size:18px;margin:0}section p{font-size:13px}.grid{display:grid;grid-template-columns:0.85fr repeat(8,1fr);align-items:center;gap:5px;text-align:center}.grid span{font-size:12px;color:#53686a}.grid button{height:53px;border-radius:6px;font-size:15px;font-weight:600}.grid button:hover{box-shadow:inset 0 0 0 2px #1f3235}.grid [aria-pressed=true]{outline:3px solid #cd5b24;outline-offset:0;box-shadow:inset 0 0 0 2px white}.legend{display:flex;align-items:center;justify-content:flex-end;gap:8px;font-size:12px;margin-top:15px;color:#53686a}.legend i{height:8px;width:114px;border-radius:5px;background:linear-gradient(to right,#e8f3eb,#005a51)}aside{border-left:1px solid #dae3df;padding-left:26px}#path{font-size:16px;font-weight:bold;color:#056859}.number{font-size:48px;font-weight:bold;margin:7px 0 1px}.small{color:#496362;font-size:13px}.error{margin-top:16px;font-size:14px}.bar{background:#edf1ee;height:8px;margin:8px 0 15px;border-radius:5px;overflow:hidden}.bar i{display:block;height:100%;background:#bd552c;transition:width .2s}#fnbar{background:#5962a4}#change{font-size:13px;line-height:1.7;color:#405758}#note{padding:16px 20px;background:#e6efea;border-radius:10px;margin:16px 0;line-height:1.7;font-size:14px}summary{font-weight:bold;cursor:pointer}details img{width:100%;max-width:700px;display:block;margin:auto}details{margin-bottom:14px;padding:18px 22px}footer{font-size:13px;line-height:1.8;color:#526664}footer a{margin-right:18px}
+@media(max-width:800px){article{grid-template-columns:1fr;gap:16px}aside{border:none;border-top:1px solid #dae3df;padding:18px 0 0}main{padding:0 14px 40px}article{padding:14px}.grid{gap:4px}.grid button{font-size:clamp(10px,2.8vw,15px);padding:0;height:40px}.grid span{font-size:10px}nav button{padding:9px 12px;font-size:13px}header{gap:4px}header b{font-size:13px;letter-spacing:1px}header a{font-size:12px}.number{font-size:34px}}
+</style>
+<main>
+<header><b>FALCON-NET</b><div><a href="JPEG-study.pdf" target="_blank">四页实验报告 ↗</a>　<a href="metrics.csv" download>导出数据 ↓</a></div></header>
+<h1>JPEG 压缩如何改变图像判断？</h1>
+<p>同一批 100 张 160 × 160 测试图像，真实与生成各 50 张。切换模型，点选色块查看哪一类更容易判错。</p>
+<nav id="modes"><button data-m="both">双分支</button><button data-m="inp">仅 INP 频域</button><button data-m="lvp">仅 LVP 纹理</button></nav>
+<article>
+<section><h2>不同编码路径的准确率</h2><p>纵向为初次编码，横向为再次编码。“跳过”表示本次不压缩。</p><div class="grid" id="heat"></div><div class="legend">60% <i></i> 90%</div></section>
+<aside aria-live="polite"><div id="path"></div><div class="number" id="acc"></div><div class="small" id="score"></div>
+<div class="error row">真实图误报<b id="fp"></b></div><div class="bar"><i id="fpbar"></i></div>
+<div class="error row">生成图漏检<b id="fn"></b></div><div class="bar"><i id="fnbar"></i></div><div id="change"></div></aside></article>
+<div id="note"></div>
+<details><summary>原图、INP 噪声图与 LVP 纹理图</summary><p>固定展示双分支模型的 Q90 基准样本。左侧为真实标签，生成类分数越高，模型越倾向于判为生成图。分数未经概率校准。</p><img loading="lazy" src="features.png" alt="四组原图、频域噪声和局部纹理对照"></details>
+<footer>真实源图均为 JPEG，生成源图均为 PNG。结果限于本次数据和训练，不能单独用于鉴定图片真伪。报告第 4 页列出改判样例。<br>
+<a href="FALCON-v3.zip" download>项目与权重 · 56 MB</a><a href="FALCON-v3.bundle" download>Git 历史 · v3.0</a></footer>
+</main>
+<script>
+const data=__METRICS__, $=id=>document.getElementById(id), quality=q=>q?'Q'+q:'跳过', percent=v=>Math.round(v*100)+'%';
+let mode='both', first=90, second=50;
+const get=(a,b)=>data.find(x=>x.mode===mode&&+x.q1===a&&+x.q2===b);
+function render(){
+ document.querySelectorAll('nav button').forEach(btn=>btn.setAttribute('aria-pressed',btn.dataset.m===mode));
+ const h=$('heat'), options=[0,95,90,85,80,75,70,50];
+ h.innerHTML='<span>初次↓</span>'+options.map(q=>'<span>'+quality(q)+'</span>').join('');
+ for(const a of [0,75,90,95]){
+ h.insertAdjacentHTML('beforeend','<span>'+quality(a)+'</span>');
+ for(const b of options){
+ const r=get(a,b),btn=document.createElement('button'),t=Math.max(0,Math.min(1,(+r.acc-.60)/.30));
+ btn.style.backgroundColor='rgb('+[232*(1-t),243-153*t,235-154*t].map(Math.round).join(',')+')';
+ btn.style.color=t>.58?'white':'#102c31';btn.textContent=percent(r.acc);
+ btn.setAttribute('aria-pressed',a===first&&b===second);btn.setAttribute('aria-label',quality(a)+' 到 '+quality(b)+' 准确率 '+btn.textContent);
+ btn.onclick=()=>{first=a;second=b;render();h.querySelector('[aria-pressed=true]').focus({preventScroll:true})};h.append(btn)
+ }}
+ const r=get(first,second),base=get(first,0);
+ $('path').textContent=quality(first)+' → '+quality(second);$('acc').textContent=percent(r.acc);$('score').textContent='准确率　·　AP '+Number(r.ap).toFixed(3)+'　AUC '+Number(r.auc).toFixed(3);
+ for(const k of ['fp','fn']){$(k).textContent=r[k]+' / 50　'+percent(r[k+'r']);$(k+'bar').style.width=percent(r[k+'r'])}
+ $('change').textContent=second?'与本行基准相比，'+r.gain+' 张改对，'+r.loss+' 张改错。':'本行基准，未进行第二次编码。';
+ $('note').textContent=second?'同一模型、同一批图，再次编码前后　｜　准确率 '+percent(base.acc)+' → '+percent(r.acc)+'　　误报 '+base.fp+' → '+r.fp+' 张　　漏检 '+base.fn+' → '+r.fn+' 张':'当前为本行基准。选择这一行其他色块，查看再压缩后两类错误如何变化。';
+}
+document.querySelectorAll('nav button').forEach(btn=>btn.onclick=()=>{mode=btn.dataset.m;render()});render();
+</script></html>
