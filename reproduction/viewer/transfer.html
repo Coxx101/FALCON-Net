@@ -1,0 +1,45 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FALCON-Net · 独立复核</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f6f0;color:#173438;font:15px/1.65 Arial,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}main{max-width:1000px;margin:auto;padding:0 30px 60px}header,.line,footer,nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}header{height:68px;border-bottom:1px solid #cfd6cd}header b{letter-spacing:2px}header b:before{content:'◩';color:#067566;margin-right:10px}a{color:#006456;font-size:14px;text-underline-offset:4px}h1{font-size:clamp(25px,4vw,36px);margin:30px 0 6px;line-height:1.3}p{margin:8px 0 15px;color:#506568;font-size:14px}select,button{font:inherit;font-size:14px;padding:8px 12px;border-radius:8px;color:#143b37;background:white;border:1px solid #bdd0c9;cursor:pointer}article,details{background:white;border:1px solid #dae2db;padding:22px 24px;border-radius:14px;margin:16px 0}h2{font-size:19px;margin:0}nav,footer{justify-content:flex-start;gap:8px}footer{gap:18px}nav{margin:22px 0 16px}button[aria-pressed=true]{background:#173f40;color:white}summary{cursor:pointer;font-weight:bold}.band{background:#e5eeea;border-radius:8px;padding:10px 16px;margin-top:14px;font-size:14px}small{font-size:13px;color:#546967}.cell{display:grid;grid-template-columns:1.16fr 1fr 1fr 62px;align-items:center;gap:20px;padding:12px 0;border-bottom:1px solid #edf1ed}.cell.head{color:#55706b;font-size:13px}.cell div{font-size:14px}.cell strong{text-align:right}i{background:#e8eee9;display:block;height:7px;border-radius:3px;margin-top:4px}em{height:100%;display:block;border-radius:3px}#intro{min-height:24px}b small{display:block;font-weight:400}.row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+@media(max-width:620px){main{padding:0 12px 36px}article,details{padding:13px}.cell{gap:7px;grid-template-columns:1.2fr 1fr 1fr 41px;line-height:1.4}.cell div,.cell,.cell.head{font-size:12px}nav{gap:5px}button,select{font-size:12px;padding:8px 7px}header b{font-size:13px}p,a,.band{font-size:13px}h2{font-size:17px}small{font-size:11px}.band{padding:10px}}
+</style>
+<main>
+<header><b>FALCON-NET · V5</b><a href="generators.html">跨生成器基线 ↗</a></header>
+<h1>新生成器上，检出和误报如何变化？</h1>
+<p>新版保留 512 像素区域的高频细节，在缩图前分析局部噪声与周期性，再与冻结的检测器分数融合。</p>
+<nav><button data-s="confirm_">独立复核 · 100 张</button><button data-s="">主测试 · 360 张</button><button data-s="external_">外部探索 · 74 张</button></nav>
+<article aria-live="polite">
+<div class="row"><h2 id="names"></h2><select id="condition" aria-label="预处理"><option value="recompressed">先统一编码 Q90</option><option value="original">不加预编码</option></select></div>
+<p id="intro"></p>
+<div class="cell head"><b>检测器</b><span>检出生成图 ↑</span><span>误报照片 ↓</span><strong>AUC ↑</strong></div>
+<div id="chart"></div><div class="band" id="note"></div>
+<p id="why"></p>
+<div class="row"><small>条长表示类别内占比。AUC 为排序指标，0.5 对应随机水平。</small><a id="download" download>下载本组 CSV ↓</a></div>
+</article>
+<details open><summary>这几版检测器用了哪些训练数据？</summary>
+<p>V4 用 SDXL 与 Unsplash。V5 基础版使用同样的训练图，加入原分辨率特征。混合版增加 FLUX.1、Qwen-Image 各 50 张与 DIV2K 照片 30 张。适配版再增加 FLUX.2 和 Nano Banana Pro 各 50 张，训练图均与测试图分离。</p>
+<p>V4 默认阈值为 0.5。其余版本各自在同一批 60 张校准照片上将误报控制在 6 张，之后固定阈值。切换预编码会同时改变表中所有模型的输入，原 FALCON-Net 分支始终按 160 像素 Q90 处理。</p>
+<p>独立复核前已选定适配版加预编码。其余结果用于对照。独立组生成图与照片分别来自 WebP 和 PNG，不同来源及编码历史可能影响分数。</p></details>
+<footer><a href="FALCON-v5.zip" download>下载 V5 项目与模型 ↓</a><a href="FALCON-v5.bundle" download>Git 历史 ↓</a><a href="transfer-notes.md" download>实验记录 ↓</a></footer>
+</main>
+<script>
+const data=__DATA__, get=id=>document.getElementById(id);
+const groups={'confirm_':['Z-Image-Turbo 与 Flickr2K',50,50,'两组都未参与训练和方案选择。预先选定的配置为适配版加统一预编码。'],'':['四种生成器与两组照片',200,160,'四种生成器各 50 张，真实照片来自 Unsplash 与 DIV2K。适配版训练过这些生成器的其他样本。'],'external_':['Seedream 4.5 与 Kodak',50,24,'这批样本暴露了真实照片误报问题，也用于选择后续独立复核的方案。']};
+let key='confirm_';
+const names=[['v4','V4 原版','default'],['v4','V4 校准','cal'],['v5','V5 基础版','cal'],['mixed','V5 混合版','cal'],['adapted','V5 适配版','cal']];
+function metric(x,n,col){return '<div>'+x+' / '+n+'<i><em style="background:'+col+';width:'+100*x/n+'%"></em></i></div>'}
+function render(){
+ const [title,n,m,desc]=groups[key],cond=get('condition').value;
+ get('names').textContent=title;get('intro').textContent=desc;
+ const find=(model,rule)=>data[key].find(r=>r.model===model&&r.rule===rule&&r.condition===cond&&(!r.source||r.source==='all'));
+ get('chart').innerHTML=names.map(([model,label,rule])=>{const r=find(model,rule);return '<div class="cell"><b>'+label+'</b>'+metric(r.tp,n,'#047669')+metric(r.fp,m,'#b4532b')+'<strong>'+Number(r.auc).toFixed(3)+'</strong></div>'}).join('');
+ const a=find('adapted','cal'),b=find('v4','default'),delta=(x,y)=>x-y>0?'+'+(x-y):String(x-y);
+ get('note').textContent='相同输入下，适配版相对 V4 原版　·　检出变化 '+delta(a.tp,b.tp)+' 张　·　误报变化 '+delta(a.fp,b.fp)+' 张';
+ get('why').textContent=key=='confirm_'?'旧版原流程不额外编码，检出 26 张、误报 33 张。新版选定流程检出 29 张、误报 11 张。仍有 21 张生成图漏检。':(key==''?'主测试另有同误报率的 ROC 对照，见 CSV 中的 roc10。该对照用于比较排序能力，不能作为部署时已知的阈值。':'仅有 24 张真实照片。每多误报一张，误报率就增加约 4.2 个百分点。');
+ get('download').href='v5-'+key+'summary.csv';
+ document.querySelectorAll('nav button').forEach(btn=>btn.setAttribute('aria-pressed',String(key===btn.dataset.s)));
+}
+document.querySelectorAll('nav button').forEach(btn=>btn.onclick=()=>{key=btn.dataset.s;render()});
+get('condition').onchange=render;render()
+</script></html>

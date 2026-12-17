@@ -1,0 +1,13 @@
+condition,model,rule,tp,fp,auc
+original,v4,cal,3,7,0.4516
+original,v4,default,26,33,0.4516
+original,v5,cal,30,26,0.5796
+original,native_only,cal,31,27,0.5828000000000001
+original,mixed,cal,33,9,0.8584
+original,adapted,cal,40,12,0.8880000000000001
+recompressed,v4,cal,3,7,0.4328
+recompressed,v4,default,26,30,0.4328
+recompressed,v5,cal,12,6,0.6579999999999999
+recompressed,native_only,cal,17,5,0.6828
+recompressed,mixed,cal,21,10,0.7148000000000001
+recompressed,adapted,cal,29,11,0.7616

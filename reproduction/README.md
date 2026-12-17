@@ -40,3 +40,7 @@ python evaluate.py
 ## 新生成器测试
 
 参见 [四组新生成器与 SDXL 对照](generators/README.md)，版本 v4.0-generators。
+
+## V5 检测器
+
+本轮改进、局限和复核见 [跨生成器实验](transfer/README.md)。在本目录运行 `python transfer/predict.py /path/to/image.jpg` 使用本轮独立复核选定的适配版。原有 run.py 不受影响。

@@ -18,3 +18,10 @@ def rows_for(name):
 (out/'generators.html').write_text((here/'generators.html').read_text().replace('__RESULTS__',rows_for('summary.csv')).replace('__VIEWS__',rows_for('views.csv')))
 for file in ['summary.csv','manifest.csv']:
     shutil.copy(gen/file,out/file)
+study=root/'transfer'
+def load_study(file):
+    with (study/file).open() as f:return list(csv.DictReader(f))
+result={key:load_study(key+'summary.csv') for key in ('','external_','confirm_')}
+(out/'transfer.html').write_text((here/'transfer.html').read_text().replace('__DATA__',json.dumps(result)))
+for key in result:
+    shutil.copy(study/(key+'summary.csv'),out/('v5-'+key+'summary.csv'))
