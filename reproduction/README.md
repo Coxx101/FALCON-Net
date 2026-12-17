@@ -44,3 +44,9 @@ python evaluate.py
 ## V5 检测器
 
 本轮改进、局限和复核见 [跨生成器实验](transfer/README.md)。在本目录运行 `python transfer/predict.py /path/to/image.jpg` 使用本轮独立复核选定的适配版。原有 run.py 不受影响。
+
+## 参考文献与实验对照
+
+[阅读 25 篇论文的用途说明及相关工作草稿](references/references.md) · [七页 PDF](references/references.pdf) · [BibTeX 引文](references/FALCON.bib)
+
+[1] 为复现对象，[2] 对应 CIFAKE 数据集。其余论文用于解释方法、分析局限或设计对照。代码版本与 11 项数据来源在书目末尾单列。

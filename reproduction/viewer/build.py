@@ -25,3 +25,5 @@ result={key:load_study(key+'summary.csv') for key in ('','external_','confirm_')
 (out/'transfer.html').write_text((here/'transfer.html').read_text().replace('__DATA__',json.dumps(result)))
 for key in result:
     shutil.copy(study/(key+'summary.csv'),out/('v5-'+key+'summary.csv'))
+for name in ('references.html','references.pdf','FALCON.bib','references.md'):
+    shutil.copy(root/'references'/name,out/name)
