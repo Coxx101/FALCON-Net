@@ -12,3 +12,9 @@ html=(here/'template.html').read_text()
 (out/'index.html').write_text(html.replace('__METRICS__',json.dumps(rows)))
 for p in [root/'jpeg/JPEG-study.pdf',root/'jpeg/metrics.csv',root/'highres/features.png']:
     shutil.copy(p,out/p.name)
+gen=root/'generators'
+def rows_for(name):
+    with (gen/name).open() as f:return json.dumps(list(csv.DictReader(f)))
+(out/'generators.html').write_text((here/'generators.html').read_text().replace('__RESULTS__',rows_for('summary.csv')).replace('__VIEWS__',rows_for('views.csv')))
+for file in ['summary.csv','manifest.csv']:
+    shutil.copy(gen/file,out/file)

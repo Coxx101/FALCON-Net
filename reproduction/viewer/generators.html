@@ -1,0 +1,39 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FALCON-Net · 跨生成器测试</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f6f0;color:#173438;font:15px/1.65 Arial,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}main{max-width:1024px;margin:auto;padding:0 30px 60px}header,.line,.switch,footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}header{height:74px;border-bottom:1px solid #cfd6cd}header b{letter-spacing:2px}header b:before{content:'◩';color:#067566;margin-right:10px}a{color:#006456;font-size:14px;text-underline-offset:4px}h1{font-size:clamp(26px,4vw,38px);margin:30px 0 6px;line-height:1.3}p{margin:8px 0 18px;color:#52686a;font-size:14px}.switch{margin:24px 0 16px}select{font:inherit;font-size:14px;padding:9px;border-radius:8px;color:#143b37;background:white;border:1px solid #bdd0c9;margin-left:10px}article,details{background:white;border:1px solid #dae2db;padding:24px;border-radius:14px;margin:14px 0}h2{font-size:19px;margin:0}#real{font-size:14px;color:#963c1a;font-weight:bold}.g{display:grid;grid-template-columns:145px 1fr 60px 72px 66px;gap:12px;align-items:center;padding:11px 0}.muted{font-size:12px;color:#576d6b;padding:0 0 4px}.g:not(.muted){border-top:1px solid #edf2ef}.g i{display:block;background:#eaf0ed;height:17px;border-radius:3px}.g em{display:block;background:#0b786c;height:100%;border-radius:3px}.g span,.g strong{text-align:right}.g strong{font-size:19px}#note{background:#e5eeea;border-radius:8px;padding:12px 16px;margin-top:10px;font-size:14px}summary{cursor:pointer;font-weight:bold}table{width:100%;font-size:14px;border-collapse:collapse;text-align:right}td,th{padding:7px 0;border-bottom:1px solid #e2eee9}td:first-child,th:first-child{text-align:left}footer{justify-content:flex-start;gap:20px}small{color:#586968;display:block;margin-top:13px}#legend{margin:5px 0 16px}
+@media(max-width:680px){main{padding:0 12px 36px}article,details{padding:14px}.g{grid-template-columns:96px 1fr 41px 43px 40px;gap:4px;font-size:11px}.g strong{font-size:14px}.g b{line-height:1.25}header b{font-size:13px}p,table{font-size:13px}h2{font-size:16px}header{height:60px}select{font-size:13px}.g.muted{font-size:10px}footer{gap:11px}}
+</style>
+<main>
+<header><b>FALCON-NET</b><a href="./">返回 JPEG 实验 →</a></header>
+<h1>换一个生成器，还能检出多少？</h1>
+<p>每组 50 张生成图，共用同一批 50 张真实照片。沿用在 SDXL 与真实照片上训练的检测器，判定阈值固定为 0.5。</p>
+<div class="switch">
+<label>检测器<select id="mode"><option value="both">双分支</option><option value="inp">仅 INP 频域</option><option value="lvp">仅 LVP 纹理</option></select></label>
+<label>图像处理<select id="encoding"><option value="Q90">JPEG Q90</option><option value="Q90-Q50">Q90 再压缩到 Q50</option><option value="no-extra">不额外压缩</option></select></label>
+</div>
+<article aria-live="polite"><div class="line"><h2>生成图检出率</h2><div id="real"></div></div>
+<p id="legend">灰蓝色为 SDXL 参照组，绿色为新生成器。条形越长，识别出的生成图越多。</p>
+<div class="g muted"><b>生成器</b><div></div><span>检出率</span><span>检出数</span><span>AUC</span></div>
+<div id="chart"></div><div id="note"></div>
+<small>检出率只统计生成图。ROC AUC 衡量与这批真实照片的区分能力，0.5 对应随机排序水平。</small></article>
+<details open><summary>图像裁剪会改变结果吗？</summary>
+<p>固定双分支与 Q90。对同一张 1024 像素图，分别取中心 512 像素区域或整图，再缩放至 160 像素。这里单独比较两种处理方式。</p>
+<table><thead><tr><th>生成器</th><th>中心裁剪</th><th>整图缩放</th></tr></thead><tbody id="views"></tbody></table></details>
+<details><summary>样本来源与比较限制</summary>
+<p>两代 FLUX 和 Qwen-Image 使用 GenEval2 相同的 50 条英文提示词。Nano Banana Pro 使用独立样本，版本依据上传者标注。SDXL 组来自先前的测试集，场景和原始尺寸不同。模型间的差距也可能来自画面内容、处理方式和来源。结果只适用于这批样本。</p>
+<p>数据源　<a href="https://www.kaggle.com/datasets/rhythmghai/ai-vs-real-images-dataset">SDXL 与照片</a>　<a href="https://huggingface.co/datasets?author=grspo">GenEval2 三组</a>　<a href="https://huggingface.co/datasets/ash12321/nano-banana-pro-generated-1k">Nano Banana Pro</a></p></details>
+<footer><a href="summary.csv" download>下载汇总 CSV</a><a href="manifest.csv" download>查看样本清单</a><a href="FALCON-v4.zip" download>完整项目 ↓</a><a href="FALCON-v4.bundle" download>Git 历史 ↓</a></footer>
+</main>
+<script>
+const data=__RESULTS__,views=__VIEWS__,get=id=>document.getElementById(id),pct=n=>Math.round(n*100)+'%';
+function update(){
+let d=data.filter(x=>x.detector===get('mode').value&&x.encoding===get('encoding').value);
+get('real').textContent='真实照片误报 '+d[0].fp+' / 50　'+pct(d[0].fpr);
+get('chart').innerHTML=d.map((r,i)=>'<div class="g"><b>'+r.source+'</b><i><em style="width:'+pct(r.recall)+';background:'+(i?'#08786b':'#58738b')+'"></em></i><strong>'+pct(r.recall)+'</strong><span>'+r.tp+' / 50</span><span>'+Number(r.auc).toFixed(3)+'</span></div>').join('');
+const n=d.slice(1).reduce((n,r)=>n+Number(r.tp),0);
+get('note').textContent='四组新样本合计检出 '+n+' / 200 张（'+(n/2)+'%），漏检 '+(200-n)+' 张。每组 1 张对应 2 个百分点。';
+}
+get('views').innerHTML=views.map(r=>'<tr><td>'+r.source+'</td><td>'+pct(r.crop/50)+'</td><td>'+pct(r.full/50)+'</td></tr>').join('');
+document.querySelectorAll('select').forEach(s=>s.onchange=update);update()
+</script></html>

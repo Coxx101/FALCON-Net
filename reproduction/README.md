@@ -36,3 +36,7 @@ python evaluate.py
 ## JPEG 编码历史与分支实验
 
 第三阶段见 [实验说明](jpeg/README.md) 和 [中文报告](jpeg/JPEG-study.pdf)。Git 标签为 v3.0-jpeg。该阶段沿用 highres/160 中的双分支权重，另行训练 INP 与 LVP 单分支。全部预测和汇总在 jpeg 目录中。
+
+## 新生成器测试
+
+参见 [四组新生成器与 SDXL 对照](generators/README.md)，版本 v4.0-generators。

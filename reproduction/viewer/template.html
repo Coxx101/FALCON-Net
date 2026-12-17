@@ -7,6 +7,7 @@
 </style>
 <main>
 <header><b>FALCON-NET</b><div><a href="JPEG-study.pdf" target="_blank">四页实验报告 ↗</a>　<a href="metrics.csv" download>导出数据 ↓</a></div></header>
+<a style="display:inline-block;margin-top:20px;font-weight:bold" href="generators.html">新实验 · 比较 FLUX、Qwen-Image 与 Nano Banana Pro →</a>
 <h1>JPEG 压缩如何改变图像判断？</h1>
 <p>同一批 100 张 160 × 160 测试图像，真实与生成各 50 张。切换模型，点选色块查看哪一类更容易判错。</p>
 <nav id="modes"><button data-m="both">双分支</button><button data-m="inp">仅 INP 频域</button><button data-m="lvp">仅 LVP 纹理</button></nav>
@@ -18,7 +19,7 @@
 <div id="note"></div>
 <details><summary>原图、INP 噪声图与 LVP 纹理图</summary><p>固定展示双分支模型的 Q90 基准样本。左侧为真实标签，生成类分数越高，模型越倾向于判为生成图。分数未经概率校准。</p><img loading="lazy" src="features.png" alt="四组原图、频域噪声和局部纹理对照"></details>
 <footer>真实源图均为 JPEG，生成源图均为 PNG。结果限于本次数据和训练，不能单独用于鉴定图片真伪。报告第 4 页列出改判样例。<br>
-<a href="FALCON-v3.zip" download>项目与权重 · 56 MB</a><a href="FALCON-v3.bundle" download>Git 历史 · 含展示页</a></footer>
+<a href="FALCON-v4.zip" download>项目与权重 · 含跨生成器测试</a><a href="FALCON-v4.bundle" download>Git 历史 · 含展示页</a></footer>
 </main>
 <script>
 const data=__METRICS__, $=id=>document.getElementById(id), quality=q=>q?'Q'+q:'跳过', percent=v=>Math.round(v*100)+'%';

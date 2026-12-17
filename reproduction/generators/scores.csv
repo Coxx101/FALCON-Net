@@ -1,0 +1,2701 @@
+detector,encoding,source,file,truth,score,prediction
+both,Q90,Real,real_dataset/animals/animals_49.jpg,0,0.8290432691574097,1
+both,Q90,Real,real_dataset/animals/animals_54.jpg,0,0.9994269609451294,1
+both,Q90,Real,real_dataset/animals/animals_45.jpg,0,0.2533152997493744,0
+both,Q90,Real,real_dataset/animals/animals_112.jpg,0,0.12113109976053238,0
+both,Q90,Real,real_dataset/animals/animals_3.jpg,0,0.49061042070388794,0
+both,Q90,Real,real_dataset/animals/animals_4.jpg,0,0.5121818780899048,1
+both,Q90,Real,real_dataset/animals/animals_2.jpg,0,0.47433722019195557,0
+both,Q90,Real,real_dataset/animals/animals_28.jpg,0,0.7385554909706116,1
+both,Q90,Real,real_dataset/animals/animals_135.jpg,0,0.17918211221694946,0
+both,Q90,Real,real_dataset/animals/animals_24.jpg,0,0.06864678114652634,0
+both,Q90,SDXL,Ai_generated_dataset/animals/image-31.png,1,0.9983789920806885,1
+both,Q90,SDXL,Ai_generated_dataset/animals/image-19.png,1,0.5598734617233276,1
+both,Q90,SDXL,Ai_generated_dataset/animals/image-21.png,1,0.9999969005584717,1
+both,Q90,SDXL,Ai_generated_dataset/animals/image-49.png,1,0.9988447427749634,1
+both,Q90,SDXL,Ai_generated_dataset/animals/image-28.png,1,0.12347550690174103,0
+both,Q90,SDXL,Ai_generated_dataset/animals/image-47.png,1,0.9923810362815857,1
+both,Q90,SDXL,Ai_generated_dataset/animals/image-16.png,1,0.9952641725540161,1
+both,Q90,SDXL,Ai_generated_dataset/animals/image-50.png,1,0.047393549233675,0
+both,Q90,SDXL,Ai_generated_dataset/animals/image-20.png,1,0.9999983310699463,1
+both,Q90,SDXL,Ai_generated_dataset/animals/image-4.png,1,0.9998905658721924,1
+both,Q90,Real,real_dataset/city/city_127.jpg,0,0.008173200301826,0
+both,Q90,Real,real_dataset/city/city_30.jpg,0,0.09045547991991043,0
+both,Q90,Real,real_dataset/city/city_5.jpg,0,0.5721537470817566,1
+both,Q90,Real,real_dataset/city/city_133.jpg,0,0.15600092709064484,0
+both,Q90,Real,real_dataset/city/city_135.jpg,0,0.5603062510490417,1
+both,Q90,Real,real_dataset/city/city_116.jpg,0,0.8887938857078552,1
+both,Q90,Real,real_dataset/city/city_62.jpg,0,0.758822500705719,1
+both,Q90,Real,real_dataset/city/city_129.jpg,0,0.02862447500228882,0
+both,Q90,Real,real_dataset/city/city_131.jpg,0,0.3693423867225647,0
+both,Q90,Real,real_dataset/city/city_100.jpg,0,0.8850280046463013,1
+both,Q90,SDXL,Ai_generated_dataset/city/image-31.png,1,0.9998552799224854,1
+both,Q90,SDXL,Ai_generated_dataset/city/image-24.png,1,0.9998238682746887,1
+both,Q90,SDXL,Ai_generated_dataset/city/image-50.png,1,0.9869857430458069,1
+both,Q90,SDXL,Ai_generated_dataset/city/image-30.png,1,0.9955613613128662,1
+both,Q90,SDXL,Ai_generated_dataset/city/image-18.png,1,0.999700665473938,1
+both,Q90,SDXL,Ai_generated_dataset/city/image-25.png,1,0.9991005659103394,1
+both,Q90,SDXL,Ai_generated_dataset/city/image-4.png,1,0.999895453453064,1
+both,Q90,SDXL,Ai_generated_dataset/city/image-22.png,1,0.997755229473114,1
+both,Q90,SDXL,Ai_generated_dataset/city/image-41.png,1,0.9986132383346558,1
+both,Q90,SDXL,Ai_generated_dataset/city/image-14.png,1,0.9954982995986938,1
+both,Q90,Real,real_dataset/food/food_15.jpg,0,0.0411607064306736,0
+both,Q90,Real,real_dataset/food/food_67.jpg,0,0.5697749257087708,1
+both,Q90,Real,real_dataset/food/food_149.jpg,0,0.42517372965812683,0
+both,Q90,Real,real_dataset/food/food_8.jpg,0,0.48886290192604065,0
+both,Q90,Real,real_dataset/food/food_117.jpg,0,0.48518332839012146,0
+both,Q90,Real,real_dataset/food/food_23.jpg,0,0.5368199348449707,1
+both,Q90,Real,real_dataset/food/food_142.jpg,0,0.8595247864723206,1
+both,Q90,Real,real_dataset/food/food_119.jpg,0,0.991496741771698,1
+both,Q90,Real,real_dataset/food/food_79.jpg,0,0.02108035795390606,0
+both,Q90,Real,real_dataset/food/food_29.jpg,0,0.27341338992118835,0
+both,Q90,SDXL,Ai_generated_dataset/food/image-11.png,1,0.9999914169311523,1
+both,Q90,SDXL,Ai_generated_dataset/food/image-19.png,1,0.9999895095825195,1
+both,Q90,SDXL,Ai_generated_dataset/food/image-21.png,1,0.40928271412849426,0
+both,Q90,SDXL,Ai_generated_dataset/food/image-23.png,1,0.9916014075279236,1
+both,Q90,SDXL,Ai_generated_dataset/food/image-28.png,1,0.9540148973464966,1
+both,Q90,SDXL,Ai_generated_dataset/food/image-24.png,1,0.9798014163970947,1
+both,Q90,SDXL,Ai_generated_dataset/food/image-9.png,1,0.9999113082885742,1
+both,Q90,SDXL,Ai_generated_dataset/food/image-3.png,1,0.9950932264328003,1
+both,Q90,SDXL,Ai_generated_dataset/food/image-46.png,1,0.9999533891677856,1
+both,Q90,SDXL,Ai_generated_dataset/food/image-47.png,1,0.9999991655349731,1
+both,Q90,Real,real_dataset/nature/nature_106.jpg,0,0.6422052383422852,1
+both,Q90,Real,real_dataset/nature/nature_133.jpg,0,0.013614487834274769,0
+both,Q90,Real,real_dataset/nature/nature_109.jpg,0,0.34326598048210144,0
+both,Q90,Real,real_dataset/nature/nature_111.jpg,0,0.674954891204834,1
+both,Q90,Real,real_dataset/nature/nature_39.jpg,0,0.1957576423883438,0
+both,Q90,Real,real_dataset/nature/nature_57.jpg,0,0.9949280023574829,1
+both,Q90,Real,real_dataset/nature/nature_38.jpg,0,0.7693974375724792,1
+both,Q90,Real,real_dataset/nature/nature_101.jpg,0,0.03795013949275017,0
+both,Q90,Real,real_dataset/nature/nature_21.jpg,0,0.07154162973165512,0
+both,Q90,Real,real_dataset/nature/nature_110.jpg,0,0.16789230704307556,0
+both,Q90,SDXL,Ai_generated_dataset/nature/image-6.png,1,0.5848680734634399,1
+both,Q90,SDXL,Ai_generated_dataset/nature/image-8.png,1,0.6849362850189209,1
+both,Q90,SDXL,Ai_generated_dataset/nature/image-16.png,1,0.30935049057006836,0
+both,Q90,SDXL,Ai_generated_dataset/nature/image-39.png,1,0.8076999187469482,1
+both,Q90,SDXL,Ai_generated_dataset/nature/image-34.png,1,0.9986893534660339,1
+both,Q90,SDXL,Ai_generated_dataset/nature/image-10.png,1,0.31147152185440063,0
+both,Q90,SDXL,Ai_generated_dataset/nature/image-3.png,1,0.4360005557537079,0
+both,Q90,SDXL,Ai_generated_dataset/nature/image-48.png,1,0.9996761083602905,1
+both,Q90,SDXL,Ai_generated_dataset/nature/image-4.png,1,0.4260331392288208,0
+both,Q90,SDXL,Ai_generated_dataset/nature/image-14.png,1,0.9586583971977234,1
+both,Q90,Real,real_dataset/people/people_43.jpg,0,0.15764927864074707,0
+both,Q90,Real,real_dataset/people/people_128.jpg,0,0.4107932150363922,0
+both,Q90,Real,real_dataset/people/people_110.jpg,0,0.032850369811058044,0
+both,Q90,Real,real_dataset/people/people_121.jpg,0,0.012658505700528622,0
+both,Q90,Real,real_dataset/people/people_53.jpg,0,0.006148255430161953,0
+both,Q90,Real,real_dataset/people/people_24.jpg,0,0.900007963180542,1
+both,Q90,Real,real_dataset/people/people_57.jpg,0,0.8361501693725586,1
+both,Q90,Real,real_dataset/people/people_99.jpg,0,0.2009793072938919,0
+both,Q90,Real,real_dataset/people/people_115.jpg,0,0.9937346577644348,1
+both,Q90,Real,real_dataset/people/people_143.jpg,0,0.13430827856063843,0
+both,Q90,SDXL,Ai_generated_dataset/people/image-2.png,1,0.9759823083877563,1
+both,Q90,SDXL,Ai_generated_dataset/people/image-13.png,1,0.7252197861671448,1
+both,Q90,SDXL,Ai_generated_dataset/people/image-14.png,1,0.9997854828834534,1
+both,Q90,SDXL,Ai_generated_dataset/people/image-9.png,1,0.9759188294410706,1
+both,Q90,SDXL,Ai_generated_dataset/people/image-26.png,1,0.735098123550415,1
+both,Q90,SDXL,Ai_generated_dataset/people/image-19.png,1,0.999488115310669,1
+both,Q90,SDXL,Ai_generated_dataset/people/image-23.png,1,0.7543158531188965,1
+both,Q90,SDXL,Ai_generated_dataset/people/image-41.png,1,0.8757306337356567,1
+both,Q90,SDXL,Ai_generated_dataset/people/image-17.png,1,0.9993957281112671,1
+both,Q90,SDXL,Ai_generated_dataset/people/image-35.png,1,0.9203194975852966,1
+both,Q90,FLUX.1-dev,images/000654.png,1,0.9944731593132019,1
+both,Q90,FLUX.1-dev,images/000114.png,1,0.7903262376785278,1
+both,Q90,FLUX.1-dev,images/000025.png,1,0.7973981499671936,1
+both,Q90,FLUX.1-dev,images/000759.png,1,0.7977234125137329,1
+both,Q90,FLUX.1-dev,images/000281.png,1,0.9995391368865967,1
+both,Q90,FLUX.1-dev,images/000250.png,1,0.999234676361084,1
+both,Q90,FLUX.1-dev,images/000228.png,1,0.9570878744125366,1
+both,Q90,FLUX.1-dev,images/000142.png,1,0.4280794560909271,0
+both,Q90,FLUX.1-dev,images/000754.png,1,0.8414589762687683,1
+both,Q90,FLUX.1-dev,images/000104.png,1,0.2831447124481201,0
+both,Q90,FLUX.1-dev,images/000692.png,1,0.9911463856697083,1
+both,Q90,FLUX.1-dev,images/000758.png,1,0.9712346196174622,1
+both,Q90,FLUX.1-dev,images/000558.png,1,0.9875115156173706,1
+both,Q90,FLUX.1-dev,images/000089.png,1,0.45328155159950256,0
+both,Q90,FLUX.1-dev,images/000604.png,1,0.8870165944099426,1
+both,Q90,FLUX.1-dev,images/000432.png,1,0.04951988160610199,0
+both,Q90,FLUX.1-dev,images/000032.png,1,0.9606526494026184,1
+both,Q90,FLUX.1-dev,images/000030.png,1,0.4509744346141815,0
+both,Q90,FLUX.1-dev,images/000095.png,1,0.6386134624481201,1
+both,Q90,FLUX.1-dev,images/000223.png,1,0.771496057510376,1
+both,Q90,FLUX.1-dev,images/000238.png,1,0.22030937671661377,0
+both,Q90,FLUX.1-dev,images/000517.png,1,0.975699782371521,1
+both,Q90,FLUX.1-dev,images/000616.png,1,0.5776143670082092,1
+both,Q90,FLUX.1-dev,images/000027.png,1,0.4472537338733673,0
+both,Q90,FLUX.1-dev,images/000574.png,1,0.9842756986618042,1
+both,Q90,FLUX.1-dev,images/000203.png,1,0.9503431916236877,1
+both,Q90,FLUX.1-dev,images/000733.png,1,0.006701346021145582,0
+both,Q90,FLUX.1-dev,images/000665.png,1,0.8491714596748352,1
+both,Q90,FLUX.1-dev,images/000718.png,1,0.878514289855957,1
+both,Q90,FLUX.1-dev,images/000429.png,1,0.9775616526603699,1
+both,Q90,FLUX.1-dev,images/000225.png,1,0.3291373550891876,0
+both,Q90,FLUX.1-dev,images/000459.png,1,0.7678001523017883,1
+both,Q90,FLUX.1-dev,images/000603.png,1,0.9370079040527344,1
+both,Q90,FLUX.1-dev,images/000284.png,1,0.9450293779373169,1
+both,Q90,FLUX.1-dev,images/000006.png,1,0.8036842346191406,1
+both,Q90,FLUX.1-dev,images/000777.png,1,0.9925417900085449,1
+both,Q90,FLUX.1-dev,images/000163.png,1,0.9532836079597473,1
+both,Q90,FLUX.1-dev,images/000714.png,1,0.9975233674049377,1
+both,Q90,FLUX.1-dev,images/000348.png,1,0.4227222204208374,0
+both,Q90,FLUX.1-dev,images/000159.png,1,0.9553483128547668,1
+both,Q90,FLUX.1-dev,images/000220.png,1,0.9669100642204285,1
+both,Q90,FLUX.1-dev,images/000781.png,1,0.27595773339271545,0
+both,Q90,FLUX.1-dev,images/000344.png,1,0.2606792151927948,0
+both,Q90,FLUX.1-dev,images/000094.png,1,0.8357712030410767,1
+both,Q90,FLUX.1-dev,images/000389.png,1,0.027844125404953957,0
+both,Q90,FLUX.1-dev,images/000099.png,1,0.9775581359863281,1
+both,Q90,FLUX.1-dev,images/000367.png,1,0.9677573442459106,1
+both,Q90,FLUX.1-dev,images/000352.png,1,0.9926031231880188,1
+both,Q90,FLUX.1-dev,images/000618.png,1,0.45731762051582336,0
+both,Q90,FLUX.1-dev,images/000270.png,1,0.2071424424648285,0
+both,Q90,FLUX.2-dev,images/000654.png,1,0.29541727900505066,0
+both,Q90,FLUX.2-dev,images/000114.png,1,0.23279893398284912,0
+both,Q90,FLUX.2-dev,images/000025.png,1,0.4586888551712036,0
+both,Q90,FLUX.2-dev,images/000759.png,1,0.9260818958282471,1
+both,Q90,FLUX.2-dev,images/000281.png,1,0.989384114742279,1
+both,Q90,FLUX.2-dev,images/000250.png,1,0.3358306586742401,0
+both,Q90,FLUX.2-dev,images/000228.png,1,0.35239431262016296,0
+both,Q90,FLUX.2-dev,images/000142.png,1,0.054468605667352676,0
+both,Q90,FLUX.2-dev,images/000754.png,1,0.9828038215637207,1
+both,Q90,FLUX.2-dev,images/000104.png,1,0.8023366928100586,1
+both,Q90,FLUX.2-dev,images/000692.png,1,0.7602021098136902,1
+both,Q90,FLUX.2-dev,images/000758.png,1,0.9903159737586975,1
+both,Q90,FLUX.2-dev,images/000558.png,1,0.5456244945526123,1
+both,Q90,FLUX.2-dev,images/000089.png,1,0.19190815091133118,0
+both,Q90,FLUX.2-dev,images/000604.png,1,0.7690883278846741,1
+both,Q90,FLUX.2-dev,images/000432.png,1,0.7882429957389832,1
+both,Q90,FLUX.2-dev,images/000032.png,1,0.9110190868377686,1
+both,Q90,FLUX.2-dev,images/000030.png,1,0.2652228772640228,0
+both,Q90,FLUX.2-dev,images/000095.png,1,0.23777979612350464,0
+both,Q90,FLUX.2-dev,images/000223.png,1,0.2808326780796051,0
+both,Q90,FLUX.2-dev,images/000238.png,1,0.9963787198066711,1
+both,Q90,FLUX.2-dev,images/000517.png,1,0.04316611960530281,0
+both,Q90,FLUX.2-dev,images/000616.png,1,0.875272274017334,1
+both,Q90,FLUX.2-dev,images/000027.png,1,0.39733365178108215,0
+both,Q90,FLUX.2-dev,images/000574.png,1,0.9594289660453796,1
+both,Q90,FLUX.2-dev,images/000203.png,1,0.9862799644470215,1
+both,Q90,FLUX.2-dev,images/000733.png,1,0.38286006450653076,0
+both,Q90,FLUX.2-dev,images/000665.png,1,0.236763596534729,0
+both,Q90,FLUX.2-dev,images/000718.png,1,0.5333457589149475,1
+both,Q90,FLUX.2-dev,images/000429.png,1,0.06559864431619644,0
+both,Q90,FLUX.2-dev,images/000225.png,1,0.10356252640485764,0
+both,Q90,FLUX.2-dev,images/000459.png,1,0.5736091732978821,1
+both,Q90,FLUX.2-dev,images/000603.png,1,0.8769206404685974,1
+both,Q90,FLUX.2-dev,images/000284.png,1,0.7593409419059753,1
+both,Q90,FLUX.2-dev,images/000006.png,1,0.010594388470053673,0
+both,Q90,FLUX.2-dev,images/000777.png,1,0.07384130358695984,0
+both,Q90,FLUX.2-dev,images/000163.png,1,0.24546416103839874,0
+both,Q90,FLUX.2-dev,images/000714.png,1,0.890168309211731,1
+both,Q90,FLUX.2-dev,images/000348.png,1,0.9410750269889832,1
+both,Q90,FLUX.2-dev,images/000159.png,1,0.2624686360359192,0
+both,Q90,FLUX.2-dev,images/000220.png,1,0.5791181325912476,1
+both,Q90,FLUX.2-dev,images/000781.png,1,0.20244508981704712,0
+both,Q90,FLUX.2-dev,images/000344.png,1,0.18349997699260712,0
+both,Q90,FLUX.2-dev,images/000094.png,1,0.10873148590326309,0
+both,Q90,FLUX.2-dev,images/000389.png,1,0.4047553539276123,0
+both,Q90,FLUX.2-dev,images/000099.png,1,0.0330047681927681,0
+both,Q90,FLUX.2-dev,images/000367.png,1,0.3073742687702179,0
+both,Q90,FLUX.2-dev,images/000352.png,1,0.8962234258651733,1
+both,Q90,FLUX.2-dev,images/000618.png,1,0.11449146270751953,0
+both,Q90,FLUX.2-dev,images/000270.png,1,0.39778652787208557,0
+both,Q90,Qwen-Image,images/000654.png,1,0.9706125259399414,1
+both,Q90,Qwen-Image,images/000114.png,1,0.7358587980270386,1
+both,Q90,Qwen-Image,images/000025.png,1,0.13901208341121674,0
+both,Q90,Qwen-Image,images/000759.png,1,0.5461421608924866,1
+both,Q90,Qwen-Image,images/000281.png,1,0.9960534572601318,1
+both,Q90,Qwen-Image,images/000250.png,1,0.9772968292236328,1
+both,Q90,Qwen-Image,images/000228.png,1,0.6614227890968323,1
+both,Q90,Qwen-Image,images/000142.png,1,0.07103953510522842,0
+both,Q90,Qwen-Image,images/000754.png,1,0.9983331561088562,1
+both,Q90,Qwen-Image,images/000104.png,1,0.19696827232837677,0
+both,Q90,Qwen-Image,images/000692.png,1,0.9967142343521118,1
+both,Q90,Qwen-Image,images/000758.png,1,0.9976478219032288,1
+both,Q90,Qwen-Image,images/000558.png,1,0.7178046703338623,1
+both,Q90,Qwen-Image,images/000089.png,1,0.7509812712669373,1
+both,Q90,Qwen-Image,images/000604.png,1,0.8644582033157349,1
+both,Q90,Qwen-Image,images/000432.png,1,0.9687767624855042,1
+both,Q90,Qwen-Image,images/000032.png,1,0.6710692048072815,1
+both,Q90,Qwen-Image,images/000030.png,1,0.337160587310791,0
+both,Q90,Qwen-Image,images/000095.png,1,0.8856744766235352,1
+both,Q90,Qwen-Image,images/000223.png,1,0.9462996125221252,1
+both,Q90,Qwen-Image,images/000238.png,1,0.2451208531856537,0
+both,Q90,Qwen-Image,images/000517.png,1,0.3442128598690033,0
+both,Q90,Qwen-Image,images/000616.png,1,0.08607117086648941,0
+both,Q90,Qwen-Image,images/000027.png,1,0.18380822241306305,0
+both,Q90,Qwen-Image,images/000574.png,1,0.912516176700592,1
+both,Q90,Qwen-Image,images/000203.png,1,0.09653030335903168,0
+both,Q90,Qwen-Image,images/000733.png,1,0.738235354423523,1
+both,Q90,Qwen-Image,images/000665.png,1,0.7722320556640625,1
+both,Q90,Qwen-Image,images/000718.png,1,0.9965181350708008,1
+both,Q90,Qwen-Image,images/000429.png,1,0.6142362356185913,1
+both,Q90,Qwen-Image,images/000225.png,1,0.1927024871110916,0
+both,Q90,Qwen-Image,images/000459.png,1,0.044401537626981735,0
+both,Q90,Qwen-Image,images/000603.png,1,0.9061700105667114,1
+both,Q90,Qwen-Image,images/000284.png,1,0.2287673056125641,0
+both,Q90,Qwen-Image,images/000006.png,1,0.5515162348747253,1
+both,Q90,Qwen-Image,images/000777.png,1,0.6097898483276367,1
+both,Q90,Qwen-Image,images/000163.png,1,0.4983149468898773,0
+both,Q90,Qwen-Image,images/000714.png,1,0.9927011728286743,1
+both,Q90,Qwen-Image,images/000348.png,1,0.9648305177688599,1
+both,Q90,Qwen-Image,images/000159.png,1,0.40037113428115845,0
+both,Q90,Qwen-Image,images/000220.png,1,0.05833084136247635,0
+both,Q90,Qwen-Image,images/000781.png,1,0.6833789944648743,1
+both,Q90,Qwen-Image,images/000344.png,1,0.8927229642868042,1
+both,Q90,Qwen-Image,images/000094.png,1,0.012578296475112438,0
+both,Q90,Qwen-Image,images/000389.png,1,0.273449182510376,0
+both,Q90,Qwen-Image,images/000099.png,1,0.14813993871212006,0
+both,Q90,Qwen-Image,images/000367.png,1,0.5194886326789856,1
+both,Q90,Qwen-Image,images/000352.png,1,0.9367489218711853,1
+both,Q90,Qwen-Image,images/000618.png,1,0.8956870436668396,1
+both,Q90,Qwen-Image,images/000270.png,1,0.8798449635505676,1
+both,Q90,Nano Banana Pro,image_0164.png,1,0.8284880518913269,1
+both,Q90,Nano Banana Pro,image_0029.png,1,0.5760610699653625,1
+both,Q90,Nano Banana Pro,image_0007.png,1,0.02054641954600811,0
+both,Q90,Nano Banana Pro,image_0190.png,1,0.29841524362564087,0
+both,Q90,Nano Banana Pro,image_0071.png,1,0.3563486337661743,0
+both,Q90,Nano Banana Pro,image_0063.png,1,0.8202394247055054,1
+both,Q90,Nano Banana Pro,image_0058.png,1,0.6566839218139648,1
+both,Q90,Nano Banana Pro,image_0036.png,1,0.500077486038208,1
+both,Q90,Nano Banana Pro,image_0189.png,1,0.760986864566803,1
+both,Q90,Nano Banana Pro,image_0027.png,1,0.7342191338539124,1
+both,Q90,Nano Banana Pro,image_0174.png,1,0.47907665371894836,0
+both,Q90,Nano Banana Pro,image_0140.png,1,0.14157156646251678,0
+both,Q90,Nano Banana Pro,image_0023.png,1,0.3441953659057617,0
+both,Q90,Nano Banana Pro,image_0152.png,1,0.2953905761241913,0
+both,Q90,Nano Banana Pro,image_0109.png,1,0.34605470299720764,0
+both,Q90,Nano Banana Pro,image_0009.png,1,0.002386143198236823,0
+both,Q90,Nano Banana Pro,image_0008.png,1,0.9714184403419495,1
+both,Q90,Nano Banana Pro,image_0024.png,1,0.9873330593109131,1
+both,Q90,Nano Banana Pro,image_0056.png,1,0.39170315861701965,0
+both,Q90,Nano Banana Pro,image_0060.png,1,0.6507235765457153,1
+both,Q90,Nano Banana Pro,image_0130.png,1,0.9945093989372253,1
+both,Q90,Nano Banana Pro,image_0155.png,1,0.4465234875679016,0
+both,Q90,Nano Banana Pro,image_0198.png,1,0.23214977979660034,0
+both,Q90,Nano Banana Pro,image_0144.png,1,0.8525299429893494,1
+both,Q90,Nano Banana Pro,image_0051.png,1,0.8301135897636414,1
+both,Q90,Nano Banana Pro,image_0167.png,1,0.5593050122261047,1
+both,Q90,Nano Banana Pro,image_0192.png,1,0.04171336814761162,0
+both,Q90,Nano Banana Pro,image_0108.png,1,0.5689772367477417,1
+both,Q90,Nano Banana Pro,image_0057.png,1,0.7502413392066956,1
+both,Q90,Nano Banana Pro,image_0115.png,1,0.8907459378242493,1
+both,Q90,Nano Banana Pro,image_0151.png,1,0.12110205739736557,0
+both,Q90,Nano Banana Pro,image_0072.png,1,0.1587093323469162,0
+both,Q90,Nano Banana Pro,image_0002.png,1,0.8183992505073547,1
+both,Q90,Nano Banana Pro,image_0041.png,1,0.8696750402450562,1
+both,Q90,Nano Banana Pro,image_0186.png,1,0.09873057901859283,0
+both,Q90,Nano Banana Pro,image_0088.png,1,0.9520338177680969,1
+both,Q90,Nano Banana Pro,image_0169.png,1,0.8768742680549622,1
+both,Q90,Nano Banana Pro,image_0040.png,1,0.9447328448295593,1
+both,Q90,Nano Banana Pro,image_0182.png,1,0.6608864068984985,1
+both,Q90,Nano Banana Pro,image_0087.png,1,0.022774193435907364,0
+both,Q90,Nano Banana Pro,image_0191.png,1,0.8975912928581238,1
+both,Q90,Nano Banana Pro,image_0183.png,1,0.7907483577728271,1
+both,Q90,Nano Banana Pro,image_0098.png,1,0.3823305666446686,0
+both,Q90,Nano Banana Pro,image_0025.png,1,0.14085645973682404,0
+both,Q90,Nano Banana Pro,image_0092.png,1,0.7059340476989746,1
+both,Q90,Nano Banana Pro,image_0089.png,1,0.5095753073692322,1
+both,Q90,Nano Banana Pro,image_0068.png,1,0.5085287690162659,1
+both,Q90,Nano Banana Pro,image_0012.png,1,0.2668578028678894,0
+both,Q90,Nano Banana Pro,image_0118.png,1,0.17032462358474731,0
+both,Q90,Nano Banana Pro,image_0138.png,1,0.9452875852584839,1
+both,Q90-Q50,Real,real_dataset/animals/animals_49.jpg,0,0.03685326501727104,0
+both,Q90-Q50,Real,real_dataset/animals/animals_54.jpg,0,0.687383234500885,1
+both,Q90-Q50,Real,real_dataset/animals/animals_45.jpg,0,0.0011038844240829349,0
+both,Q90-Q50,Real,real_dataset/animals/animals_112.jpg,0,0.009517193771898746,0
+both,Q90-Q50,Real,real_dataset/animals/animals_3.jpg,0,0.05243255943059921,0
+both,Q90-Q50,Real,real_dataset/animals/animals_4.jpg,0,0.00828507635742426,0
+both,Q90-Q50,Real,real_dataset/animals/animals_2.jpg,0,0.002144333440810442,0
+both,Q90-Q50,Real,real_dataset/animals/animals_28.jpg,0,0.03188974782824516,0
+both,Q90-Q50,Real,real_dataset/animals/animals_135.jpg,0,0.07522354274988174,0
+both,Q90-Q50,Real,real_dataset/animals/animals_24.jpg,0,0.005585675127804279,0
+both,Q90-Q50,SDXL,Ai_generated_dataset/animals/image-31.png,1,0.9223452210426331,1
+both,Q90-Q50,SDXL,Ai_generated_dataset/animals/image-19.png,1,0.24199730157852173,0
+both,Q90-Q50,SDXL,Ai_generated_dataset/animals/image-21.png,1,0.9998875856399536,1
+both,Q90-Q50,SDXL,Ai_generated_dataset/animals/image-49.png,1,0.9098740220069885,1
+both,Q90-Q50,SDXL,Ai_generated_dataset/animals/image-28.png,1,0.08269660174846649,0
+both,Q90-Q50,SDXL,Ai_generated_dataset/animals/image-47.png,1,0.8559439778327942,1
+both,Q90-Q50,SDXL,Ai_generated_dataset/animals/image-16.png,1,0.9620442986488342,1
+both,Q90-Q50,SDXL,Ai_generated_dataset/animals/image-50.png,1,0.030486883595585823,0
+both,Q90-Q50,SDXL,Ai_generated_dataset/animals/image-20.png,1,0.9999680519104004,1
+both,Q90-Q50,SDXL,Ai_generated_dataset/animals/image-4.png,1,0.9968306422233582,1
+both,Q90-Q50,Real,real_dataset/city/city_127.jpg,0,0.0067885941825807095,0
+both,Q90-Q50,Real,real_dataset/city/city_30.jpg,0,0.010630878619849682,0
+both,Q90-Q50,Real,real_dataset/city/city_5.jpg,0,0.19585037231445312,0
+both,Q90-Q50,Real,real_dataset/city/city_133.jpg,0,0.028623392805457115,0
+both,Q90-Q50,Real,real_dataset/city/city_135.jpg,0,0.10190608352422714,0
+both,Q90-Q50,Real,real_dataset/city/city_116.jpg,0,0.4373410940170288,0
+both,Q90-Q50,Real,real_dataset/city/city_62.jpg,0,0.11359385401010513,0
+both,Q90-Q50,Real,real_dataset/city/city_129.jpg,0,0.004343091044574976,0
+both,Q90-Q50,Real,real_dataset/city/city_131.jpg,0,0.040437083691358566,0
+both,Q90-Q50,Real,real_dataset/city/city_100.jpg,0,0.01573988050222397,0
+both,Q90-Q50,SDXL,Ai_generated_dataset/city/image-31.png,1,0.9997225403785706,1
+both,Q90-Q50,SDXL,Ai_generated_dataset/city/image-24.png,1,0.9985313415527344,1
+both,Q90-Q50,SDXL,Ai_generated_dataset/city/image-50.png,1,0.9941615462303162,1
+both,Q90-Q50,SDXL,Ai_generated_dataset/city/image-30.png,1,0.9943759441375732,1
+both,Q90-Q50,SDXL,Ai_generated_dataset/city/image-18.png,1,0.9984734654426575,1
+both,Q90-Q50,SDXL,Ai_generated_dataset/city/image-25.png,1,0.9991962313652039,1
+both,Q90-Q50,SDXL,Ai_generated_dataset/city/image-4.png,1,0.9998383522033691,1
+both,Q90-Q50,SDXL,Ai_generated_dataset/city/image-22.png,1,0.9860864877700806,1
+both,Q90-Q50,SDXL,Ai_generated_dataset/city/image-41.png,1,0.9926120638847351,1
+both,Q90-Q50,SDXL,Ai_generated_dataset/city/image-14.png,1,0.9992239475250244,1
+both,Q90-Q50,Real,real_dataset/food/food_15.jpg,0,0.016626480966806412,0
+both,Q90-Q50,Real,real_dataset/food/food_67.jpg,0,0.018528351560235023,0
+both,Q90-Q50,Real,real_dataset/food/food_149.jpg,0,0.060848116874694824,0
+both,Q90-Q50,Real,real_dataset/food/food_8.jpg,0,0.4663287103176117,0
+both,Q90-Q50,Real,real_dataset/food/food_117.jpg,0,0.0095440074801445,0
+both,Q90-Q50,Real,real_dataset/food/food_23.jpg,0,0.011926170438528061,0
+both,Q90-Q50,Real,real_dataset/food/food_142.jpg,0,0.2279421091079712,0
+both,Q90-Q50,Real,real_dataset/food/food_119.jpg,0,0.3687438368797302,0
+both,Q90-Q50,Real,real_dataset/food/food_79.jpg,0,0.0002631279348861426,0
+both,Q90-Q50,Real,real_dataset/food/food_29.jpg,0,0.009154337458312511,0
+both,Q90-Q50,SDXL,Ai_generated_dataset/food/image-11.png,1,0.9996570348739624,1
+both,Q90-Q50,SDXL,Ai_generated_dataset/food/image-19.png,1,0.9999628067016602,1
+both,Q90-Q50,SDXL,Ai_generated_dataset/food/image-21.png,1,0.12328951805830002,0
+both,Q90-Q50,SDXL,Ai_generated_dataset/food/image-23.png,1,0.9735628366470337,1
+both,Q90-Q50,SDXL,Ai_generated_dataset/food/image-28.png,1,0.8800690770149231,1
+both,Q90-Q50,SDXL,Ai_generated_dataset/food/image-24.png,1,0.9029031991958618,1
+both,Q90-Q50,SDXL,Ai_generated_dataset/food/image-9.png,1,0.999643087387085,1
+both,Q90-Q50,SDXL,Ai_generated_dataset/food/image-3.png,1,0.9839470386505127,1
+both,Q90-Q50,SDXL,Ai_generated_dataset/food/image-46.png,1,0.9993811845779419,1
+both,Q90-Q50,SDXL,Ai_generated_dataset/food/image-47.png,1,0.9999974966049194,1
+both,Q90-Q50,Real,real_dataset/nature/nature_106.jpg,0,0.13361407816410065,0
+both,Q90-Q50,Real,real_dataset/nature/nature_133.jpg,0,0.004643467720597982,0
+both,Q90-Q50,Real,real_dataset/nature/nature_109.jpg,0,0.16190175712108612,0
+both,Q90-Q50,Real,real_dataset/nature/nature_111.jpg,0,0.11759946495294571,0
+both,Q90-Q50,Real,real_dataset/nature/nature_39.jpg,0,0.03770406171679497,0
+both,Q90-Q50,Real,real_dataset/nature/nature_57.jpg,0,0.3823842406272888,0
+both,Q90-Q50,Real,real_dataset/nature/nature_38.jpg,0,0.18995749950408936,0
+both,Q90-Q50,Real,real_dataset/nature/nature_101.jpg,0,0.006303142756223679,0
+both,Q90-Q50,Real,real_dataset/nature/nature_21.jpg,0,0.0035683976020663977,0
+both,Q90-Q50,Real,real_dataset/nature/nature_110.jpg,0,0.09226500242948532,0
+both,Q90-Q50,SDXL,Ai_generated_dataset/nature/image-6.png,1,0.4653759300708771,0
+both,Q90-Q50,SDXL,Ai_generated_dataset/nature/image-8.png,1,0.1371603012084961,0
+both,Q90-Q50,SDXL,Ai_generated_dataset/nature/image-16.png,1,0.046839240938425064,0
+both,Q90-Q50,SDXL,Ai_generated_dataset/nature/image-39.png,1,0.047919463366270065,0
+both,Q90-Q50,SDXL,Ai_generated_dataset/nature/image-34.png,1,0.9966698288917542,1
+both,Q90-Q50,SDXL,Ai_generated_dataset/nature/image-10.png,1,0.04152149707078934,0
+both,Q90-Q50,SDXL,Ai_generated_dataset/nature/image-3.png,1,0.026930999010801315,0
+both,Q90-Q50,SDXL,Ai_generated_dataset/nature/image-48.png,1,0.9966390132904053,1
+both,Q90-Q50,SDXL,Ai_generated_dataset/nature/image-4.png,1,0.1284254789352417,0
+both,Q90-Q50,SDXL,Ai_generated_dataset/nature/image-14.png,1,0.7015901207923889,1
+both,Q90-Q50,Real,real_dataset/people/people_43.jpg,0,0.12640459835529327,0
+both,Q90-Q50,Real,real_dataset/people/people_128.jpg,0,0.311568945646286,0
+both,Q90-Q50,Real,real_dataset/people/people_110.jpg,0,0.013886536471545696,0
+both,Q90-Q50,Real,real_dataset/people/people_121.jpg,0,0.0020185066387057304,0
+both,Q90-Q50,Real,real_dataset/people/people_53.jpg,0,0.008838470093905926,0
+both,Q90-Q50,Real,real_dataset/people/people_24.jpg,0,0.5994303226470947,1
+both,Q90-Q50,Real,real_dataset/people/people_57.jpg,0,0.30063459277153015,0
+both,Q90-Q50,Real,real_dataset/people/people_99.jpg,0,0.033686187118291855,0
+both,Q90-Q50,Real,real_dataset/people/people_115.jpg,0,0.36733901500701904,0
+both,Q90-Q50,Real,real_dataset/people/people_143.jpg,0,0.02861827239394188,0
+both,Q90-Q50,SDXL,Ai_generated_dataset/people/image-2.png,1,0.7299365401268005,1
+both,Q90-Q50,SDXL,Ai_generated_dataset/people/image-13.png,1,0.11330956220626831,0
+both,Q90-Q50,SDXL,Ai_generated_dataset/people/image-14.png,1,0.999618411064148,1
+both,Q90-Q50,SDXL,Ai_generated_dataset/people/image-9.png,1,0.9127826690673828,1
+both,Q90-Q50,SDXL,Ai_generated_dataset/people/image-26.png,1,0.4164798855781555,0
+both,Q90-Q50,SDXL,Ai_generated_dataset/people/image-19.png,1,0.9552980661392212,1
+both,Q90-Q50,SDXL,Ai_generated_dataset/people/image-23.png,1,0.30712637305259705,0
+both,Q90-Q50,SDXL,Ai_generated_dataset/people/image-41.png,1,0.4968886971473694,0
+both,Q90-Q50,SDXL,Ai_generated_dataset/people/image-17.png,1,0.9975119829177856,1
+both,Q90-Q50,SDXL,Ai_generated_dataset/people/image-35.png,1,0.5704718828201294,1
+both,Q90-Q50,FLUX.1-dev,images/000654.png,1,0.6833868622779846,1
+both,Q90-Q50,FLUX.1-dev,images/000114.png,1,0.07106568664312363,0
+both,Q90-Q50,FLUX.1-dev,images/000025.png,1,0.4523739814758301,0
+both,Q90-Q50,FLUX.1-dev,images/000759.png,1,0.10951025038957596,0
+both,Q90-Q50,FLUX.1-dev,images/000281.png,1,0.9838405251502991,1
+both,Q90-Q50,FLUX.1-dev,images/000250.png,1,0.9975544810295105,1
+both,Q90-Q50,FLUX.1-dev,images/000228.png,1,0.130711168050766,0
+both,Q90-Q50,FLUX.1-dev,images/000142.png,1,0.05907279998064041,0
+both,Q90-Q50,FLUX.1-dev,images/000754.png,1,0.6685184836387634,1
+both,Q90-Q50,FLUX.1-dev,images/000104.png,1,0.04124050959944725,0
+both,Q90-Q50,FLUX.1-dev,images/000692.png,1,0.913022518157959,1
+both,Q90-Q50,FLUX.1-dev,images/000758.png,1,0.7735217213630676,1
+both,Q90-Q50,FLUX.1-dev,images/000558.png,1,0.5148405432701111,1
+both,Q90-Q50,FLUX.1-dev,images/000089.png,1,0.07273188978433609,0
+both,Q90-Q50,FLUX.1-dev,images/000604.png,1,0.31255167722702026,0
+both,Q90-Q50,FLUX.1-dev,images/000432.png,1,0.050535980612039566,0
+both,Q90-Q50,FLUX.1-dev,images/000032.png,1,0.5528337955474854,1
+both,Q90-Q50,FLUX.1-dev,images/000030.png,1,0.04823671653866768,0
+both,Q90-Q50,FLUX.1-dev,images/000095.png,1,0.06560643017292023,0
+both,Q90-Q50,FLUX.1-dev,images/000223.png,1,0.049971505999565125,0
+both,Q90-Q50,FLUX.1-dev,images/000238.png,1,0.08171166479587555,0
+both,Q90-Q50,FLUX.1-dev,images/000517.png,1,0.6248220205307007,1
+both,Q90-Q50,FLUX.1-dev,images/000616.png,1,0.18569709360599518,0
+both,Q90-Q50,FLUX.1-dev,images/000027.png,1,0.0669386088848114,0
+both,Q90-Q50,FLUX.1-dev,images/000574.png,1,0.7556464672088623,1
+both,Q90-Q50,FLUX.1-dev,images/000203.png,1,0.3118739724159241,0
+both,Q90-Q50,FLUX.1-dev,images/000733.png,1,0.002684006467461586,0
+both,Q90-Q50,FLUX.1-dev,images/000665.png,1,0.2734086513519287,0
+both,Q90-Q50,FLUX.1-dev,images/000718.png,1,0.7445875406265259,1
+both,Q90-Q50,FLUX.1-dev,images/000429.png,1,0.6621842384338379,1
+both,Q90-Q50,FLUX.1-dev,images/000225.png,1,0.09999611228704453,0
+both,Q90-Q50,FLUX.1-dev,images/000459.png,1,0.24182286858558655,0
+both,Q90-Q50,FLUX.1-dev,images/000603.png,1,0.6750488877296448,1
+both,Q90-Q50,FLUX.1-dev,images/000284.png,1,0.8405905961990356,1
+both,Q90-Q50,FLUX.1-dev,images/000006.png,1,0.33958467841148376,0
+both,Q90-Q50,FLUX.1-dev,images/000777.png,1,0.2731826603412628,0
+both,Q90-Q50,FLUX.1-dev,images/000163.png,1,0.04332598298788071,0
+both,Q90-Q50,FLUX.1-dev,images/000714.png,1,0.9868645071983337,1
+both,Q90-Q50,FLUX.1-dev,images/000348.png,1,0.0457862950861454,0
+both,Q90-Q50,FLUX.1-dev,images/000159.png,1,0.17464177310466766,0
+both,Q90-Q50,FLUX.1-dev,images/000220.png,1,0.3766445517539978,0
+both,Q90-Q50,FLUX.1-dev,images/000781.png,1,0.07219672203063965,0
+both,Q90-Q50,FLUX.1-dev,images/000344.png,1,0.02323608100414276,0
+both,Q90-Q50,FLUX.1-dev,images/000094.png,1,0.01805543154478073,0
+both,Q90-Q50,FLUX.1-dev,images/000389.png,1,0.014229747466742992,0
+both,Q90-Q50,FLUX.1-dev,images/000099.png,1,0.6163275241851807,1
+both,Q90-Q50,FLUX.1-dev,images/000367.png,1,0.592805027961731,1
+both,Q90-Q50,FLUX.1-dev,images/000352.png,1,0.9016132354736328,1
+both,Q90-Q50,FLUX.1-dev,images/000618.png,1,0.13710716366767883,0
+both,Q90-Q50,FLUX.1-dev,images/000270.png,1,0.12783120572566986,0
+both,Q90-Q50,FLUX.2-dev,images/000654.png,1,0.25817129015922546,0
+both,Q90-Q50,FLUX.2-dev,images/000114.png,1,0.06807736307382584,0
+both,Q90-Q50,FLUX.2-dev,images/000025.png,1,0.02479327656328678,0
+both,Q90-Q50,FLUX.2-dev,images/000759.png,1,0.5150195956230164,1
+both,Q90-Q50,FLUX.2-dev,images/000281.png,1,0.9405912756919861,1
+both,Q90-Q50,FLUX.2-dev,images/000250.png,1,0.1097283884882927,0
+both,Q90-Q50,FLUX.2-dev,images/000228.png,1,0.07343803346157074,0
+both,Q90-Q50,FLUX.2-dev,images/000142.png,1,0.010279153473675251,0
+both,Q90-Q50,FLUX.2-dev,images/000754.png,1,0.6241210103034973,1
+both,Q90-Q50,FLUX.2-dev,images/000104.png,1,0.3570120632648468,0
+both,Q90-Q50,FLUX.2-dev,images/000692.png,1,0.1001722440123558,0
+both,Q90-Q50,FLUX.2-dev,images/000758.png,1,0.5928557515144348,1
+both,Q90-Q50,FLUX.2-dev,images/000558.png,1,0.07714919745922089,0
+both,Q90-Q50,FLUX.2-dev,images/000089.png,1,0.0640362873673439,0
+both,Q90-Q50,FLUX.2-dev,images/000604.png,1,0.1347925215959549,0
+both,Q90-Q50,FLUX.2-dev,images/000432.png,1,0.27820876240730286,0
+both,Q90-Q50,FLUX.2-dev,images/000032.png,1,0.29032811522483826,0
+both,Q90-Q50,FLUX.2-dev,images/000030.png,1,0.01526529248803854,0
+both,Q90-Q50,FLUX.2-dev,images/000095.png,1,0.014929958619177341,0
+both,Q90-Q50,FLUX.2-dev,images/000223.png,1,0.02552838623523712,0
+both,Q90-Q50,FLUX.2-dev,images/000238.png,1,0.8888895511627197,1
+both,Q90-Q50,FLUX.2-dev,images/000517.png,1,0.04607197642326355,0
+both,Q90-Q50,FLUX.2-dev,images/000616.png,1,0.3080635368824005,0
+both,Q90-Q50,FLUX.2-dev,images/000027.png,1,0.1762276440858841,0
+both,Q90-Q50,FLUX.2-dev,images/000574.png,1,0.2917930483818054,0
+both,Q90-Q50,FLUX.2-dev,images/000203.png,1,0.13008330762386322,0
+both,Q90-Q50,FLUX.2-dev,images/000733.png,1,0.04068832844495773,0
+both,Q90-Q50,FLUX.2-dev,images/000665.png,1,0.09451199322938919,0
+both,Q90-Q50,FLUX.2-dev,images/000718.png,1,0.07063313573598862,0
+both,Q90-Q50,FLUX.2-dev,images/000429.png,1,0.008460110053420067,0
+both,Q90-Q50,FLUX.2-dev,images/000225.png,1,0.06921491026878357,0
+both,Q90-Q50,FLUX.2-dev,images/000459.png,1,0.12216933816671371,0
+both,Q90-Q50,FLUX.2-dev,images/000603.png,1,0.07747813314199448,0
+both,Q90-Q50,FLUX.2-dev,images/000284.png,1,0.36600589752197266,0
+both,Q90-Q50,FLUX.2-dev,images/000006.png,1,0.011862646788358688,0
+both,Q90-Q50,FLUX.2-dev,images/000777.png,1,0.0028601926751434803,0
+both,Q90-Q50,FLUX.2-dev,images/000163.png,1,0.057662222534418106,0
+both,Q90-Q50,FLUX.2-dev,images/000714.png,1,0.07767825573682785,0
+both,Q90-Q50,FLUX.2-dev,images/000348.png,1,0.7632253766059875,1
+both,Q90-Q50,FLUX.2-dev,images/000159.png,1,0.053842637687921524,0
+both,Q90-Q50,FLUX.2-dev,images/000220.png,1,0.20319992303848267,0
+both,Q90-Q50,FLUX.2-dev,images/000781.png,1,0.022308077663183212,0
+both,Q90-Q50,FLUX.2-dev,images/000344.png,1,0.0563446581363678,0
+both,Q90-Q50,FLUX.2-dev,images/000094.png,1,0.02520241215825081,0
+both,Q90-Q50,FLUX.2-dev,images/000389.png,1,0.00023398050689138472,0
+both,Q90-Q50,FLUX.2-dev,images/000099.png,1,0.0007077855989336967,0
+both,Q90-Q50,FLUX.2-dev,images/000367.png,1,0.3415668308734894,0
+both,Q90-Q50,FLUX.2-dev,images/000352.png,1,0.05306016653776169,0
+both,Q90-Q50,FLUX.2-dev,images/000618.png,1,0.004390757996588945,0
+both,Q90-Q50,FLUX.2-dev,images/000270.png,1,0.09750132262706757,0
+both,Q90-Q50,Qwen-Image,images/000654.png,1,0.7578243017196655,1
+both,Q90-Q50,Qwen-Image,images/000114.png,1,0.3898034989833832,0
+both,Q90-Q50,Qwen-Image,images/000025.png,1,0.01905035600066185,0
+both,Q90-Q50,Qwen-Image,images/000759.png,1,0.18550340831279755,0
+both,Q90-Q50,Qwen-Image,images/000281.png,1,0.5494893193244934,1
+both,Q90-Q50,Qwen-Image,images/000250.png,1,0.6168720722198486,1
+both,Q90-Q50,Qwen-Image,images/000228.png,1,0.04730964079499245,0
+both,Q90-Q50,Qwen-Image,images/000142.png,1,0.02919558808207512,0
+both,Q90-Q50,Qwen-Image,images/000754.png,1,0.9511289000511169,1
+both,Q90-Q50,Qwen-Image,images/000104.png,1,0.2353309839963913,0
+both,Q90-Q50,Qwen-Image,images/000692.png,1,0.7941579818725586,1
+both,Q90-Q50,Qwen-Image,images/000758.png,1,0.9623904228210449,1
+both,Q90-Q50,Qwen-Image,images/000558.png,1,0.046762023121118546,0
+both,Q90-Q50,Qwen-Image,images/000089.png,1,0.11762774735689163,0
+both,Q90-Q50,Qwen-Image,images/000604.png,1,0.07430967688560486,0
+both,Q90-Q50,Qwen-Image,images/000432.png,1,0.5998044013977051,1
+both,Q90-Q50,Qwen-Image,images/000032.png,1,0.4033256769180298,0
+both,Q90-Q50,Qwen-Image,images/000030.png,1,0.08021323382854462,0
+both,Q90-Q50,Qwen-Image,images/000095.png,1,0.05476874113082886,0
+both,Q90-Q50,Qwen-Image,images/000223.png,1,0.06917572766542435,0
+both,Q90-Q50,Qwen-Image,images/000238.png,1,0.3490881621837616,0
+both,Q90-Q50,Qwen-Image,images/000517.png,1,0.02113395929336548,0
+both,Q90-Q50,Qwen-Image,images/000616.png,1,0.009640027768909931,0
+both,Q90-Q50,Qwen-Image,images/000027.png,1,0.043241266161203384,0
+both,Q90-Q50,Qwen-Image,images/000574.png,1,0.18210211396217346,0
+both,Q90-Q50,Qwen-Image,images/000203.png,1,0.02737855166196823,0
+both,Q90-Q50,Qwen-Image,images/000733.png,1,0.23375993967056274,0
+both,Q90-Q50,Qwen-Image,images/000665.png,1,0.2305435687303543,0
+both,Q90-Q50,Qwen-Image,images/000718.png,1,0.8298245668411255,1
+both,Q90-Q50,Qwen-Image,images/000429.png,1,0.11358395963907242,0
+both,Q90-Q50,Qwen-Image,images/000225.png,1,0.039828862994909286,0
+both,Q90-Q50,Qwen-Image,images/000459.png,1,0.02256438322365284,0
+both,Q90-Q50,Qwen-Image,images/000603.png,1,0.17238196730613708,0
+both,Q90-Q50,Qwen-Image,images/000284.png,1,0.033985041081905365,0
+both,Q90-Q50,Qwen-Image,images/000006.png,1,0.11741070449352264,0
+both,Q90-Q50,Qwen-Image,images/000777.png,1,0.059702880680561066,0
+both,Q90-Q50,Qwen-Image,images/000163.png,1,0.24069269001483917,0
+both,Q90-Q50,Qwen-Image,images/000714.png,1,0.5107073783874512,1
+both,Q90-Q50,Qwen-Image,images/000348.png,1,0.1753476858139038,0
+both,Q90-Q50,Qwen-Image,images/000159.png,1,0.08428581804037094,0
+both,Q90-Q50,Qwen-Image,images/000220.png,1,0.049623992294073105,0
+both,Q90-Q50,Qwen-Image,images/000781.png,1,0.0913727805018425,0
+both,Q90-Q50,Qwen-Image,images/000344.png,1,0.1241893619298935,0
+both,Q90-Q50,Qwen-Image,images/000094.png,1,0.0011067009763792157,0
+both,Q90-Q50,Qwen-Image,images/000389.png,1,0.3810443580150604,0
+both,Q90-Q50,Qwen-Image,images/000099.png,1,0.038985174149274826,0
+both,Q90-Q50,Qwen-Image,images/000367.png,1,0.03036622144281864,0
+both,Q90-Q50,Qwen-Image,images/000352.png,1,0.5057593584060669,1
+both,Q90-Q50,Qwen-Image,images/000618.png,1,0.23510698974132538,0
+both,Q90-Q50,Qwen-Image,images/000270.png,1,0.14710158109664917,0
+both,Q90-Q50,Nano Banana Pro,image_0164.png,1,0.3396628499031067,0
+both,Q90-Q50,Nano Banana Pro,image_0029.png,1,0.20651276409626007,0
+both,Q90-Q50,Nano Banana Pro,image_0007.png,1,0.04049331322312355,0
+both,Q90-Q50,Nano Banana Pro,image_0190.png,1,0.16240936517715454,0
+both,Q90-Q50,Nano Banana Pro,image_0071.png,1,0.47534623742103577,0
+both,Q90-Q50,Nano Banana Pro,image_0063.png,1,0.12250771373510361,0
+both,Q90-Q50,Nano Banana Pro,image_0058.png,1,0.34367966651916504,0
+both,Q90-Q50,Nano Banana Pro,image_0036.png,1,0.2751016914844513,0
+both,Q90-Q50,Nano Banana Pro,image_0189.png,1,0.16800454258918762,0
+both,Q90-Q50,Nano Banana Pro,image_0027.png,1,0.060074251145124435,0
+both,Q90-Q50,Nano Banana Pro,image_0174.png,1,0.2291043996810913,0
+both,Q90-Q50,Nano Banana Pro,image_0140.png,1,0.017426442354917526,0
+both,Q90-Q50,Nano Banana Pro,image_0023.png,1,0.03185587003827095,0
+both,Q90-Q50,Nano Banana Pro,image_0152.png,1,0.13328933715820312,0
+both,Q90-Q50,Nano Banana Pro,image_0109.png,1,0.01900167018175125,0
+both,Q90-Q50,Nano Banana Pro,image_0009.png,1,0.00019596409401856363,0
+both,Q90-Q50,Nano Banana Pro,image_0008.png,1,0.7410550117492676,1
+both,Q90-Q50,Nano Banana Pro,image_0024.png,1,0.9799293875694275,1
+both,Q90-Q50,Nano Banana Pro,image_0056.png,1,0.11377962678670883,0
+both,Q90-Q50,Nano Banana Pro,image_0060.png,1,0.21302267909049988,0
+both,Q90-Q50,Nano Banana Pro,image_0130.png,1,0.9769004583358765,1
+both,Q90-Q50,Nano Banana Pro,image_0155.png,1,0.012180040590465069,0
+both,Q90-Q50,Nano Banana Pro,image_0198.png,1,0.0018720101797953248,0
+both,Q90-Q50,Nano Banana Pro,image_0144.png,1,0.13534653186798096,0
+both,Q90-Q50,Nano Banana Pro,image_0051.png,1,0.11887626349925995,0
+both,Q90-Q50,Nano Banana Pro,image_0167.png,1,0.16182290017604828,0
+both,Q90-Q50,Nano Banana Pro,image_0192.png,1,0.005426474846899509,0
+both,Q90-Q50,Nano Banana Pro,image_0108.png,1,0.20226019620895386,0
+both,Q90-Q50,Nano Banana Pro,image_0057.png,1,0.524125337600708,1
+both,Q90-Q50,Nano Banana Pro,image_0115.png,1,0.7634520530700684,1
+both,Q90-Q50,Nano Banana Pro,image_0151.png,1,0.01643289439380169,0
+both,Q90-Q50,Nano Banana Pro,image_0072.png,1,0.010624926537275314,0
+both,Q90-Q50,Nano Banana Pro,image_0002.png,1,0.34844961762428284,0
+both,Q90-Q50,Nano Banana Pro,image_0041.png,1,0.12497616559267044,0
+both,Q90-Q50,Nano Banana Pro,image_0186.png,1,0.008589565753936768,0
+both,Q90-Q50,Nano Banana Pro,image_0088.png,1,0.5494648814201355,1
+both,Q90-Q50,Nano Banana Pro,image_0169.png,1,0.451909601688385,0
+both,Q90-Q50,Nano Banana Pro,image_0040.png,1,0.9564967155456543,1
+both,Q90-Q50,Nano Banana Pro,image_0182.png,1,0.30582013726234436,0
+both,Q90-Q50,Nano Banana Pro,image_0087.png,1,0.004574697930365801,0
+both,Q90-Q50,Nano Banana Pro,image_0191.png,1,0.3717339038848877,0
+both,Q90-Q50,Nano Banana Pro,image_0183.png,1,0.3690670132637024,0
+both,Q90-Q50,Nano Banana Pro,image_0098.png,1,0.14177438616752625,0
+both,Q90-Q50,Nano Banana Pro,image_0025.png,1,0.11163832247257233,0
+both,Q90-Q50,Nano Banana Pro,image_0092.png,1,0.010406531393527985,0
+both,Q90-Q50,Nano Banana Pro,image_0089.png,1,0.04009832441806793,0
+both,Q90-Q50,Nano Banana Pro,image_0068.png,1,0.24216659367084503,0
+both,Q90-Q50,Nano Banana Pro,image_0012.png,1,0.04656650498509407,0
+both,Q90-Q50,Nano Banana Pro,image_0118.png,1,0.028290122747421265,0
+both,Q90-Q50,Nano Banana Pro,image_0138.png,1,0.8441295027732849,1
+both,no-extra,Real,real_dataset/animals/animals_49.jpg,0,0.4820947051048279,0
+both,no-extra,Real,real_dataset/animals/animals_54.jpg,0,0.9988113641738892,1
+both,no-extra,Real,real_dataset/animals/animals_45.jpg,0,0.16110831499099731,0
+both,no-extra,Real,real_dataset/animals/animals_112.jpg,0,0.3293631970882416,0
+both,no-extra,Real,real_dataset/animals/animals_3.jpg,0,0.5674239993095398,1
+both,no-extra,Real,real_dataset/animals/animals_4.jpg,0,0.22676752507686615,0
+both,no-extra,Real,real_dataset/animals/animals_2.jpg,0,0.512568473815918,1
+both,no-extra,Real,real_dataset/animals/animals_28.jpg,0,0.8768604397773743,1
+both,no-extra,Real,real_dataset/animals/animals_135.jpg,0,0.25756698846817017,0
+both,no-extra,Real,real_dataset/animals/animals_24.jpg,0,0.0500086210668087,0
+both,no-extra,SDXL,Ai_generated_dataset/animals/image-31.png,1,0.9817038178443909,1
+both,no-extra,SDXL,Ai_generated_dataset/animals/image-19.png,1,0.4781692922115326,0
+both,no-extra,SDXL,Ai_generated_dataset/animals/image-21.png,1,0.9981934428215027,1
+both,no-extra,SDXL,Ai_generated_dataset/animals/image-49.png,1,0.9867870807647705,1
+both,no-extra,SDXL,Ai_generated_dataset/animals/image-28.png,1,0.023521918803453445,0
+both,no-extra,SDXL,Ai_generated_dataset/animals/image-47.png,1,0.7167048454284668,1
+both,no-extra,SDXL,Ai_generated_dataset/animals/image-16.png,1,0.9354128241539001,1
+both,no-extra,SDXL,Ai_generated_dataset/animals/image-50.png,1,0.05351896956562996,0
+both,no-extra,SDXL,Ai_generated_dataset/animals/image-20.png,1,0.999915361404419,1
+both,no-extra,SDXL,Ai_generated_dataset/animals/image-4.png,1,0.9959715008735657,1
+both,no-extra,Real,real_dataset/city/city_127.jpg,0,0.9253705739974976,1
+both,no-extra,Real,real_dataset/city/city_30.jpg,0,0.16261708736419678,0
+both,no-extra,Real,real_dataset/city/city_5.jpg,0,0.5119378566741943,1
+both,no-extra,Real,real_dataset/city/city_133.jpg,0,0.4132307767868042,0
+both,no-extra,Real,real_dataset/city/city_135.jpg,0,0.9373502731323242,1
+both,no-extra,Real,real_dataset/city/city_116.jpg,0,0.9138270616531372,1
+both,no-extra,Real,real_dataset/city/city_62.jpg,0,0.22897382080554962,0
+both,no-extra,Real,real_dataset/city/city_129.jpg,0,0.9995478987693787,1
+both,no-extra,Real,real_dataset/city/city_131.jpg,0,0.5768097639083862,1
+both,no-extra,Real,real_dataset/city/city_100.jpg,0,0.8725536465644836,1
+both,no-extra,SDXL,Ai_generated_dataset/city/image-31.png,1,0.9960886240005493,1
+both,no-extra,SDXL,Ai_generated_dataset/city/image-24.png,1,0.9971839785575867,1
+both,no-extra,SDXL,Ai_generated_dataset/city/image-50.png,1,0.974741518497467,1
+both,no-extra,SDXL,Ai_generated_dataset/city/image-30.png,1,0.9267933964729309,1
+both,no-extra,SDXL,Ai_generated_dataset/city/image-18.png,1,0.9677570462226868,1
+both,no-extra,SDXL,Ai_generated_dataset/city/image-25.png,1,0.9999597072601318,1
+both,no-extra,SDXL,Ai_generated_dataset/city/image-4.png,1,0.9985698461532593,1
+both,no-extra,SDXL,Ai_generated_dataset/city/image-22.png,1,0.9575522541999817,1
+both,no-extra,SDXL,Ai_generated_dataset/city/image-41.png,1,0.9711766242980957,1
+both,no-extra,SDXL,Ai_generated_dataset/city/image-14.png,1,0.9973893761634827,1
+both,no-extra,Real,real_dataset/food/food_15.jpg,0,0.14350706338882446,0
+both,no-extra,Real,real_dataset/food/food_67.jpg,0,0.2970651686191559,0
+both,no-extra,Real,real_dataset/food/food_149.jpg,0,0.18327239155769348,0
+both,no-extra,Real,real_dataset/food/food_8.jpg,0,0.9799829721450806,1
+both,no-extra,Real,real_dataset/food/food_117.jpg,0,0.7810162305831909,1
+both,no-extra,Real,real_dataset/food/food_23.jpg,0,0.3817530572414398,0
+both,no-extra,Real,real_dataset/food/food_142.jpg,0,0.15879012644290924,0
+both,no-extra,Real,real_dataset/food/food_119.jpg,0,0.8724762797355652,1
+both,no-extra,Real,real_dataset/food/food_79.jpg,0,0.9078071117401123,1
+both,no-extra,Real,real_dataset/food/food_29.jpg,0,0.1712704747915268,0
+both,no-extra,SDXL,Ai_generated_dataset/food/image-11.png,1,0.9745131134986877,1
+both,no-extra,SDXL,Ai_generated_dataset/food/image-19.png,1,0.9991920590400696,1
+both,no-extra,SDXL,Ai_generated_dataset/food/image-21.png,1,0.47048166394233704,0
+both,no-extra,SDXL,Ai_generated_dataset/food/image-23.png,1,0.8805141448974609,1
+both,no-extra,SDXL,Ai_generated_dataset/food/image-28.png,1,0.7008934617042542,1
+both,no-extra,SDXL,Ai_generated_dataset/food/image-24.png,1,0.8253853917121887,1
+both,no-extra,SDXL,Ai_generated_dataset/food/image-9.png,1,0.9999659061431885,1
+both,no-extra,SDXL,Ai_generated_dataset/food/image-3.png,1,0.9975389242172241,1
+both,no-extra,SDXL,Ai_generated_dataset/food/image-46.png,1,0.995495080947876,1
+both,no-extra,SDXL,Ai_generated_dataset/food/image-47.png,1,0.9999971389770508,1
+both,no-extra,Real,real_dataset/nature/nature_106.jpg,0,0.6745624542236328,1
+both,no-extra,Real,real_dataset/nature/nature_133.jpg,0,0.03726084157824516,0
+both,no-extra,Real,real_dataset/nature/nature_109.jpg,0,0.17195941507816315,0
+both,no-extra,Real,real_dataset/nature/nature_111.jpg,0,0.8922246694564819,1
+both,no-extra,Real,real_dataset/nature/nature_39.jpg,0,0.0073208580724895,0
+both,no-extra,Real,real_dataset/nature/nature_57.jpg,0,0.9993407130241394,1
+both,no-extra,Real,real_dataset/nature/nature_38.jpg,0,0.45851194858551025,0
+both,no-extra,Real,real_dataset/nature/nature_101.jpg,0,0.9003564715385437,1
+both,no-extra,Real,real_dataset/nature/nature_21.jpg,0,0.900875449180603,1
+both,no-extra,Real,real_dataset/nature/nature_110.jpg,0,0.34068718552589417,0
+both,no-extra,SDXL,Ai_generated_dataset/nature/image-6.png,1,0.6808688044548035,1
+both,no-extra,SDXL,Ai_generated_dataset/nature/image-8.png,1,0.8234571814537048,1
+both,no-extra,SDXL,Ai_generated_dataset/nature/image-16.png,1,0.37231573462486267,0
+both,no-extra,SDXL,Ai_generated_dataset/nature/image-39.png,1,0.9964030981063843,1
+both,no-extra,SDXL,Ai_generated_dataset/nature/image-34.png,1,0.9993122816085815,1
+both,no-extra,SDXL,Ai_generated_dataset/nature/image-10.png,1,0.5170758366584778,1
+both,no-extra,SDXL,Ai_generated_dataset/nature/image-3.png,1,0.7488709688186646,1
+both,no-extra,SDXL,Ai_generated_dataset/nature/image-48.png,1,0.9979884624481201,1
+both,no-extra,SDXL,Ai_generated_dataset/nature/image-4.png,1,0.6293880343437195,1
+both,no-extra,SDXL,Ai_generated_dataset/nature/image-14.png,1,0.956810474395752,1
+both,no-extra,Real,real_dataset/people/people_43.jpg,0,0.031461458653211594,0
+both,no-extra,Real,real_dataset/people/people_128.jpg,0,0.06061093881726265,0
+both,no-extra,Real,real_dataset/people/people_110.jpg,0,0.027820000424981117,0
+both,no-extra,Real,real_dataset/people/people_121.jpg,0,0.01645377092063427,0
+both,no-extra,Real,real_dataset/people/people_53.jpg,0,0.0022376272827386856,0
+both,no-extra,Real,real_dataset/people/people_24.jpg,0,0.9937054514884949,1
+both,no-extra,Real,real_dataset/people/people_57.jpg,0,0.9868053197860718,1
+both,no-extra,Real,real_dataset/people/people_99.jpg,0,0.6096656322479248,1
+both,no-extra,Real,real_dataset/people/people_115.jpg,0,0.9159238934516907,1
+both,no-extra,Real,real_dataset/people/people_143.jpg,0,0.23975789546966553,0
+both,no-extra,SDXL,Ai_generated_dataset/people/image-2.png,1,0.942037045955658,1
+both,no-extra,SDXL,Ai_generated_dataset/people/image-13.png,1,0.5178195834159851,1
+both,no-extra,SDXL,Ai_generated_dataset/people/image-14.png,1,0.9998292922973633,1
+both,no-extra,SDXL,Ai_generated_dataset/people/image-9.png,1,0.9760176539421082,1
+both,no-extra,SDXL,Ai_generated_dataset/people/image-26.png,1,0.8141254186630249,1
+both,no-extra,SDXL,Ai_generated_dataset/people/image-19.png,1,0.9828537702560425,1
+both,no-extra,SDXL,Ai_generated_dataset/people/image-23.png,1,0.4723057746887207,0
+both,no-extra,SDXL,Ai_generated_dataset/people/image-41.png,1,0.8809569478034973,1
+both,no-extra,SDXL,Ai_generated_dataset/people/image-17.png,1,0.9840224981307983,1
+both,no-extra,SDXL,Ai_generated_dataset/people/image-35.png,1,0.8806506395339966,1
+both,no-extra,FLUX.1-dev,images/000654.png,1,0.9548888802528381,1
+both,no-extra,FLUX.1-dev,images/000114.png,1,0.27592915296554565,0
+both,no-extra,FLUX.1-dev,images/000025.png,1,0.5362410545349121,1
+both,no-extra,FLUX.1-dev,images/000759.png,1,0.6682859063148499,1
+both,no-extra,FLUX.1-dev,images/000281.png,1,0.9099394679069519,1
+both,no-extra,FLUX.1-dev,images/000250.png,1,0.9990642666816711,1
+both,no-extra,FLUX.1-dev,images/000228.png,1,0.973290205001831,1
+both,no-extra,FLUX.1-dev,images/000142.png,1,0.13297180831432343,0
+both,no-extra,FLUX.1-dev,images/000754.png,1,0.05086161196231842,0
+both,no-extra,FLUX.1-dev,images/000104.png,1,0.039364587515592575,0
+both,no-extra,FLUX.1-dev,images/000692.png,1,0.9868701100349426,1
+both,no-extra,FLUX.1-dev,images/000758.png,1,0.4214765727519989,0
+both,no-extra,FLUX.1-dev,images/000558.png,1,0.9841835498809814,1
+both,no-extra,FLUX.1-dev,images/000089.png,1,0.5715204477310181,1
+both,no-extra,FLUX.1-dev,images/000604.png,1,0.9474305510520935,1
+both,no-extra,FLUX.1-dev,images/000432.png,1,0.9917024970054626,1
+both,no-extra,FLUX.1-dev,images/000032.png,1,0.8852205276489258,1
+both,no-extra,FLUX.1-dev,images/000030.png,1,0.03466986119747162,0
+both,no-extra,FLUX.1-dev,images/000095.png,1,0.07995355874300003,0
+both,no-extra,FLUX.1-dev,images/000223.png,1,0.057646289467811584,0
+both,no-extra,FLUX.1-dev,images/000238.png,1,0.5318794250488281,1
+both,no-extra,FLUX.1-dev,images/000517.png,1,0.5787364840507507,1
+both,no-extra,FLUX.1-dev,images/000616.png,1,0.7779264450073242,1
+both,no-extra,FLUX.1-dev,images/000027.png,1,0.3824395537376404,0
+both,no-extra,FLUX.1-dev,images/000574.png,1,0.9462431073188782,1
+both,no-extra,FLUX.1-dev,images/000203.png,1,0.7978577613830566,1
+both,no-extra,FLUX.1-dev,images/000733.png,1,0.0018012465443462133,0
+both,no-extra,FLUX.1-dev,images/000665.png,1,0.7095377445220947,1
+both,no-extra,FLUX.1-dev,images/000718.png,1,0.25041577219963074,0
+both,no-extra,FLUX.1-dev,images/000429.png,1,0.8292148113250732,1
+both,no-extra,FLUX.1-dev,images/000225.png,1,0.07174435257911682,0
+both,no-extra,FLUX.1-dev,images/000459.png,1,0.684630274772644,1
+both,no-extra,FLUX.1-dev,images/000603.png,1,0.3290063142776489,0
+both,no-extra,FLUX.1-dev,images/000284.png,1,0.1784929484128952,0
+both,no-extra,FLUX.1-dev,images/000006.png,1,0.7234176397323608,1
+both,no-extra,FLUX.1-dev,images/000777.png,1,0.8872412443161011,1
+both,no-extra,FLUX.1-dev,images/000163.png,1,0.873275637626648,1
+both,no-extra,FLUX.1-dev,images/000714.png,1,0.8144766092300415,1
+both,no-extra,FLUX.1-dev,images/000348.png,1,0.08002633601427078,0
+both,no-extra,FLUX.1-dev,images/000159.png,1,0.29705196619033813,0
+both,no-extra,FLUX.1-dev,images/000220.png,1,0.9538553357124329,1
+both,no-extra,FLUX.1-dev,images/000781.png,1,0.047873593866825104,0
+both,no-extra,FLUX.1-dev,images/000344.png,1,0.1919562816619873,0
+both,no-extra,FLUX.1-dev,images/000094.png,1,0.7621685862541199,1
+both,no-extra,FLUX.1-dev,images/000389.png,1,0.05238744989037514,0
+both,no-extra,FLUX.1-dev,images/000099.png,1,0.8757609724998474,1
+both,no-extra,FLUX.1-dev,images/000367.png,1,0.5609924793243408,1
+both,no-extra,FLUX.1-dev,images/000352.png,1,0.9625977277755737,1
+both,no-extra,FLUX.1-dev,images/000618.png,1,0.15865746140480042,0
+both,no-extra,FLUX.1-dev,images/000270.png,1,0.02341868355870247,0
+both,no-extra,FLUX.2-dev,images/000654.png,1,0.36793285608291626,0
+both,no-extra,FLUX.2-dev,images/000114.png,1,0.6203286051750183,1
+both,no-extra,FLUX.2-dev,images/000025.png,1,0.8176714777946472,1
+both,no-extra,FLUX.2-dev,images/000759.png,1,0.7416302561759949,1
+both,no-extra,FLUX.2-dev,images/000281.png,1,0.9123718738555908,1
+both,no-extra,FLUX.2-dev,images/000250.png,1,0.2643502950668335,0
+both,no-extra,FLUX.2-dev,images/000228.png,1,0.20676793158054352,0
+both,no-extra,FLUX.2-dev,images/000142.png,1,0.00944709125906229,0
+both,no-extra,FLUX.2-dev,images/000754.png,1,0.8118308186531067,1
+both,no-extra,FLUX.2-dev,images/000104.png,1,0.9938346147537231,1
+both,no-extra,FLUX.2-dev,images/000692.png,1,0.23247253894805908,0
+both,no-extra,FLUX.2-dev,images/000758.png,1,0.6825488805770874,1
+both,no-extra,FLUX.2-dev,images/000558.png,1,0.3221548795700073,0
+both,no-extra,FLUX.2-dev,images/000089.png,1,0.667369544506073,1
+both,no-extra,FLUX.2-dev,images/000604.png,1,0.905259907245636,1
+both,no-extra,FLUX.2-dev,images/000432.png,1,0.7453332543373108,1
+both,no-extra,FLUX.2-dev,images/000032.png,1,0.6034291386604309,1
+both,no-extra,FLUX.2-dev,images/000030.png,1,0.28784462809562683,0
+both,no-extra,FLUX.2-dev,images/000095.png,1,0.030947880819439888,0
+both,no-extra,FLUX.2-dev,images/000223.png,1,0.2824375331401825,0
+both,no-extra,FLUX.2-dev,images/000238.png,1,0.9989635944366455,1
+both,no-extra,FLUX.2-dev,images/000517.png,1,0.06640542298555374,0
+both,no-extra,FLUX.2-dev,images/000616.png,1,0.9014888405799866,1
+both,no-extra,FLUX.2-dev,images/000027.png,1,0.14738968014717102,0
+both,no-extra,FLUX.2-dev,images/000574.png,1,0.9379689693450928,1
+both,no-extra,FLUX.2-dev,images/000203.png,1,0.9372313618659973,1
+both,no-extra,FLUX.2-dev,images/000733.png,1,0.03553995117545128,0
+both,no-extra,FLUX.2-dev,images/000665.png,1,0.05952127277851105,0
+both,no-extra,FLUX.2-dev,images/000718.png,1,0.03335864469408989,0
+both,no-extra,FLUX.2-dev,images/000429.png,1,0.0165829099714756,0
+both,no-extra,FLUX.2-dev,images/000225.png,1,0.03927316889166832,0
+both,no-extra,FLUX.2-dev,images/000459.png,1,0.21049368381500244,0
+both,no-extra,FLUX.2-dev,images/000603.png,1,0.3461952805519104,0
+both,no-extra,FLUX.2-dev,images/000284.png,1,0.9637990593910217,1
+both,no-extra,FLUX.2-dev,images/000006.png,1,0.02688564360141754,0
+both,no-extra,FLUX.2-dev,images/000777.png,1,0.5126742720603943,1
+both,no-extra,FLUX.2-dev,images/000163.png,1,0.24892154335975647,0
+both,no-extra,FLUX.2-dev,images/000714.png,1,0.24734188616275787,0
+both,no-extra,FLUX.2-dev,images/000348.png,1,0.5641363859176636,1
+both,no-extra,FLUX.2-dev,images/000159.png,1,0.3585248589515686,0
+both,no-extra,FLUX.2-dev,images/000220.png,1,0.43090444803237915,0
+both,no-extra,FLUX.2-dev,images/000781.png,1,0.013705176301300526,0
+both,no-extra,FLUX.2-dev,images/000344.png,1,0.04126765578985214,0
+both,no-extra,FLUX.2-dev,images/000094.png,1,0.16283182799816132,0
+both,no-extra,FLUX.2-dev,images/000389.png,1,0.046526215970516205,0
+both,no-extra,FLUX.2-dev,images/000099.png,1,0.03333083167672157,0
+both,no-extra,FLUX.2-dev,images/000367.png,1,0.05105501785874367,0
+both,no-extra,FLUX.2-dev,images/000352.png,1,0.5467091798782349,1
+both,no-extra,FLUX.2-dev,images/000618.png,1,0.06392129510641098,0
+both,no-extra,FLUX.2-dev,images/000270.png,1,0.08754873275756836,0
+both,no-extra,Qwen-Image,images/000654.png,1,0.3844081163406372,0
+both,no-extra,Qwen-Image,images/000114.png,1,0.6138952374458313,1
+both,no-extra,Qwen-Image,images/000025.png,1,0.5371767282485962,1
+both,no-extra,Qwen-Image,images/000759.png,1,0.4146995544433594,0
+both,no-extra,Qwen-Image,images/000281.png,1,0.9859490990638733,1
+both,no-extra,Qwen-Image,images/000250.png,1,0.9937439560890198,1
+both,no-extra,Qwen-Image,images/000228.png,1,0.4001868665218353,0
+both,no-extra,Qwen-Image,images/000142.png,1,0.2916969358921051,0
+both,no-extra,Qwen-Image,images/000754.png,1,0.997771143913269,1
+both,no-extra,Qwen-Image,images/000104.png,1,0.2547900080680847,0
+both,no-extra,Qwen-Image,images/000692.png,1,0.990390419960022,1
+both,no-extra,Qwen-Image,images/000758.png,1,0.9454699158668518,1
+both,no-extra,Qwen-Image,images/000558.png,1,0.31497353315353394,0
+both,no-extra,Qwen-Image,images/000089.png,1,0.21447622776031494,0
+both,no-extra,Qwen-Image,images/000604.png,1,0.663521945476532,1
+both,no-extra,Qwen-Image,images/000432.png,1,0.7914987802505493,1
+both,no-extra,Qwen-Image,images/000032.png,1,0.7997711896896362,1
+both,no-extra,Qwen-Image,images/000030.png,1,0.2825472950935364,0
+both,no-extra,Qwen-Image,images/000095.png,1,0.870496928691864,1
+both,no-extra,Qwen-Image,images/000223.png,1,0.9070071578025818,1
+both,no-extra,Qwen-Image,images/000238.png,1,0.24184738099575043,0
+both,no-extra,Qwen-Image,images/000517.png,1,0.037611689418554306,0
+both,no-extra,Qwen-Image,images/000616.png,1,0.03603547811508179,0
+both,no-extra,Qwen-Image,images/000027.png,1,0.32126384973526,0
+both,no-extra,Qwen-Image,images/000574.png,1,0.8142873048782349,1
+both,no-extra,Qwen-Image,images/000203.png,1,0.22723491489887238,0
+both,no-extra,Qwen-Image,images/000733.png,1,0.5408466458320618,1
+both,no-extra,Qwen-Image,images/000665.png,1,0.9093908667564392,1
+both,no-extra,Qwen-Image,images/000718.png,1,0.8766014575958252,1
+both,no-extra,Qwen-Image,images/000429.png,1,0.716996967792511,1
+both,no-extra,Qwen-Image,images/000225.png,1,0.13590547442436218,0
+both,no-extra,Qwen-Image,images/000459.png,1,0.009613219648599625,0
+both,no-extra,Qwen-Image,images/000603.png,1,0.4574175477027893,0
+both,no-extra,Qwen-Image,images/000284.png,1,0.7955216765403748,1
+both,no-extra,Qwen-Image,images/000006.png,1,0.9082230925559998,1
+both,no-extra,Qwen-Image,images/000777.png,1,0.2201976180076599,0
+both,no-extra,Qwen-Image,images/000163.png,1,0.044578105211257935,0
+both,no-extra,Qwen-Image,images/000714.png,1,0.5436954498291016,1
+both,no-extra,Qwen-Image,images/000348.png,1,0.6159467101097107,1
+both,no-extra,Qwen-Image,images/000159.png,1,0.027629850432276726,0
+both,no-extra,Qwen-Image,images/000220.png,1,0.18486659228801727,0
+both,no-extra,Qwen-Image,images/000781.png,1,0.388034850358963,0
+both,no-extra,Qwen-Image,images/000344.png,1,0.5964555144309998,1
+both,no-extra,Qwen-Image,images/000094.png,1,0.10689052194356918,0
+both,no-extra,Qwen-Image,images/000389.png,1,0.07627321034669876,0
+both,no-extra,Qwen-Image,images/000099.png,1,0.03193351998925209,0
+both,no-extra,Qwen-Image,images/000367.png,1,0.07175654172897339,0
+both,no-extra,Qwen-Image,images/000352.png,1,0.9024266600608826,1
+both,no-extra,Qwen-Image,images/000618.png,1,0.493001788854599,0
+both,no-extra,Qwen-Image,images/000270.png,1,0.7562029361724854,1
+both,no-extra,Nano Banana Pro,image_0164.png,1,0.33194488286972046,0
+both,no-extra,Nano Banana Pro,image_0029.png,1,0.3122463822364807,0
+both,no-extra,Nano Banana Pro,image_0007.png,1,0.0073278374038636684,0
+both,no-extra,Nano Banana Pro,image_0190.png,1,0.19185450673103333,0
+both,no-extra,Nano Banana Pro,image_0071.png,1,0.4866745173931122,0
+both,no-extra,Nano Banana Pro,image_0063.png,1,0.8884618282318115,1
+both,no-extra,Nano Banana Pro,image_0058.png,1,0.5096412301063538,1
+both,no-extra,Nano Banana Pro,image_0036.png,1,0.5021100640296936,1
+both,no-extra,Nano Banana Pro,image_0189.png,1,0.8983669877052307,1
+both,no-extra,Nano Banana Pro,image_0027.png,1,0.4136820435523987,0
+both,no-extra,Nano Banana Pro,image_0174.png,1,0.33563321828842163,0
+both,no-extra,Nano Banana Pro,image_0140.png,1,0.2756417691707611,0
+both,no-extra,Nano Banana Pro,image_0023.png,1,0.6446554660797119,1
+both,no-extra,Nano Banana Pro,image_0152.png,1,0.9315986633300781,1
+both,no-extra,Nano Banana Pro,image_0109.png,1,0.2648906707763672,0
+both,no-extra,Nano Banana Pro,image_0009.png,1,0.0234595388174057,0
+both,no-extra,Nano Banana Pro,image_0008.png,1,0.8210659027099609,1
+both,no-extra,Nano Banana Pro,image_0024.png,1,0.9978224039077759,1
+both,no-extra,Nano Banana Pro,image_0056.png,1,0.10920479148626328,0
+both,no-extra,Nano Banana Pro,image_0060.png,1,0.9177452325820923,1
+both,no-extra,Nano Banana Pro,image_0130.png,1,0.9883034229278564,1
+both,no-extra,Nano Banana Pro,image_0155.png,1,0.6888757944107056,1
+both,no-extra,Nano Banana Pro,image_0198.png,1,0.1452484428882599,0
+both,no-extra,Nano Banana Pro,image_0144.png,1,0.9807459115982056,1
+both,no-extra,Nano Banana Pro,image_0051.png,1,0.8934100270271301,1
+both,no-extra,Nano Banana Pro,image_0167.png,1,0.8306070566177368,1
+both,no-extra,Nano Banana Pro,image_0192.png,1,0.7153785824775696,1
+both,no-extra,Nano Banana Pro,image_0108.png,1,0.7121181488037109,1
+both,no-extra,Nano Banana Pro,image_0057.png,1,0.7860497236251831,1
+both,no-extra,Nano Banana Pro,image_0115.png,1,0.9828948974609375,1
+both,no-extra,Nano Banana Pro,image_0151.png,1,0.4544023871421814,0
+both,no-extra,Nano Banana Pro,image_0072.png,1,0.17552945017814636,0
+both,no-extra,Nano Banana Pro,image_0002.png,1,0.9207414984703064,1
+both,no-extra,Nano Banana Pro,image_0041.png,1,0.9396724104881287,1
+both,no-extra,Nano Banana Pro,image_0186.png,1,0.8500421047210693,1
+both,no-extra,Nano Banana Pro,image_0088.png,1,0.9139755964279175,1
+both,no-extra,Nano Banana Pro,image_0169.png,1,0.9029289484024048,1
+both,no-extra,Nano Banana Pro,image_0040.png,1,0.9866612553596497,1
+both,no-extra,Nano Banana Pro,image_0182.png,1,0.8766442537307739,1
+both,no-extra,Nano Banana Pro,image_0087.png,1,0.06652367860078812,0
+both,no-extra,Nano Banana Pro,image_0191.png,1,0.6759452223777771,1
+both,no-extra,Nano Banana Pro,image_0183.png,1,0.8029015064239502,1
+both,no-extra,Nano Banana Pro,image_0098.png,1,0.8136638402938843,1
+both,no-extra,Nano Banana Pro,image_0025.png,1,0.7498341798782349,1
+both,no-extra,Nano Banana Pro,image_0092.png,1,0.48350974917411804,0
+both,no-extra,Nano Banana Pro,image_0089.png,1,0.9926475286483765,1
+both,no-extra,Nano Banana Pro,image_0068.png,1,0.7209770083427429,1
+both,no-extra,Nano Banana Pro,image_0012.png,1,0.5672245025634766,1
+both,no-extra,Nano Banana Pro,image_0118.png,1,0.4287404417991638,0
+both,no-extra,Nano Banana Pro,image_0138.png,1,0.9201213121414185,1
+inp,Q90,Real,real_dataset/animals/animals_49.jpg,0,0.6397163271903992,1
+inp,Q90,Real,real_dataset/animals/animals_54.jpg,0,0.11094219982624054,0
+inp,Q90,Real,real_dataset/animals/animals_45.jpg,0,0.008264005184173584,0
+inp,Q90,Real,real_dataset/animals/animals_112.jpg,0,0.0016339771682396531,0
+inp,Q90,Real,real_dataset/animals/animals_3.jpg,0,0.22657711803913116,0
+inp,Q90,Real,real_dataset/animals/animals_4.jpg,0,0.010065915063023567,0
+inp,Q90,Real,real_dataset/animals/animals_2.jpg,0,0.17417208850383759,0
+inp,Q90,Real,real_dataset/animals/animals_28.jpg,0,0.0050397394225001335,0
+inp,Q90,Real,real_dataset/animals/animals_135.jpg,0,0.1182042583823204,0
+inp,Q90,Real,real_dataset/animals/animals_24.jpg,0,0.015743529424071312,0
+inp,Q90,SDXL,Ai_generated_dataset/animals/image-31.png,1,0.9714236855506897,1
+inp,Q90,SDXL,Ai_generated_dataset/animals/image-19.png,1,0.1998891681432724,0
+inp,Q90,SDXL,Ai_generated_dataset/animals/image-21.png,1,0.9999679327011108,1
+inp,Q90,SDXL,Ai_generated_dataset/animals/image-49.png,1,0.3946259915828705,0
+inp,Q90,SDXL,Ai_generated_dataset/animals/image-28.png,1,0.1359819769859314,0
+inp,Q90,SDXL,Ai_generated_dataset/animals/image-47.png,1,0.6848154664039612,1
+inp,Q90,SDXL,Ai_generated_dataset/animals/image-16.png,1,0.9896494150161743,1
+inp,Q90,SDXL,Ai_generated_dataset/animals/image-50.png,1,0.11939526349306107,0
+inp,Q90,SDXL,Ai_generated_dataset/animals/image-20.png,1,1.0,1
+inp,Q90,SDXL,Ai_generated_dataset/animals/image-4.png,1,0.9892858862876892,1
+inp,Q90,Real,real_dataset/city/city_127.jpg,0,0.09413280338048935,0
+inp,Q90,Real,real_dataset/city/city_30.jpg,0,0.2033941149711609,0
+inp,Q90,Real,real_dataset/city/city_5.jpg,0,0.08682708442211151,0
+inp,Q90,Real,real_dataset/city/city_133.jpg,0,0.16986359655857086,0
+inp,Q90,Real,real_dataset/city/city_135.jpg,0,0.910652756690979,1
+inp,Q90,Real,real_dataset/city/city_116.jpg,0,0.06370487064123154,0
+inp,Q90,Real,real_dataset/city/city_62.jpg,0,0.26996439695358276,0
+inp,Q90,Real,real_dataset/city/city_129.jpg,0,0.22460223734378815,0
+inp,Q90,Real,real_dataset/city/city_131.jpg,0,0.6167035102844238,1
+inp,Q90,Real,real_dataset/city/city_100.jpg,0,0.1392887979745865,0
+inp,Q90,SDXL,Ai_generated_dataset/city/image-31.png,1,0.9433972239494324,1
+inp,Q90,SDXL,Ai_generated_dataset/city/image-24.png,1,0.9999631643295288,1
+inp,Q90,SDXL,Ai_generated_dataset/city/image-50.png,1,0.9466097950935364,1
+inp,Q90,SDXL,Ai_generated_dataset/city/image-30.png,1,0.9999796152114868,1
+inp,Q90,SDXL,Ai_generated_dataset/city/image-18.png,1,0.9999996423721313,1
+inp,Q90,SDXL,Ai_generated_dataset/city/image-25.png,1,0.9824587106704712,1
+inp,Q90,SDXL,Ai_generated_dataset/city/image-4.png,1,0.9993370175361633,1
+inp,Q90,SDXL,Ai_generated_dataset/city/image-22.png,1,0.999941349029541,1
+inp,Q90,SDXL,Ai_generated_dataset/city/image-41.png,1,0.9996485710144043,1
+inp,Q90,SDXL,Ai_generated_dataset/city/image-14.png,1,0.9914273023605347,1
+inp,Q90,Real,real_dataset/food/food_15.jpg,0,0.030324062332510948,0
+inp,Q90,Real,real_dataset/food/food_67.jpg,0,0.15051084756851196,0
+inp,Q90,Real,real_dataset/food/food_149.jpg,0,0.32347777485847473,0
+inp,Q90,Real,real_dataset/food/food_8.jpg,0,0.2769426703453064,0
+inp,Q90,Real,real_dataset/food/food_117.jpg,0,0.02452860400080681,0
+inp,Q90,Real,real_dataset/food/food_23.jpg,0,0.011504927650094032,0
+inp,Q90,Real,real_dataset/food/food_142.jpg,0,0.043177563697099686,0
+inp,Q90,Real,real_dataset/food/food_119.jpg,0,0.453641414642334,0
+inp,Q90,Real,real_dataset/food/food_79.jpg,0,0.035277508199214935,0
+inp,Q90,Real,real_dataset/food/food_29.jpg,0,0.05068008974194527,0
+inp,Q90,SDXL,Ai_generated_dataset/food/image-11.png,1,0.9999988079071045,1
+inp,Q90,SDXL,Ai_generated_dataset/food/image-19.png,1,0.9993371367454529,1
+inp,Q90,SDXL,Ai_generated_dataset/food/image-21.png,1,0.13183633983135223,0
+inp,Q90,SDXL,Ai_generated_dataset/food/image-23.png,1,0.5455015301704407,1
+inp,Q90,SDXL,Ai_generated_dataset/food/image-28.png,1,0.9925022125244141,1
+inp,Q90,SDXL,Ai_generated_dataset/food/image-24.png,1,0.9794949293136597,1
+inp,Q90,SDXL,Ai_generated_dataset/food/image-9.png,1,0.9935844540596008,1
+inp,Q90,SDXL,Ai_generated_dataset/food/image-3.png,1,0.9876356720924377,1
+inp,Q90,SDXL,Ai_generated_dataset/food/image-46.png,1,0.9466018080711365,1
+inp,Q90,SDXL,Ai_generated_dataset/food/image-47.png,1,1.0,1
+inp,Q90,Real,real_dataset/nature/nature_106.jpg,0,0.04509005323052406,0
+inp,Q90,Real,real_dataset/nature/nature_133.jpg,0,0.03286806866526604,0
+inp,Q90,Real,real_dataset/nature/nature_109.jpg,0,0.021658604964613914,0
+inp,Q90,Real,real_dataset/nature/nature_111.jpg,0,0.1607782244682312,0
+inp,Q90,Real,real_dataset/nature/nature_39.jpg,0,0.037697698920965195,0
+inp,Q90,Real,real_dataset/nature/nature_57.jpg,0,0.7367057800292969,1
+inp,Q90,Real,real_dataset/nature/nature_38.jpg,0,0.09717308729887009,0
+inp,Q90,Real,real_dataset/nature/nature_101.jpg,0,0.16707634925842285,0
+inp,Q90,Real,real_dataset/nature/nature_21.jpg,0,0.0055488827638328075,0
+inp,Q90,Real,real_dataset/nature/nature_110.jpg,0,0.09584322571754456,0
+inp,Q90,SDXL,Ai_generated_dataset/nature/image-6.png,1,0.13020013272762299,0
+inp,Q90,SDXL,Ai_generated_dataset/nature/image-8.png,1,0.6106534004211426,1
+inp,Q90,SDXL,Ai_generated_dataset/nature/image-16.png,1,0.06502935290336609,0
+inp,Q90,SDXL,Ai_generated_dataset/nature/image-39.png,1,0.1679053157567978,0
+inp,Q90,SDXL,Ai_generated_dataset/nature/image-34.png,1,0.756195068359375,1
+inp,Q90,SDXL,Ai_generated_dataset/nature/image-10.png,1,0.7825115323066711,1
+inp,Q90,SDXL,Ai_generated_dataset/nature/image-3.png,1,0.6104745864868164,1
+inp,Q90,SDXL,Ai_generated_dataset/nature/image-48.png,1,0.9301133751869202,1
+inp,Q90,SDXL,Ai_generated_dataset/nature/image-4.png,1,0.27069324254989624,0
+inp,Q90,SDXL,Ai_generated_dataset/nature/image-14.png,1,0.29147472977638245,0
+inp,Q90,Real,real_dataset/people/people_43.jpg,0,0.6411811113357544,1
+inp,Q90,Real,real_dataset/people/people_128.jpg,0,0.06161273270845413,0
+inp,Q90,Real,real_dataset/people/people_110.jpg,0,0.14066198468208313,0
+inp,Q90,Real,real_dataset/people/people_121.jpg,0,0.05379960685968399,0
+inp,Q90,Real,real_dataset/people/people_53.jpg,0,0.06583620607852936,0
+inp,Q90,Real,real_dataset/people/people_24.jpg,0,0.0527547188103199,0
+inp,Q90,Real,real_dataset/people/people_57.jpg,0,0.6208709478378296,1
+inp,Q90,Real,real_dataset/people/people_99.jpg,0,0.023935090750455856,0
+inp,Q90,Real,real_dataset/people/people_115.jpg,0,0.21314939856529236,0
+inp,Q90,Real,real_dataset/people/people_143.jpg,0,0.09152887761592865,0
+inp,Q90,SDXL,Ai_generated_dataset/people/image-2.png,1,0.7197558283805847,1
+inp,Q90,SDXL,Ai_generated_dataset/people/image-13.png,1,0.24194882810115814,0
+inp,Q90,SDXL,Ai_generated_dataset/people/image-14.png,1,0.9896736145019531,1
+inp,Q90,SDXL,Ai_generated_dataset/people/image-9.png,1,0.9296471476554871,1
+inp,Q90,SDXL,Ai_generated_dataset/people/image-26.png,1,0.13005313277244568,0
+inp,Q90,SDXL,Ai_generated_dataset/people/image-19.png,1,0.9961830973625183,1
+inp,Q90,SDXL,Ai_generated_dataset/people/image-23.png,1,0.387270450592041,0
+inp,Q90,SDXL,Ai_generated_dataset/people/image-41.png,1,0.21444806456565857,0
+inp,Q90,SDXL,Ai_generated_dataset/people/image-17.png,1,1.0,1
+inp,Q90,SDXL,Ai_generated_dataset/people/image-35.png,1,0.5422856211662292,1
+inp,Q90,FLUX.1-dev,images/000654.png,1,0.8271346688270569,1
+inp,Q90,FLUX.1-dev,images/000114.png,1,0.22147059440612793,0
+inp,Q90,FLUX.1-dev,images/000025.png,1,0.6168886423110962,1
+inp,Q90,FLUX.1-dev,images/000759.png,1,0.8738515377044678,1
+inp,Q90,FLUX.1-dev,images/000281.png,1,0.9641920924186707,1
+inp,Q90,FLUX.1-dev,images/000250.png,1,0.9925836324691772,1
+inp,Q90,FLUX.1-dev,images/000228.png,1,0.22250591218471527,0
+inp,Q90,FLUX.1-dev,images/000142.png,1,0.3514765501022339,0
+inp,Q90,FLUX.1-dev,images/000754.png,1,0.7529734969139099,1
+inp,Q90,FLUX.1-dev,images/000104.png,1,0.18108126521110535,0
+inp,Q90,FLUX.1-dev,images/000692.png,1,0.9639906287193298,1
+inp,Q90,FLUX.1-dev,images/000758.png,1,0.9819430708885193,1
+inp,Q90,FLUX.1-dev,images/000558.png,1,0.10820750147104263,0
+inp,Q90,FLUX.1-dev,images/000089.png,1,0.512576162815094,1
+inp,Q90,FLUX.1-dev,images/000604.png,1,0.08745543658733368,0
+inp,Q90,FLUX.1-dev,images/000432.png,1,0.1884782761335373,0
+inp,Q90,FLUX.1-dev,images/000032.png,1,0.6911298036575317,1
+inp,Q90,FLUX.1-dev,images/000030.png,1,0.2732866108417511,0
+inp,Q90,FLUX.1-dev,images/000095.png,1,0.041487276554107666,0
+inp,Q90,FLUX.1-dev,images/000223.png,1,0.8940309286117554,1
+inp,Q90,FLUX.1-dev,images/000238.png,1,0.2329142540693283,0
+inp,Q90,FLUX.1-dev,images/000517.png,1,0.9096554517745972,1
+inp,Q90,FLUX.1-dev,images/000616.png,1,0.6651018857955933,1
+inp,Q90,FLUX.1-dev,images/000027.png,1,0.09888806194067001,0
+inp,Q90,FLUX.1-dev,images/000574.png,1,0.9076753854751587,1
+inp,Q90,FLUX.1-dev,images/000203.png,1,0.19372035562992096,0
+inp,Q90,FLUX.1-dev,images/000733.png,1,0.049528054893016815,0
+inp,Q90,FLUX.1-dev,images/000665.png,1,0.5692663788795471,1
+inp,Q90,FLUX.1-dev,images/000718.png,1,0.7867883443832397,1
+inp,Q90,FLUX.1-dev,images/000429.png,1,0.04698988422751427,0
+inp,Q90,FLUX.1-dev,images/000225.png,1,0.4643142819404602,0
+inp,Q90,FLUX.1-dev,images/000459.png,1,0.6395581960678101,1
+inp,Q90,FLUX.1-dev,images/000603.png,1,0.43995213508605957,0
+inp,Q90,FLUX.1-dev,images/000284.png,1,0.9584444761276245,1
+inp,Q90,FLUX.1-dev,images/000006.png,1,0.509490430355072,1
+inp,Q90,FLUX.1-dev,images/000777.png,1,0.4104970693588257,0
+inp,Q90,FLUX.1-dev,images/000163.png,1,0.5292288064956665,1
+inp,Q90,FLUX.1-dev,images/000714.png,1,0.9601097106933594,1
+inp,Q90,FLUX.1-dev,images/000348.png,1,0.10779321938753128,0
+inp,Q90,FLUX.1-dev,images/000159.png,1,0.047164436429739,0
+inp,Q90,FLUX.1-dev,images/000220.png,1,0.7538912296295166,1
+inp,Q90,FLUX.1-dev,images/000781.png,1,0.6064035892486572,1
+inp,Q90,FLUX.1-dev,images/000344.png,1,0.1010919138789177,0
+inp,Q90,FLUX.1-dev,images/000094.png,1,0.3082309067249298,0
+inp,Q90,FLUX.1-dev,images/000389.png,1,0.3624372184276581,0
+inp,Q90,FLUX.1-dev,images/000099.png,1,0.6591466665267944,1
+inp,Q90,FLUX.1-dev,images/000367.png,1,0.28230026364326477,0
+inp,Q90,FLUX.1-dev,images/000352.png,1,0.9945467710494995,1
+inp,Q90,FLUX.1-dev,images/000618.png,1,0.6739619970321655,1
+inp,Q90,FLUX.1-dev,images/000270.png,1,0.2148154079914093,0
+inp,Q90,FLUX.2-dev,images/000654.png,1,0.40814462304115295,0
+inp,Q90,FLUX.2-dev,images/000114.png,1,0.13599689304828644,0
+inp,Q90,FLUX.2-dev,images/000025.png,1,0.1937006711959839,0
+inp,Q90,FLUX.2-dev,images/000759.png,1,0.28825607895851135,0
+inp,Q90,FLUX.2-dev,images/000281.png,1,0.703992486000061,1
+inp,Q90,FLUX.2-dev,images/000250.png,1,0.34856632351875305,0
+inp,Q90,FLUX.2-dev,images/000228.png,1,0.11773060262203217,0
+inp,Q90,FLUX.2-dev,images/000142.png,1,0.18139128386974335,0
+inp,Q90,FLUX.2-dev,images/000754.png,1,0.0738440752029419,0
+inp,Q90,FLUX.2-dev,images/000104.png,1,0.7325432896614075,1
+inp,Q90,FLUX.2-dev,images/000692.png,1,0.579016387462616,1
+inp,Q90,FLUX.2-dev,images/000758.png,1,0.8852820992469788,1
+inp,Q90,FLUX.2-dev,images/000558.png,1,0.2859966456890106,0
+inp,Q90,FLUX.2-dev,images/000089.png,1,0.13312892615795135,0
+inp,Q90,FLUX.2-dev,images/000604.png,1,0.33394166827201843,0
+inp,Q90,FLUX.2-dev,images/000432.png,1,0.2783729135990143,0
+inp,Q90,FLUX.2-dev,images/000032.png,1,0.44962379336357117,0
+inp,Q90,FLUX.2-dev,images/000030.png,1,0.15500608086585999,0
+inp,Q90,FLUX.2-dev,images/000095.png,1,0.07989703863859177,0
+inp,Q90,FLUX.2-dev,images/000223.png,1,0.04791858419775963,0
+inp,Q90,FLUX.2-dev,images/000238.png,1,0.9526451230049133,1
+inp,Q90,FLUX.2-dev,images/000517.png,1,0.3691183626651764,0
+inp,Q90,FLUX.2-dev,images/000616.png,1,0.3783896863460541,0
+inp,Q90,FLUX.2-dev,images/000027.png,1,0.029912039637565613,0
+inp,Q90,FLUX.2-dev,images/000574.png,1,0.7914430499076843,1
+inp,Q90,FLUX.2-dev,images/000203.png,1,0.0030001825653016567,0
+inp,Q90,FLUX.2-dev,images/000733.png,1,0.11736185103654861,0
+inp,Q90,FLUX.2-dev,images/000665.png,1,0.4067560136318207,0
+inp,Q90,FLUX.2-dev,images/000718.png,1,0.33396002650260925,0
+inp,Q90,FLUX.2-dev,images/000429.png,1,0.024025684222579002,0
+inp,Q90,FLUX.2-dev,images/000225.png,1,0.34360644221305847,0
+inp,Q90,FLUX.2-dev,images/000459.png,1,0.44764435291290283,0
+inp,Q90,FLUX.2-dev,images/000603.png,1,0.019629986956715584,0
+inp,Q90,FLUX.2-dev,images/000284.png,1,0.027840815484523773,0
+inp,Q90,FLUX.2-dev,images/000006.png,1,0.0707700252532959,0
+inp,Q90,FLUX.2-dev,images/000777.png,1,0.026548651978373528,0
+inp,Q90,FLUX.2-dev,images/000163.png,1,0.020340528339147568,0
+inp,Q90,FLUX.2-dev,images/000714.png,1,0.7390945553779602,1
+inp,Q90,FLUX.2-dev,images/000348.png,1,0.7130089402198792,1
+inp,Q90,FLUX.2-dev,images/000159.png,1,0.3702697455883026,0
+inp,Q90,FLUX.2-dev,images/000220.png,1,0.25885921716690063,0
+inp,Q90,FLUX.2-dev,images/000781.png,1,0.6630738377571106,1
+inp,Q90,FLUX.2-dev,images/000344.png,1,0.204278364777565,0
+inp,Q90,FLUX.2-dev,images/000094.png,1,0.21795575320720673,0
+inp,Q90,FLUX.2-dev,images/000389.png,1,0.0008513549691997468,0
+inp,Q90,FLUX.2-dev,images/000099.png,1,0.04828697070479393,0
+inp,Q90,FLUX.2-dev,images/000367.png,1,0.23375388979911804,0
+inp,Q90,FLUX.2-dev,images/000352.png,1,0.3796980679035187,0
+inp,Q90,FLUX.2-dev,images/000618.png,1,0.048004042357206345,0
+inp,Q90,FLUX.2-dev,images/000270.png,1,0.2059275507926941,0
+inp,Q90,Qwen-Image,images/000654.png,1,0.4424310028553009,0
+inp,Q90,Qwen-Image,images/000114.png,1,0.3415016531944275,0
+inp,Q90,Qwen-Image,images/000025.png,1,0.08621899783611298,0
+inp,Q90,Qwen-Image,images/000759.png,1,0.44918322563171387,0
+inp,Q90,Qwen-Image,images/000281.png,1,0.16250301897525787,0
+inp,Q90,Qwen-Image,images/000250.png,1,0.6418970227241516,1
+inp,Q90,Qwen-Image,images/000228.png,1,0.1519877314567566,0
+inp,Q90,Qwen-Image,images/000142.png,1,0.1154431626200676,0
+inp,Q90,Qwen-Image,images/000754.png,1,0.12875373661518097,0
+inp,Q90,Qwen-Image,images/000104.png,1,0.6009695529937744,1
+inp,Q90,Qwen-Image,images/000692.png,1,0.37740185856819153,0
+inp,Q90,Qwen-Image,images/000758.png,1,0.9835260510444641,1
+inp,Q90,Qwen-Image,images/000558.png,1,0.10319173336029053,0
+inp,Q90,Qwen-Image,images/000089.png,1,0.21829116344451904,0
+inp,Q90,Qwen-Image,images/000604.png,1,0.09190776199102402,0
+inp,Q90,Qwen-Image,images/000432.png,1,0.20152610540390015,0
+inp,Q90,Qwen-Image,images/000032.png,1,0.23471586406230927,0
+inp,Q90,Qwen-Image,images/000030.png,1,0.5416708588600159,1
+inp,Q90,Qwen-Image,images/000095.png,1,0.17352156341075897,0
+inp,Q90,Qwen-Image,images/000223.png,1,0.23282229900360107,0
+inp,Q90,Qwen-Image,images/000238.png,1,0.11756780743598938,0
+inp,Q90,Qwen-Image,images/000517.png,1,0.09947486221790314,0
+inp,Q90,Qwen-Image,images/000616.png,1,0.04279224947094917,0
+inp,Q90,Qwen-Image,images/000027.png,1,0.055237896740436554,0
+inp,Q90,Qwen-Image,images/000574.png,1,0.8594526052474976,1
+inp,Q90,Qwen-Image,images/000203.png,1,0.3281046152114868,0
+inp,Q90,Qwen-Image,images/000733.png,1,0.029205042868852615,0
+inp,Q90,Qwen-Image,images/000665.png,1,0.8544653654098511,1
+inp,Q90,Qwen-Image,images/000718.png,1,0.195274218916893,0
+inp,Q90,Qwen-Image,images/000429.png,1,0.029274603351950645,0
+inp,Q90,Qwen-Image,images/000225.png,1,0.13834139704704285,0
+inp,Q90,Qwen-Image,images/000459.png,1,0.03396233543753624,0
+inp,Q90,Qwen-Image,images/000603.png,1,0.20481054484844208,0
+inp,Q90,Qwen-Image,images/000284.png,1,0.20684334635734558,0
+inp,Q90,Qwen-Image,images/000006.png,1,0.14741294085979462,0
+inp,Q90,Qwen-Image,images/000777.png,1,0.04912953078746796,0
+inp,Q90,Qwen-Image,images/000163.png,1,0.1488022804260254,0
+inp,Q90,Qwen-Image,images/000714.png,1,0.27477753162384033,0
+inp,Q90,Qwen-Image,images/000348.png,1,0.18527469038963318,0
+inp,Q90,Qwen-Image,images/000159.png,1,0.21824997663497925,0
+inp,Q90,Qwen-Image,images/000220.png,1,0.3147481083869934,0
+inp,Q90,Qwen-Image,images/000781.png,1,0.1509619802236557,0
+inp,Q90,Qwen-Image,images/000344.png,1,0.13595613837242126,0
+inp,Q90,Qwen-Image,images/000094.png,1,0.11544393748044968,0
+inp,Q90,Qwen-Image,images/000389.png,1,0.08928686380386353,0
+inp,Q90,Qwen-Image,images/000099.png,1,0.1271125078201294,0
+inp,Q90,Qwen-Image,images/000367.png,1,0.046113520860672,0
+inp,Q90,Qwen-Image,images/000352.png,1,0.8490900993347168,1
+inp,Q90,Qwen-Image,images/000618.png,1,0.5534042716026306,1
+inp,Q90,Qwen-Image,images/000270.png,1,0.17238613963127136,0
+inp,Q90,Nano Banana Pro,image_0164.png,1,0.7087408304214478,1
+inp,Q90,Nano Banana Pro,image_0029.png,1,0.28711646795272827,0
+inp,Q90,Nano Banana Pro,image_0007.png,1,0.05069539323449135,0
+inp,Q90,Nano Banana Pro,image_0190.png,1,0.04978456720709801,0
+inp,Q90,Nano Banana Pro,image_0071.png,1,0.10136651992797852,0
+inp,Q90,Nano Banana Pro,image_0063.png,1,0.07648290693759918,0
+inp,Q90,Nano Banana Pro,image_0058.png,1,0.14130380749702454,0
+inp,Q90,Nano Banana Pro,image_0036.png,1,0.4315183162689209,0
+inp,Q90,Nano Banana Pro,image_0189.png,1,0.008224246092140675,0
+inp,Q90,Nano Banana Pro,image_0027.png,1,0.000272733363090083,0
+inp,Q90,Nano Banana Pro,image_0174.png,1,0.0311275701969862,0
+inp,Q90,Nano Banana Pro,image_0140.png,1,0.05555126443505287,0
+inp,Q90,Nano Banana Pro,image_0023.png,1,0.034556709229946136,0
+inp,Q90,Nano Banana Pro,image_0152.png,1,0.1991857886314392,0
+inp,Q90,Nano Banana Pro,image_0109.png,1,0.042718950659036636,0
+inp,Q90,Nano Banana Pro,image_0009.png,1,0.021731803193688393,0
+inp,Q90,Nano Banana Pro,image_0008.png,1,0.5083235502243042,1
+inp,Q90,Nano Banana Pro,image_0024.png,1,0.3349572420120239,0
+inp,Q90,Nano Banana Pro,image_0056.png,1,0.3426419496536255,0
+inp,Q90,Nano Banana Pro,image_0060.png,1,0.24659819900989532,0
+inp,Q90,Nano Banana Pro,image_0130.png,1,0.12400656938552856,0
+inp,Q90,Nano Banana Pro,image_0155.png,1,0.05283183231949806,0
+inp,Q90,Nano Banana Pro,image_0198.png,1,0.0066171069629490376,0
+inp,Q90,Nano Banana Pro,image_0144.png,1,0.22907905280590057,0
+inp,Q90,Nano Banana Pro,image_0051.png,1,0.40614715218544006,0
+inp,Q90,Nano Banana Pro,image_0167.png,1,0.181038960814476,0
+inp,Q90,Nano Banana Pro,image_0192.png,1,0.10640541464090347,0
+inp,Q90,Nano Banana Pro,image_0108.png,1,0.1573757529258728,0
+inp,Q90,Nano Banana Pro,image_0057.png,1,0.368936687707901,0
+inp,Q90,Nano Banana Pro,image_0115.png,1,0.5995628237724304,1
+inp,Q90,Nano Banana Pro,image_0151.png,1,0.11327869445085526,0
+inp,Q90,Nano Banana Pro,image_0072.png,1,0.10111360251903534,0
+inp,Q90,Nano Banana Pro,image_0002.png,1,0.01591203548014164,0
+inp,Q90,Nano Banana Pro,image_0041.png,1,0.13336321711540222,0
+inp,Q90,Nano Banana Pro,image_0186.png,1,0.07257138192653656,0
+inp,Q90,Nano Banana Pro,image_0088.png,1,0.017423756420612335,0
+inp,Q90,Nano Banana Pro,image_0169.png,1,0.29622119665145874,0
+inp,Q90,Nano Banana Pro,image_0040.png,1,0.6138269901275635,1
+inp,Q90,Nano Banana Pro,image_0182.png,1,0.23640497028827667,0
+inp,Q90,Nano Banana Pro,image_0087.png,1,0.055723484605550766,0
+inp,Q90,Nano Banana Pro,image_0191.png,1,0.07794477045536041,0
+inp,Q90,Nano Banana Pro,image_0183.png,1,0.29482007026672363,0
+inp,Q90,Nano Banana Pro,image_0098.png,1,0.849159836769104,1
+inp,Q90,Nano Banana Pro,image_0025.png,1,0.49959781765937805,0
+inp,Q90,Nano Banana Pro,image_0092.png,1,0.00037002324825152755,0
+inp,Q90,Nano Banana Pro,image_0089.png,1,0.33438801765441895,0
+inp,Q90,Nano Banana Pro,image_0068.png,1,0.05957721918821335,0
+inp,Q90,Nano Banana Pro,image_0012.png,1,0.02647542580962181,0
+inp,Q90,Nano Banana Pro,image_0118.png,1,0.13015735149383545,0
+inp,Q90,Nano Banana Pro,image_0138.png,1,0.47540706396102905,0
+inp,Q90-Q50,Real,real_dataset/animals/animals_49.jpg,0,0.39460304379463196,0
+inp,Q90-Q50,Real,real_dataset/animals/animals_54.jpg,0,0.14992348849773407,0
+inp,Q90-Q50,Real,real_dataset/animals/animals_45.jpg,0,0.015375349670648575,0
+inp,Q90-Q50,Real,real_dataset/animals/animals_112.jpg,0,0.0035761489998549223,0
+inp,Q90-Q50,Real,real_dataset/animals/animals_3.jpg,0,0.15747925639152527,0
+inp,Q90-Q50,Real,real_dataset/animals/animals_4.jpg,0,0.021263806149363518,0
+inp,Q90-Q50,Real,real_dataset/animals/animals_2.jpg,0,0.12955842912197113,0
+inp,Q90-Q50,Real,real_dataset/animals/animals_28.jpg,0,0.004545930307358503,0
+inp,Q90-Q50,Real,real_dataset/animals/animals_135.jpg,0,0.12798604369163513,0
+inp,Q90-Q50,Real,real_dataset/animals/animals_24.jpg,0,0.02394399233162403,0
+inp,Q90-Q50,SDXL,Ai_generated_dataset/animals/image-31.png,1,0.9194003343582153,1
+inp,Q90-Q50,SDXL,Ai_generated_dataset/animals/image-19.png,1,0.16663441061973572,0
+inp,Q90-Q50,SDXL,Ai_generated_dataset/animals/image-21.png,1,0.9999284744262695,1
+inp,Q90-Q50,SDXL,Ai_generated_dataset/animals/image-49.png,1,0.3841722905635834,0
+inp,Q90-Q50,SDXL,Ai_generated_dataset/animals/image-28.png,1,0.12914590537548065,0
+inp,Q90-Q50,SDXL,Ai_generated_dataset/animals/image-47.png,1,0.39328721165657043,0
+inp,Q90-Q50,SDXL,Ai_generated_dataset/animals/image-16.png,1,0.9911851286888123,1
+inp,Q90-Q50,SDXL,Ai_generated_dataset/animals/image-50.png,1,0.14602743089199066,0
+inp,Q90-Q50,SDXL,Ai_generated_dataset/animals/image-20.png,1,0.9999998807907104,1
+inp,Q90-Q50,SDXL,Ai_generated_dataset/animals/image-4.png,1,0.9697059392929077,1
+inp,Q90-Q50,Real,real_dataset/city/city_127.jpg,0,0.095951609313488,0
+inp,Q90-Q50,Real,real_dataset/city/city_30.jpg,0,0.22570021450519562,0
+inp,Q90-Q50,Real,real_dataset/city/city_5.jpg,0,0.08801309764385223,0
+inp,Q90-Q50,Real,real_dataset/city/city_133.jpg,0,0.1286298632621765,0
+inp,Q90-Q50,Real,real_dataset/city/city_135.jpg,0,0.8760935664176941,1
+inp,Q90-Q50,Real,real_dataset/city/city_116.jpg,0,0.048251572996377945,0
+inp,Q90-Q50,Real,real_dataset/city/city_62.jpg,0,0.2555677592754364,0
+inp,Q90-Q50,Real,real_dataset/city/city_129.jpg,0,0.18403635919094086,0
+inp,Q90-Q50,Real,real_dataset/city/city_131.jpg,0,0.5033068656921387,1
+inp,Q90-Q50,Real,real_dataset/city/city_100.jpg,0,0.13535632193088531,0
+inp,Q90-Q50,SDXL,Ai_generated_dataset/city/image-31.png,1,0.8235061764717102,1
+inp,Q90-Q50,SDXL,Ai_generated_dataset/city/image-24.png,1,0.9997617602348328,1
+inp,Q90-Q50,SDXL,Ai_generated_dataset/city/image-50.png,1,0.9471299648284912,1
+inp,Q90-Q50,SDXL,Ai_generated_dataset/city/image-30.png,1,0.9999768733978271,1
+inp,Q90-Q50,SDXL,Ai_generated_dataset/city/image-18.png,1,0.9999994039535522,1
+inp,Q90-Q50,SDXL,Ai_generated_dataset/city/image-25.png,1,0.9890066385269165,1
+inp,Q90-Q50,SDXL,Ai_generated_dataset/city/image-4.png,1,0.9993019104003906,1
+inp,Q90-Q50,SDXL,Ai_generated_dataset/city/image-22.png,1,0.9997126460075378,1
+inp,Q90-Q50,SDXL,Ai_generated_dataset/city/image-41.png,1,0.9993677735328674,1
+inp,Q90-Q50,SDXL,Ai_generated_dataset/city/image-14.png,1,0.989063560962677,1
+inp,Q90-Q50,Real,real_dataset/food/food_15.jpg,0,0.0419139601290226,0
+inp,Q90-Q50,Real,real_dataset/food/food_67.jpg,0,0.10670829564332962,0
+inp,Q90-Q50,Real,real_dataset/food/food_149.jpg,0,0.5059905648231506,1
+inp,Q90-Q50,Real,real_dataset/food/food_8.jpg,0,0.4619249701499939,0
+inp,Q90-Q50,Real,real_dataset/food/food_117.jpg,0,0.06578942388296127,0
+inp,Q90-Q50,Real,real_dataset/food/food_23.jpg,0,0.010958378203213215,0
+inp,Q90-Q50,Real,real_dataset/food/food_142.jpg,0,0.08679749071598053,0
+inp,Q90-Q50,Real,real_dataset/food/food_119.jpg,0,0.0912896990776062,0
+inp,Q90-Q50,Real,real_dataset/food/food_79.jpg,0,0.035806793719530106,0
+inp,Q90-Q50,Real,real_dataset/food/food_29.jpg,0,0.072406105697155,0
+inp,Q90-Q50,SDXL,Ai_generated_dataset/food/image-11.png,1,0.9999954700469971,1
+inp,Q90-Q50,SDXL,Ai_generated_dataset/food/image-19.png,1,0.9975088834762573,1
+inp,Q90-Q50,SDXL,Ai_generated_dataset/food/image-21.png,1,0.1546313464641571,0
+inp,Q90-Q50,SDXL,Ai_generated_dataset/food/image-23.png,1,0.5342121124267578,1
+inp,Q90-Q50,SDXL,Ai_generated_dataset/food/image-28.png,1,0.9741631150245667,1
+inp,Q90-Q50,SDXL,Ai_generated_dataset/food/image-24.png,1,0.9709441661834717,1
+inp,Q90-Q50,SDXL,Ai_generated_dataset/food/image-9.png,1,0.9795548319816589,1
+inp,Q90-Q50,SDXL,Ai_generated_dataset/food/image-3.png,1,0.9659498333930969,1
+inp,Q90-Q50,SDXL,Ai_generated_dataset/food/image-46.png,1,0.8876161575317383,1
+inp,Q90-Q50,SDXL,Ai_generated_dataset/food/image-47.png,1,0.9999998807907104,1
+inp,Q90-Q50,Real,real_dataset/nature/nature_106.jpg,0,0.04241213575005531,0
+inp,Q90-Q50,Real,real_dataset/nature/nature_133.jpg,0,0.055408138781785965,0
+inp,Q90-Q50,Real,real_dataset/nature/nature_109.jpg,0,0.02417508326470852,0
+inp,Q90-Q50,Real,real_dataset/nature/nature_111.jpg,0,0.14330653846263885,0
+inp,Q90-Q50,Real,real_dataset/nature/nature_39.jpg,0,0.07393374294042587,0
+inp,Q90-Q50,Real,real_dataset/nature/nature_57.jpg,0,0.06678762286901474,0
+inp,Q90-Q50,Real,real_dataset/nature/nature_38.jpg,0,0.09563107043504715,0
+inp,Q90-Q50,Real,real_dataset/nature/nature_101.jpg,0,0.13801832497119904,0
+inp,Q90-Q50,Real,real_dataset/nature/nature_21.jpg,0,0.009859925135970116,0
+inp,Q90-Q50,Real,real_dataset/nature/nature_110.jpg,0,0.08558513969182968,0
+inp,Q90-Q50,SDXL,Ai_generated_dataset/nature/image-6.png,1,0.1197756826877594,0
+inp,Q90-Q50,SDXL,Ai_generated_dataset/nature/image-8.png,1,0.4146398603916168,0
+inp,Q90-Q50,SDXL,Ai_generated_dataset/nature/image-16.png,1,0.055088043212890625,0
+inp,Q90-Q50,SDXL,Ai_generated_dataset/nature/image-39.png,1,0.1611923724412918,0
+inp,Q90-Q50,SDXL,Ai_generated_dataset/nature/image-34.png,1,0.8142269253730774,1
+inp,Q90-Q50,SDXL,Ai_generated_dataset/nature/image-10.png,1,0.6456367373466492,1
+inp,Q90-Q50,SDXL,Ai_generated_dataset/nature/image-3.png,1,0.41782495379447937,0
+inp,Q90-Q50,SDXL,Ai_generated_dataset/nature/image-48.png,1,0.8918145298957825,1
+inp,Q90-Q50,SDXL,Ai_generated_dataset/nature/image-4.png,1,0.24709831178188324,0
+inp,Q90-Q50,SDXL,Ai_generated_dataset/nature/image-14.png,1,0.18209683895111084,0
+inp,Q90-Q50,Real,real_dataset/people/people_43.jpg,0,0.34975317120552063,0
+inp,Q90-Q50,Real,real_dataset/people/people_128.jpg,0,0.05683089792728424,0
+inp,Q90-Q50,Real,real_dataset/people/people_110.jpg,0,0.12407442182302475,0
+inp,Q90-Q50,Real,real_dataset/people/people_121.jpg,0,0.041330330073833466,0
+inp,Q90-Q50,Real,real_dataset/people/people_53.jpg,0,0.06411466747522354,0
+inp,Q90-Q50,Real,real_dataset/people/people_24.jpg,0,0.05158238485455513,0
+inp,Q90-Q50,Real,real_dataset/people/people_57.jpg,0,0.37652790546417236,0
+inp,Q90-Q50,Real,real_dataset/people/people_99.jpg,0,0.04992951825261116,0
+inp,Q90-Q50,Real,real_dataset/people/people_115.jpg,0,0.07596760988235474,0
+inp,Q90-Q50,Real,real_dataset/people/people_143.jpg,0,0.08994932472705841,0
+inp,Q90-Q50,SDXL,Ai_generated_dataset/people/image-2.png,1,0.70098876953125,1
+inp,Q90-Q50,SDXL,Ai_generated_dataset/people/image-13.png,1,0.23895233869552612,0
+inp,Q90-Q50,SDXL,Ai_generated_dataset/people/image-14.png,1,0.9931783676147461,1
+inp,Q90-Q50,SDXL,Ai_generated_dataset/people/image-9.png,1,0.964917778968811,1
+inp,Q90-Q50,SDXL,Ai_generated_dataset/people/image-26.png,1,0.08556312322616577,0
+inp,Q90-Q50,SDXL,Ai_generated_dataset/people/image-19.png,1,0.9948216676712036,1
+inp,Q90-Q50,SDXL,Ai_generated_dataset/people/image-23.png,1,0.3374781012535095,0
+inp,Q90-Q50,SDXL,Ai_generated_dataset/people/image-41.png,1,0.43002796173095703,0
+inp,Q90-Q50,SDXL,Ai_generated_dataset/people/image-17.png,1,1.0,1
+inp,Q90-Q50,SDXL,Ai_generated_dataset/people/image-35.png,1,0.519579291343689,1
+inp,Q90-Q50,FLUX.1-dev,images/000654.png,1,0.45950940251350403,0
+inp,Q90-Q50,FLUX.1-dev,images/000114.png,1,0.20162154734134674,0
+inp,Q90-Q50,FLUX.1-dev,images/000025.png,1,0.46449393033981323,0
+inp,Q90-Q50,FLUX.1-dev,images/000759.png,1,0.7568376064300537,1
+inp,Q90-Q50,FLUX.1-dev,images/000281.png,1,0.9405642151832581,1
+inp,Q90-Q50,FLUX.1-dev,images/000250.png,1,0.990844190120697,1
+inp,Q90-Q50,FLUX.1-dev,images/000228.png,1,0.09730900824069977,0
+inp,Q90-Q50,FLUX.1-dev,images/000142.png,1,0.2501344084739685,0
+inp,Q90-Q50,FLUX.1-dev,images/000754.png,1,0.6843070983886719,1
+inp,Q90-Q50,FLUX.1-dev,images/000104.png,1,0.1025315597653389,0
+inp,Q90-Q50,FLUX.1-dev,images/000692.png,1,0.8416057825088501,1
+inp,Q90-Q50,FLUX.1-dev,images/000758.png,1,0.9609768390655518,1
+inp,Q90-Q50,FLUX.1-dev,images/000558.png,1,0.15155434608459473,0
+inp,Q90-Q50,FLUX.1-dev,images/000089.png,1,0.6174667477607727,1
+inp,Q90-Q50,FLUX.1-dev,images/000604.png,1,0.08684872090816498,0
+inp,Q90-Q50,FLUX.1-dev,images/000432.png,1,0.18155424296855927,0
+inp,Q90-Q50,FLUX.1-dev,images/000032.png,1,0.6506481766700745,1
+inp,Q90-Q50,FLUX.1-dev,images/000030.png,1,0.2763430178165436,0
+inp,Q90-Q50,FLUX.1-dev,images/000095.png,1,0.03639884293079376,0
+inp,Q90-Q50,FLUX.1-dev,images/000223.png,1,0.8544753193855286,1
+inp,Q90-Q50,FLUX.1-dev,images/000238.png,1,0.20559880137443542,0
+inp,Q90-Q50,FLUX.1-dev,images/000517.png,1,0.8367642760276794,1
+inp,Q90-Q50,FLUX.1-dev,images/000616.png,1,0.5289363861083984,1
+inp,Q90-Q50,FLUX.1-dev,images/000027.png,1,0.10815702378749847,0
+inp,Q90-Q50,FLUX.1-dev,images/000574.png,1,0.845893383026123,1
+inp,Q90-Q50,FLUX.1-dev,images/000203.png,1,0.125569686293602,0
+inp,Q90-Q50,FLUX.1-dev,images/000733.png,1,0.04294336959719658,0
+inp,Q90-Q50,FLUX.1-dev,images/000665.png,1,0.521223247051239,1
+inp,Q90-Q50,FLUX.1-dev,images/000718.png,1,0.7476642727851868,1
+inp,Q90-Q50,FLUX.1-dev,images/000429.png,1,0.09283704310655594,0
+inp,Q90-Q50,FLUX.1-dev,images/000225.png,1,0.5317295789718628,1
+inp,Q90-Q50,FLUX.1-dev,images/000459.png,1,0.5899853706359863,1
+inp,Q90-Q50,FLUX.1-dev,images/000603.png,1,0.46071529388427734,0
+inp,Q90-Q50,FLUX.1-dev,images/000284.png,1,0.9331881999969482,1
+inp,Q90-Q50,FLUX.1-dev,images/000006.png,1,0.554639458656311,1
+inp,Q90-Q50,FLUX.1-dev,images/000777.png,1,0.4622151553630829,0
+inp,Q90-Q50,FLUX.1-dev,images/000163.png,1,0.43125978112220764,0
+inp,Q90-Q50,FLUX.1-dev,images/000714.png,1,0.8089975714683533,1
+inp,Q90-Q50,FLUX.1-dev,images/000348.png,1,0.19894887506961823,0
+inp,Q90-Q50,FLUX.1-dev,images/000159.png,1,0.08344163000583649,0
+inp,Q90-Q50,FLUX.1-dev,images/000220.png,1,0.5363167524337769,1
+inp,Q90-Q50,FLUX.1-dev,images/000781.png,1,0.43917232751846313,0
+inp,Q90-Q50,FLUX.1-dev,images/000344.png,1,0.14660897850990295,0
+inp,Q90-Q50,FLUX.1-dev,images/000094.png,1,0.2776425778865814,0
+inp,Q90-Q50,FLUX.1-dev,images/000389.png,1,0.3167157769203186,0
+inp,Q90-Q50,FLUX.1-dev,images/000099.png,1,0.5868103504180908,1
+inp,Q90-Q50,FLUX.1-dev,images/000367.png,1,0.3692512810230255,0
+inp,Q90-Q50,FLUX.1-dev,images/000352.png,1,0.9924863576889038,1
+inp,Q90-Q50,FLUX.1-dev,images/000618.png,1,0.5365884304046631,1
+inp,Q90-Q50,FLUX.1-dev,images/000270.png,1,0.16211985051631927,0
+inp,Q90-Q50,FLUX.2-dev,images/000654.png,1,0.2522587478160858,0
+inp,Q90-Q50,FLUX.2-dev,images/000114.png,1,0.13214580714702606,0
+inp,Q90-Q50,FLUX.2-dev,images/000025.png,1,0.1066606268286705,0
+inp,Q90-Q50,FLUX.2-dev,images/000759.png,1,0.2662447988986969,0
+inp,Q90-Q50,FLUX.2-dev,images/000281.png,1,0.5258117318153381,1
+inp,Q90-Q50,FLUX.2-dev,images/000250.png,1,0.3926425576210022,0
+inp,Q90-Q50,FLUX.2-dev,images/000228.png,1,0.0867755338549614,0
+inp,Q90-Q50,FLUX.2-dev,images/000142.png,1,0.12853051722049713,0
+inp,Q90-Q50,FLUX.2-dev,images/000754.png,1,0.0913974866271019,0
+inp,Q90-Q50,FLUX.2-dev,images/000104.png,1,0.701786458492279,1
+inp,Q90-Q50,FLUX.2-dev,images/000692.png,1,0.5644760727882385,1
+inp,Q90-Q50,FLUX.2-dev,images/000758.png,1,0.832233726978302,1
+inp,Q90-Q50,FLUX.2-dev,images/000558.png,1,0.15894953906536102,0
+inp,Q90-Q50,FLUX.2-dev,images/000089.png,1,0.12550559639930725,0
+inp,Q90-Q50,FLUX.2-dev,images/000604.png,1,0.5454421043395996,1
+inp,Q90-Q50,FLUX.2-dev,images/000432.png,1,0.2589426636695862,0
+inp,Q90-Q50,FLUX.2-dev,images/000032.png,1,0.21825535595417023,0
+inp,Q90-Q50,FLUX.2-dev,images/000030.png,1,0.12300758808851242,0
+inp,Q90-Q50,FLUX.2-dev,images/000095.png,1,0.05740496143698692,0
+inp,Q90-Q50,FLUX.2-dev,images/000223.png,1,0.043237101286649704,0
+inp,Q90-Q50,FLUX.2-dev,images/000238.png,1,0.9264785051345825,1
+inp,Q90-Q50,FLUX.2-dev,images/000517.png,1,0.2653298079967499,0
+inp,Q90-Q50,FLUX.2-dev,images/000616.png,1,0.2590499520301819,0
+inp,Q90-Q50,FLUX.2-dev,images/000027.png,1,0.03188556805253029,0
+inp,Q90-Q50,FLUX.2-dev,images/000574.png,1,0.8419836163520813,1
+inp,Q90-Q50,FLUX.2-dev,images/000203.png,1,0.0046990723349153996,0
+inp,Q90-Q50,FLUX.2-dev,images/000733.png,1,0.11350882053375244,0
+inp,Q90-Q50,FLUX.2-dev,images/000665.png,1,0.4413171708583832,0
+inp,Q90-Q50,FLUX.2-dev,images/000718.png,1,0.2764519453048706,0
+inp,Q90-Q50,FLUX.2-dev,images/000429.png,1,0.03587859496474266,0
+inp,Q90-Q50,FLUX.2-dev,images/000225.png,1,0.2951202392578125,0
+inp,Q90-Q50,FLUX.2-dev,images/000459.png,1,0.2373381108045578,0
+inp,Q90-Q50,FLUX.2-dev,images/000603.png,1,0.025629598647356033,0
+inp,Q90-Q50,FLUX.2-dev,images/000284.png,1,0.026216480880975723,0
+inp,Q90-Q50,FLUX.2-dev,images/000006.png,1,0.06641325354576111,0
+inp,Q90-Q50,FLUX.2-dev,images/000777.png,1,0.0541222020983696,0
+inp,Q90-Q50,FLUX.2-dev,images/000163.png,1,0.009903616271913052,0
+inp,Q90-Q50,FLUX.2-dev,images/000714.png,1,0.3850187659263611,0
+inp,Q90-Q50,FLUX.2-dev,images/000348.png,1,0.513260006904602,1
+inp,Q90-Q50,FLUX.2-dev,images/000159.png,1,0.4235648214817047,0
+inp,Q90-Q50,FLUX.2-dev,images/000220.png,1,0.18632645905017853,0
+inp,Q90-Q50,FLUX.2-dev,images/000781.png,1,0.6183568239212036,1
+inp,Q90-Q50,FLUX.2-dev,images/000344.png,1,0.18138369917869568,0
+inp,Q90-Q50,FLUX.2-dev,images/000094.png,1,0.11528187245130539,0
+inp,Q90-Q50,FLUX.2-dev,images/000389.png,1,0.0010771633824333549,0
+inp,Q90-Q50,FLUX.2-dev,images/000099.png,1,0.08768323063850403,0
+inp,Q90-Q50,FLUX.2-dev,images/000367.png,1,0.2571806013584137,0
+inp,Q90-Q50,FLUX.2-dev,images/000352.png,1,0.27026334404945374,0
+inp,Q90-Q50,FLUX.2-dev,images/000618.png,1,0.05891495943069458,0
+inp,Q90-Q50,FLUX.2-dev,images/000270.png,1,0.06480851024389267,0
+inp,Q90-Q50,Qwen-Image,images/000654.png,1,0.4293225407600403,0
+inp,Q90-Q50,Qwen-Image,images/000114.png,1,0.35733702778816223,0
+inp,Q90-Q50,Qwen-Image,images/000025.png,1,0.057471875101327896,0
+inp,Q90-Q50,Qwen-Image,images/000759.png,1,0.45855453610420227,0
+inp,Q90-Q50,Qwen-Image,images/000281.png,1,0.3372182846069336,0
+inp,Q90-Q50,Qwen-Image,images/000250.png,1,0.4251707196235657,0
+inp,Q90-Q50,Qwen-Image,images/000228.png,1,0.14307689666748047,0
+inp,Q90-Q50,Qwen-Image,images/000142.png,1,0.13440021872520447,0
+inp,Q90-Q50,Qwen-Image,images/000754.png,1,0.23939615488052368,0
+inp,Q90-Q50,Qwen-Image,images/000104.png,1,0.6033076643943787,1
+inp,Q90-Q50,Qwen-Image,images/000692.png,1,0.5343413949012756,1
+inp,Q90-Q50,Qwen-Image,images/000758.png,1,0.9854063987731934,1
+inp,Q90-Q50,Qwen-Image,images/000558.png,1,0.11192245781421661,0
+inp,Q90-Q50,Qwen-Image,images/000089.png,1,0.12327533960342407,0
+inp,Q90-Q50,Qwen-Image,images/000604.png,1,0.10925564169883728,0
+inp,Q90-Q50,Qwen-Image,images/000432.png,1,0.25100386142730713,0
+inp,Q90-Q50,Qwen-Image,images/000032.png,1,0.11022892594337463,0
+inp,Q90-Q50,Qwen-Image,images/000030.png,1,0.47887009382247925,0
+inp,Q90-Q50,Qwen-Image,images/000095.png,1,0.15088006854057312,0
+inp,Q90-Q50,Qwen-Image,images/000223.png,1,0.13738980889320374,0
+inp,Q90-Q50,Qwen-Image,images/000238.png,1,0.1382482498884201,0
+inp,Q90-Q50,Qwen-Image,images/000517.png,1,0.0989859402179718,0
+inp,Q90-Q50,Qwen-Image,images/000616.png,1,0.05605321004986763,0
+inp,Q90-Q50,Qwen-Image,images/000027.png,1,0.051433175802230835,0
+inp,Q90-Q50,Qwen-Image,images/000574.png,1,0.8573975563049316,1
+inp,Q90-Q50,Qwen-Image,images/000203.png,1,0.294605016708374,0
+inp,Q90-Q50,Qwen-Image,images/000733.png,1,0.029870005324482918,0
+inp,Q90-Q50,Qwen-Image,images/000665.png,1,0.8804693222045898,1
+inp,Q90-Q50,Qwen-Image,images/000718.png,1,0.13657715916633606,0
+inp,Q90-Q50,Qwen-Image,images/000429.png,1,0.05134463682770729,0
+inp,Q90-Q50,Qwen-Image,images/000225.png,1,0.14847895503044128,0
+inp,Q90-Q50,Qwen-Image,images/000459.png,1,0.0358290933072567,0
+inp,Q90-Q50,Qwen-Image,images/000603.png,1,0.15150050818920135,0
+inp,Q90-Q50,Qwen-Image,images/000284.png,1,0.1563456505537033,0
+inp,Q90-Q50,Qwen-Image,images/000006.png,1,0.13917864859104156,0
+inp,Q90-Q50,Qwen-Image,images/000777.png,1,0.06326360255479813,0
+inp,Q90-Q50,Qwen-Image,images/000163.png,1,0.11057659983634949,0
+inp,Q90-Q50,Qwen-Image,images/000714.png,1,0.27999526262283325,0
+inp,Q90-Q50,Qwen-Image,images/000348.png,1,0.2211434245109558,0
+inp,Q90-Q50,Qwen-Image,images/000159.png,1,0.07160136103630066,0
+inp,Q90-Q50,Qwen-Image,images/000220.png,1,0.3012303113937378,0
+inp,Q90-Q50,Qwen-Image,images/000781.png,1,0.11160522699356079,0
+inp,Q90-Q50,Qwen-Image,images/000344.png,1,0.0942988246679306,0
+inp,Q90-Q50,Qwen-Image,images/000094.png,1,0.08094197511672974,0
+inp,Q90-Q50,Qwen-Image,images/000389.png,1,0.10022662580013275,0
+inp,Q90-Q50,Qwen-Image,images/000099.png,1,0.09819283336400986,0
+inp,Q90-Q50,Qwen-Image,images/000367.png,1,0.0592130646109581,0
+inp,Q90-Q50,Qwen-Image,images/000352.png,1,0.8402023315429688,1
+inp,Q90-Q50,Qwen-Image,images/000618.png,1,0.5314898490905762,1
+inp,Q90-Q50,Qwen-Image,images/000270.png,1,0.044295016676187515,0
+inp,Q90-Q50,Nano Banana Pro,image_0164.png,1,0.6701827645301819,1
+inp,Q90-Q50,Nano Banana Pro,image_0029.png,1,0.1872277408838272,0
+inp,Q90-Q50,Nano Banana Pro,image_0007.png,1,0.05753399804234505,0
+inp,Q90-Q50,Nano Banana Pro,image_0190.png,1,0.11048347502946854,0
+inp,Q90-Q50,Nano Banana Pro,image_0071.png,1,0.10193832963705063,0
+inp,Q90-Q50,Nano Banana Pro,image_0063.png,1,0.09968327730894089,0
+inp,Q90-Q50,Nano Banana Pro,image_0058.png,1,0.16075201332569122,0
+inp,Q90-Q50,Nano Banana Pro,image_0036.png,1,0.3776662051677704,0
+inp,Q90-Q50,Nano Banana Pro,image_0189.png,1,0.012789338827133179,0
+inp,Q90-Q50,Nano Banana Pro,image_0027.png,1,0.00074858742300421,0
+inp,Q90-Q50,Nano Banana Pro,image_0174.png,1,0.15489324927330017,0
+inp,Q90-Q50,Nano Banana Pro,image_0140.png,1,0.0710587352514267,0
+inp,Q90-Q50,Nano Banana Pro,image_0023.png,1,0.04852179437875748,0
+inp,Q90-Q50,Nano Banana Pro,image_0152.png,1,0.20006009936332703,0
+inp,Q90-Q50,Nano Banana Pro,image_0109.png,1,0.07112523913383484,0
+inp,Q90-Q50,Nano Banana Pro,image_0009.png,1,0.05257141962647438,0
+inp,Q90-Q50,Nano Banana Pro,image_0008.png,1,0.7006496787071228,1
+inp,Q90-Q50,Nano Banana Pro,image_0024.png,1,0.30184611678123474,0
+inp,Q90-Q50,Nano Banana Pro,image_0056.png,1,0.1510934978723526,0
+inp,Q90-Q50,Nano Banana Pro,image_0060.png,1,0.2918336093425751,0
+inp,Q90-Q50,Nano Banana Pro,image_0130.png,1,0.1340106725692749,0
+inp,Q90-Q50,Nano Banana Pro,image_0155.png,1,0.05191205069422722,0
+inp,Q90-Q50,Nano Banana Pro,image_0198.png,1,0.011719263158738613,0
+inp,Q90-Q50,Nano Banana Pro,image_0144.png,1,0.20252595841884613,0
+inp,Q90-Q50,Nano Banana Pro,image_0051.png,1,0.3719768524169922,0
+inp,Q90-Q50,Nano Banana Pro,image_0167.png,1,0.1901216208934784,0
+inp,Q90-Q50,Nano Banana Pro,image_0192.png,1,0.09473397582769394,0
+inp,Q90-Q50,Nano Banana Pro,image_0108.png,1,0.1107434332370758,0
+inp,Q90-Q50,Nano Banana Pro,image_0057.png,1,0.2988602817058563,0
+inp,Q90-Q50,Nano Banana Pro,image_0115.png,1,0.5017150640487671,1
+inp,Q90-Q50,Nano Banana Pro,image_0151.png,1,0.16903482377529144,0
+inp,Q90-Q50,Nano Banana Pro,image_0072.png,1,0.2082933932542801,0
+inp,Q90-Q50,Nano Banana Pro,image_0002.png,1,0.025618426501750946,0
+inp,Q90-Q50,Nano Banana Pro,image_0041.png,1,0.0876302495598793,0
+inp,Q90-Q50,Nano Banana Pro,image_0186.png,1,0.06556066870689392,0
+inp,Q90-Q50,Nano Banana Pro,image_0088.png,1,0.01863999292254448,0
+inp,Q90-Q50,Nano Banana Pro,image_0169.png,1,0.2912820279598236,0
+inp,Q90-Q50,Nano Banana Pro,image_0040.png,1,0.5912877917289734,1
+inp,Q90-Q50,Nano Banana Pro,image_0182.png,1,0.2519853413105011,0
+inp,Q90-Q50,Nano Banana Pro,image_0087.png,1,0.05858362466096878,0
+inp,Q90-Q50,Nano Banana Pro,image_0191.png,1,0.08623094856739044,0
+inp,Q90-Q50,Nano Banana Pro,image_0183.png,1,0.2389713078737259,0
+inp,Q90-Q50,Nano Banana Pro,image_0098.png,1,0.8641054630279541,1
+inp,Q90-Q50,Nano Banana Pro,image_0025.png,1,0.470799058675766,0
+inp,Q90-Q50,Nano Banana Pro,image_0092.png,1,0.0006019360735081136,0
+inp,Q90-Q50,Nano Banana Pro,image_0089.png,1,0.32918673753738403,0
+inp,Q90-Q50,Nano Banana Pro,image_0068.png,1,0.11527588963508606,0
+inp,Q90-Q50,Nano Banana Pro,image_0012.png,1,0.025312811136245728,0
+inp,Q90-Q50,Nano Banana Pro,image_0118.png,1,0.11680269986391068,0
+inp,Q90-Q50,Nano Banana Pro,image_0138.png,1,0.46128377318382263,0
+inp,no-extra,Real,real_dataset/animals/animals_49.jpg,0,0.7899422645568848,1
+inp,no-extra,Real,real_dataset/animals/animals_54.jpg,0,0.1476980298757553,0
+inp,no-extra,Real,real_dataset/animals/animals_45.jpg,0,0.003874481888487935,0
+inp,no-extra,Real,real_dataset/animals/animals_112.jpg,0,0.009642832912504673,0
+inp,no-extra,Real,real_dataset/animals/animals_3.jpg,0,0.33675891160964966,0
+inp,no-extra,Real,real_dataset/animals/animals_4.jpg,0,0.010616294108331203,0
+inp,no-extra,Real,real_dataset/animals/animals_2.jpg,0,0.7339112758636475,1
+inp,no-extra,Real,real_dataset/animals/animals_28.jpg,0,0.046283796429634094,0
+inp,no-extra,Real,real_dataset/animals/animals_135.jpg,0,0.08868664503097534,0
+inp,no-extra,Real,real_dataset/animals/animals_24.jpg,0,0.03619036450982094,0
+inp,no-extra,SDXL,Ai_generated_dataset/animals/image-31.png,1,0.994305431842804,1
+inp,no-extra,SDXL,Ai_generated_dataset/animals/image-19.png,1,0.3156769275665283,0
+inp,no-extra,SDXL,Ai_generated_dataset/animals/image-21.png,1,0.9999769926071167,1
+inp,no-extra,SDXL,Ai_generated_dataset/animals/image-49.png,1,0.5063649415969849,1
+inp,no-extra,SDXL,Ai_generated_dataset/animals/image-28.png,1,0.12039884924888611,0
+inp,no-extra,SDXL,Ai_generated_dataset/animals/image-47.png,1,0.657699704170227,1
+inp,no-extra,SDXL,Ai_generated_dataset/animals/image-16.png,1,0.9905000329017639,1
+inp,no-extra,SDXL,Ai_generated_dataset/animals/image-50.png,1,0.050902944058179855,0
+inp,no-extra,SDXL,Ai_generated_dataset/animals/image-20.png,1,1.0,1
+inp,no-extra,SDXL,Ai_generated_dataset/animals/image-4.png,1,0.9990405440330505,1
+inp,no-extra,Real,real_dataset/city/city_127.jpg,0,0.11927900463342667,0
+inp,no-extra,Real,real_dataset/city/city_30.jpg,0,0.5953415036201477,1
+inp,no-extra,Real,real_dataset/city/city_5.jpg,0,0.10157506167888641,0
+inp,no-extra,Real,real_dataset/city/city_133.jpg,0,0.35363632440567017,0
+inp,no-extra,Real,real_dataset/city/city_135.jpg,0,0.9529131650924683,1
+inp,no-extra,Real,real_dataset/city/city_116.jpg,0,0.20662231743335724,0
+inp,no-extra,Real,real_dataset/city/city_62.jpg,0,0.3362353444099426,0
+inp,no-extra,Real,real_dataset/city/city_129.jpg,0,0.16527920961380005,0
+inp,no-extra,Real,real_dataset/city/city_131.jpg,0,0.7920659184455872,1
+inp,no-extra,Real,real_dataset/city/city_100.jpg,0,0.23527635633945465,0
+inp,no-extra,SDXL,Ai_generated_dataset/city/image-31.png,1,0.9786294102668762,1
+inp,no-extra,SDXL,Ai_generated_dataset/city/image-24.png,1,0.9999997615814209,1
+inp,no-extra,SDXL,Ai_generated_dataset/city/image-50.png,1,0.9662225842475891,1
+inp,no-extra,SDXL,Ai_generated_dataset/city/image-30.png,1,0.9999916553497314,1
+inp,no-extra,SDXL,Ai_generated_dataset/city/image-18.png,1,0.9999997615814209,1
+inp,no-extra,SDXL,Ai_generated_dataset/city/image-25.png,1,0.9832421541213989,1
+inp,no-extra,SDXL,Ai_generated_dataset/city/image-4.png,1,0.9995927214622498,1
+inp,no-extra,SDXL,Ai_generated_dataset/city/image-22.png,1,0.9999867677688599,1
+inp,no-extra,SDXL,Ai_generated_dataset/city/image-41.png,1,0.9998664855957031,1
+inp,no-extra,SDXL,Ai_generated_dataset/city/image-14.png,1,0.9979168772697449,1
+inp,no-extra,Real,real_dataset/food/food_15.jpg,0,0.014767060056328773,0
+inp,no-extra,Real,real_dataset/food/food_67.jpg,0,0.60499507188797,1
+inp,no-extra,Real,real_dataset/food/food_149.jpg,0,0.1850767582654953,0
+inp,no-extra,Real,real_dataset/food/food_8.jpg,0,0.24027815461158752,0
+inp,no-extra,Real,real_dataset/food/food_117.jpg,0,0.011357215233147144,0
+inp,no-extra,Real,real_dataset/food/food_23.jpg,0,0.002628410467877984,0
+inp,no-extra,Real,real_dataset/food/food_142.jpg,0,0.019944852218031883,0
+inp,no-extra,Real,real_dataset/food/food_119.jpg,0,0.8688594698905945,1
+inp,no-extra,Real,real_dataset/food/food_79.jpg,0,0.03358124941587448,0
+inp,no-extra,Real,real_dataset/food/food_29.jpg,0,0.023883899673819542,0
+inp,no-extra,SDXL,Ai_generated_dataset/food/image-11.png,1,0.9999997615814209,1
+inp,no-extra,SDXL,Ai_generated_dataset/food/image-19.png,1,0.9998544454574585,1
+inp,no-extra,SDXL,Ai_generated_dataset/food/image-21.png,1,0.08249839395284653,0
+inp,no-extra,SDXL,Ai_generated_dataset/food/image-23.png,1,0.6920682787895203,1
+inp,no-extra,SDXL,Ai_generated_dataset/food/image-28.png,1,0.9987916350364685,1
+inp,no-extra,SDXL,Ai_generated_dataset/food/image-24.png,1,0.9882639646530151,1
+inp,no-extra,SDXL,Ai_generated_dataset/food/image-9.png,1,0.9846736192703247,1
+inp,no-extra,SDXL,Ai_generated_dataset/food/image-3.png,1,0.9972411394119263,1
+inp,no-extra,SDXL,Ai_generated_dataset/food/image-46.png,1,0.9630018472671509,1
+inp,no-extra,SDXL,Ai_generated_dataset/food/image-47.png,1,1.0,1
+inp,no-extra,Real,real_dataset/nature/nature_106.jpg,0,0.043258264660835266,0
+inp,no-extra,Real,real_dataset/nature/nature_133.jpg,0,0.07601576298475266,0
+inp,no-extra,Real,real_dataset/nature/nature_109.jpg,0,0.03735748305916786,0
+inp,no-extra,Real,real_dataset/nature/nature_111.jpg,0,0.31601637601852417,0
+inp,no-extra,Real,real_dataset/nature/nature_39.jpg,0,0.05920858681201935,0
+inp,no-extra,Real,real_dataset/nature/nature_57.jpg,0,0.9924339056015015,1
+inp,no-extra,Real,real_dataset/nature/nature_38.jpg,0,0.12016762793064117,0
+inp,no-extra,Real,real_dataset/nature/nature_101.jpg,0,0.15768738090991974,0
+inp,no-extra,Real,real_dataset/nature/nature_21.jpg,0,0.2375543862581253,0
+inp,no-extra,Real,real_dataset/nature/nature_110.jpg,0,0.1448107808828354,0
+inp,no-extra,SDXL,Ai_generated_dataset/nature/image-6.png,1,0.4417720437049866,0
+inp,no-extra,SDXL,Ai_generated_dataset/nature/image-8.png,1,0.8811039328575134,1
+inp,no-extra,SDXL,Ai_generated_dataset/nature/image-16.png,1,0.08320089429616928,0
+inp,no-extra,SDXL,Ai_generated_dataset/nature/image-39.png,1,0.11633379012346268,0
+inp,no-extra,SDXL,Ai_generated_dataset/nature/image-34.png,1,0.7555617094039917,1
+inp,no-extra,SDXL,Ai_generated_dataset/nature/image-10.png,1,0.9363996386528015,1
+inp,no-extra,SDXL,Ai_generated_dataset/nature/image-3.png,1,0.9757832884788513,1
+inp,no-extra,SDXL,Ai_generated_dataset/nature/image-48.png,1,0.8448346853256226,1
+inp,no-extra,SDXL,Ai_generated_dataset/nature/image-4.png,1,0.5967370867729187,1
+inp,no-extra,SDXL,Ai_generated_dataset/nature/image-14.png,1,0.4254956841468811,0
+inp,no-extra,Real,real_dataset/people/people_43.jpg,0,0.8811339735984802,1
+inp,no-extra,Real,real_dataset/people/people_128.jpg,0,0.07236003130674362,0
+inp,no-extra,Real,real_dataset/people/people_110.jpg,0,0.25462114810943604,0
+inp,no-extra,Real,real_dataset/people/people_121.jpg,0,0.07860628515481949,0
+inp,no-extra,Real,real_dataset/people/people_53.jpg,0,0.05517512932419777,0
+inp,no-extra,Real,real_dataset/people/people_24.jpg,0,0.05173419043421745,0
+inp,no-extra,Real,real_dataset/people/people_57.jpg,0,0.9775675535202026,1
+inp,no-extra,Real,real_dataset/people/people_99.jpg,0,0.0260490570217371,0
+inp,no-extra,Real,real_dataset/people/people_115.jpg,0,0.8662985563278198,1
+inp,no-extra,Real,real_dataset/people/people_143.jpg,0,0.09190914034843445,0
+inp,no-extra,SDXL,Ai_generated_dataset/people/image-2.png,1,0.7593207955360413,1
+inp,no-extra,SDXL,Ai_generated_dataset/people/image-13.png,1,0.27612361311912537,0
+inp,no-extra,SDXL,Ai_generated_dataset/people/image-14.png,1,0.9887423515319824,1
+inp,no-extra,SDXL,Ai_generated_dataset/people/image-9.png,1,0.9258951544761658,1
+inp,no-extra,SDXL,Ai_generated_dataset/people/image-26.png,1,0.28213250637054443,0
+inp,no-extra,SDXL,Ai_generated_dataset/people/image-19.png,1,0.9966554641723633,1
+inp,no-extra,SDXL,Ai_generated_dataset/people/image-23.png,1,0.4662536382675171,0
+inp,no-extra,SDXL,Ai_generated_dataset/people/image-41.png,1,0.331257700920105,0
+inp,no-extra,SDXL,Ai_generated_dataset/people/image-17.png,1,1.0,1
+inp,no-extra,SDXL,Ai_generated_dataset/people/image-35.png,1,0.6810629963874817,1
+inp,no-extra,FLUX.1-dev,images/000654.png,1,0.9437876343727112,1
+inp,no-extra,FLUX.1-dev,images/000114.png,1,0.2805354595184326,0
+inp,no-extra,FLUX.1-dev,images/000025.png,1,0.8191735744476318,1
+inp,no-extra,FLUX.1-dev,images/000759.png,1,0.9159765839576721,1
+inp,no-extra,FLUX.1-dev,images/000281.png,1,0.9937922358512878,1
+inp,no-extra,FLUX.1-dev,images/000250.png,1,0.9960386753082275,1
+inp,no-extra,FLUX.1-dev,images/000228.png,1,0.765031635761261,1
+inp,no-extra,FLUX.1-dev,images/000142.png,1,0.7411519885063171,1
+inp,no-extra,FLUX.1-dev,images/000754.png,1,0.7611042857170105,1
+inp,no-extra,FLUX.1-dev,images/000104.png,1,0.4882205128669739,0
+inp,no-extra,FLUX.1-dev,images/000692.png,1,0.9957370758056641,1
+inp,no-extra,FLUX.1-dev,images/000758.png,1,0.9940730929374695,1
+inp,no-extra,FLUX.1-dev,images/000558.png,1,0.16431617736816406,0
+inp,no-extra,FLUX.1-dev,images/000089.png,1,0.4880107343196869,0
+inp,no-extra,FLUX.1-dev,images/000604.png,1,0.6506938934326172,1
+inp,no-extra,FLUX.1-dev,images/000432.png,1,0.2697489559650421,0
+inp,no-extra,FLUX.1-dev,images/000032.png,1,0.7726808190345764,1
+inp,no-extra,FLUX.1-dev,images/000030.png,1,0.39202943444252014,0
+inp,no-extra,FLUX.1-dev,images/000095.png,1,0.0400332547724247,0
+inp,no-extra,FLUX.1-dev,images/000223.png,1,0.9389649629592896,1
+inp,no-extra,FLUX.1-dev,images/000238.png,1,0.3061242997646332,0
+inp,no-extra,FLUX.1-dev,images/000517.png,1,0.9337968230247498,1
+inp,no-extra,FLUX.1-dev,images/000616.png,1,0.8686341047286987,1
+inp,no-extra,FLUX.1-dev,images/000027.png,1,0.07672914117574692,0
+inp,no-extra,FLUX.1-dev,images/000574.png,1,0.9631543159484863,1
+inp,no-extra,FLUX.1-dev,images/000203.png,1,0.2948340177536011,0
+inp,no-extra,FLUX.1-dev,images/000733.png,1,0.0697048157453537,0
+inp,no-extra,FLUX.1-dev,images/000665.png,1,0.7823694348335266,1
+inp,no-extra,FLUX.1-dev,images/000718.png,1,0.8518390655517578,1
+inp,no-extra,FLUX.1-dev,images/000429.png,1,0.03753657639026642,0
+inp,no-extra,FLUX.1-dev,images/000225.png,1,0.3862649202346802,0
+inp,no-extra,FLUX.1-dev,images/000459.png,1,0.7625405788421631,1
+inp,no-extra,FLUX.1-dev,images/000603.png,1,0.6189597249031067,1
+inp,no-extra,FLUX.1-dev,images/000284.png,1,0.9891974329948425,1
+inp,no-extra,FLUX.1-dev,images/000006.png,1,0.5229204297065735,1
+inp,no-extra,FLUX.1-dev,images/000777.png,1,0.5120819211006165,1
+inp,no-extra,FLUX.1-dev,images/000163.png,1,0.8972477912902832,1
+inp,no-extra,FLUX.1-dev,images/000714.png,1,0.9937384128570557,1
+inp,no-extra,FLUX.1-dev,images/000348.png,1,0.11686139553785324,0
+inp,no-extra,FLUX.1-dev,images/000159.png,1,0.0333888866007328,0
+inp,no-extra,FLUX.1-dev,images/000220.png,1,0.7770185470581055,1
+inp,no-extra,FLUX.1-dev,images/000781.png,1,0.7287277579307556,1
+inp,no-extra,FLUX.1-dev,images/000344.png,1,0.09592894464731216,0
+inp,no-extra,FLUX.1-dev,images/000094.png,1,0.39979684352874756,0
+inp,no-extra,FLUX.1-dev,images/000389.png,1,0.37992924451828003,0
+inp,no-extra,FLUX.1-dev,images/000099.png,1,0.775963306427002,1
+inp,no-extra,FLUX.1-dev,images/000367.png,1,0.17921510338783264,0
+inp,no-extra,FLUX.1-dev,images/000352.png,1,0.9976018071174622,1
+inp,no-extra,FLUX.1-dev,images/000618.png,1,0.8296080827713013,1
+inp,no-extra,FLUX.1-dev,images/000270.png,1,0.3121602237224579,0
+inp,no-extra,FLUX.2-dev,images/000654.png,1,0.7624514698982239,1
+inp,no-extra,FLUX.2-dev,images/000114.png,1,0.12519852817058563,0
+inp,no-extra,FLUX.2-dev,images/000025.png,1,0.716677188873291,1
+inp,no-extra,FLUX.2-dev,images/000759.png,1,0.31302106380462646,0
+inp,no-extra,FLUX.2-dev,images/000281.png,1,0.8580853343009949,1
+inp,no-extra,FLUX.2-dev,images/000250.png,1,0.43999239802360535,0
+inp,no-extra,FLUX.2-dev,images/000228.png,1,0.4683101177215576,0
+inp,no-extra,FLUX.2-dev,images/000142.png,1,0.5477043390274048,1
+inp,no-extra,FLUX.2-dev,images/000754.png,1,0.07877679914236069,0
+inp,no-extra,FLUX.2-dev,images/000104.png,1,0.8125788569450378,1
+inp,no-extra,FLUX.2-dev,images/000692.png,1,0.6643878817558289,1
+inp,no-extra,FLUX.2-dev,images/000758.png,1,0.9353302717208862,1
+inp,no-extra,FLUX.2-dev,images/000558.png,1,0.26524820923805237,0
+inp,no-extra,FLUX.2-dev,images/000089.png,1,0.0793846920132637,0
+inp,no-extra,FLUX.2-dev,images/000604.png,1,0.14352969825267792,0
+inp,no-extra,FLUX.2-dev,images/000432.png,1,0.6103709936141968,1
+inp,no-extra,FLUX.2-dev,images/000032.png,1,0.8298410177230835,1
+inp,no-extra,FLUX.2-dev,images/000030.png,1,0.5764535069465637,1
+inp,no-extra,FLUX.2-dev,images/000095.png,1,0.1429966688156128,0
+inp,no-extra,FLUX.2-dev,images/000223.png,1,0.08193253725767136,0
+inp,no-extra,FLUX.2-dev,images/000238.png,1,0.9784544706344604,1
+inp,no-extra,FLUX.2-dev,images/000517.png,1,0.5622212290763855,1
+inp,no-extra,FLUX.2-dev,images/000616.png,1,0.6816777586936951,1
+inp,no-extra,FLUX.2-dev,images/000027.png,1,0.01850018836557865,0
+inp,no-extra,FLUX.2-dev,images/000574.png,1,0.8863353133201599,1
+inp,no-extra,FLUX.2-dev,images/000203.png,1,0.00600575003772974,0
+inp,no-extra,FLUX.2-dev,images/000733.png,1,0.09696042537689209,0
+inp,no-extra,FLUX.2-dev,images/000665.png,1,0.5570862293243408,1
+inp,no-extra,FLUX.2-dev,images/000718.png,1,0.36701878905296326,0
+inp,no-extra,FLUX.2-dev,images/000429.png,1,0.045106757432222366,0
+inp,no-extra,FLUX.2-dev,images/000225.png,1,0.2943522334098816,0
+inp,no-extra,FLUX.2-dev,images/000459.png,1,0.48502689599990845,0
+inp,no-extra,FLUX.2-dev,images/000603.png,1,0.06441914290189743,0
+inp,no-extra,FLUX.2-dev,images/000284.png,1,0.02647027187049389,0
+inp,no-extra,FLUX.2-dev,images/000006.png,1,0.08308188617229462,0
+inp,no-extra,FLUX.2-dev,images/000777.png,1,0.017553143203258514,0
+inp,no-extra,FLUX.2-dev,images/000163.png,1,0.8581272959709167,1
+inp,no-extra,FLUX.2-dev,images/000714.png,1,0.8280830383300781,1
+inp,no-extra,FLUX.2-dev,images/000348.png,1,0.7857195138931274,1
+inp,no-extra,FLUX.2-dev,images/000159.png,1,0.37886112928390503,0
+inp,no-extra,FLUX.2-dev,images/000220.png,1,0.32167673110961914,0
+inp,no-extra,FLUX.2-dev,images/000781.png,1,0.857125461101532,1
+inp,no-extra,FLUX.2-dev,images/000344.png,1,0.15349353849887848,0
+inp,no-extra,FLUX.2-dev,images/000094.png,1,0.4356183707714081,0
+inp,no-extra,FLUX.2-dev,images/000389.png,1,0.0018181309569627047,0
+inp,no-extra,FLUX.2-dev,images/000099.png,1,0.00765399681404233,0
+inp,no-extra,FLUX.2-dev,images/000367.png,1,0.12035933136940002,0
+inp,no-extra,FLUX.2-dev,images/000352.png,1,0.5190428495407104,1
+inp,no-extra,FLUX.2-dev,images/000618.png,1,0.0368879958987236,0
+inp,no-extra,FLUX.2-dev,images/000270.png,1,0.41094139218330383,0
+inp,no-extra,Qwen-Image,images/000654.png,1,0.6842113137245178,1
+inp,no-extra,Qwen-Image,images/000114.png,1,0.36096733808517456,0
+inp,no-extra,Qwen-Image,images/000025.png,1,0.17619022727012634,0
+inp,no-extra,Qwen-Image,images/000759.png,1,0.5049647092819214,1
+inp,no-extra,Qwen-Image,images/000281.png,1,0.5115922093391418,1
+inp,no-extra,Qwen-Image,images/000250.png,1,0.6024103760719299,1
+inp,no-extra,Qwen-Image,images/000228.png,1,0.1973295360803604,0
+inp,no-extra,Qwen-Image,images/000142.png,1,0.05496293306350708,0
+inp,no-extra,Qwen-Image,images/000754.png,1,0.19769325852394104,0
+inp,no-extra,Qwen-Image,images/000104.png,1,0.6272323727607727,1
+inp,no-extra,Qwen-Image,images/000692.png,1,0.3117513656616211,0
+inp,no-extra,Qwen-Image,images/000758.png,1,0.9889630675315857,1
+inp,no-extra,Qwen-Image,images/000558.png,1,0.09792669117450714,0
+inp,no-extra,Qwen-Image,images/000089.png,1,0.2826925218105316,0
+inp,no-extra,Qwen-Image,images/000604.png,1,0.08054684847593307,0
+inp,no-extra,Qwen-Image,images/000432.png,1,0.16247577965259552,0
+inp,no-extra,Qwen-Image,images/000032.png,1,0.3162784278392792,0
+inp,no-extra,Qwen-Image,images/000030.png,1,0.7138763666152954,1
+inp,no-extra,Qwen-Image,images/000095.png,1,0.202347993850708,0
+inp,no-extra,Qwen-Image,images/000223.png,1,0.640133798122406,1
+inp,no-extra,Qwen-Image,images/000238.png,1,0.14051194489002228,0
+inp,no-extra,Qwen-Image,images/000517.png,1,0.11890188604593277,0
+inp,no-extra,Qwen-Image,images/000616.png,1,0.05843375623226166,0
+inp,no-extra,Qwen-Image,images/000027.png,1,0.03777388110756874,0
+inp,no-extra,Qwen-Image,images/000574.png,1,0.9090030193328857,1
+inp,no-extra,Qwen-Image,images/000203.png,1,0.7283538579940796,1
+inp,no-extra,Qwen-Image,images/000733.png,1,0.03862099349498749,0
+inp,no-extra,Qwen-Image,images/000665.png,1,0.8663853406906128,1
+inp,no-extra,Qwen-Image,images/000718.png,1,0.5357391834259033,1
+inp,no-extra,Qwen-Image,images/000429.png,1,0.014760775491595268,0
+inp,no-extra,Qwen-Image,images/000225.png,1,0.10045544803142548,0
+inp,no-extra,Qwen-Image,images/000459.png,1,0.019987061619758606,0
+inp,no-extra,Qwen-Image,images/000603.png,1,0.507165253162384,1
+inp,no-extra,Qwen-Image,images/000284.png,1,0.13576407730579376,0
+inp,no-extra,Qwen-Image,images/000006.png,1,0.15496301651000977,0
+inp,no-extra,Qwen-Image,images/000777.png,1,0.06416048109531403,0
+inp,no-extra,Qwen-Image,images/000163.png,1,0.31801655888557434,0
+inp,no-extra,Qwen-Image,images/000714.png,1,0.6544765830039978,1
+inp,no-extra,Qwen-Image,images/000348.png,1,0.06714014708995819,0
+inp,no-extra,Qwen-Image,images/000159.png,1,0.4770793318748474,0
+inp,no-extra,Qwen-Image,images/000220.png,1,0.3624035716056824,0
+inp,no-extra,Qwen-Image,images/000781.png,1,0.4484862685203552,0
+inp,no-extra,Qwen-Image,images/000344.png,1,0.27636459469795227,0
+inp,no-extra,Qwen-Image,images/000094.png,1,0.31147465109825134,0
+inp,no-extra,Qwen-Image,images/000389.png,1,0.1483110934495926,0
+inp,no-extra,Qwen-Image,images/000099.png,1,0.21874405443668365,0
+inp,no-extra,Qwen-Image,images/000367.png,1,0.01916712522506714,0
+inp,no-extra,Qwen-Image,images/000352.png,1,0.9477487802505493,1
+inp,no-extra,Qwen-Image,images/000618.png,1,0.47453299164772034,0
+inp,no-extra,Qwen-Image,images/000270.png,1,0.5743526220321655,1
+inp,no-extra,Nano Banana Pro,image_0164.png,1,0.695776104927063,1
+inp,no-extra,Nano Banana Pro,image_0029.png,1,0.6518560647964478,1
+inp,no-extra,Nano Banana Pro,image_0007.png,1,0.07914136350154877,0
+inp,no-extra,Nano Banana Pro,image_0190.png,1,0.07565481960773468,0
+inp,no-extra,Nano Banana Pro,image_0071.png,1,0.10703007876873016,0
+inp,no-extra,Nano Banana Pro,image_0063.png,1,0.07887428998947144,0
+inp,no-extra,Nano Banana Pro,image_0058.png,1,0.06770587712526321,0
+inp,no-extra,Nano Banana Pro,image_0036.png,1,0.5871655941009521,1
+inp,no-extra,Nano Banana Pro,image_0189.png,1,0.0027678695041686296,0
+inp,no-extra,Nano Banana Pro,image_0027.png,1,0.00019359120051376522,0
+inp,no-extra,Nano Banana Pro,image_0174.png,1,0.012000970542430878,0
+inp,no-extra,Nano Banana Pro,image_0140.png,1,0.08787194639444351,0
+inp,no-extra,Nano Banana Pro,image_0023.png,1,0.034938931465148926,0
+inp,no-extra,Nano Banana Pro,image_0152.png,1,0.2244718372821808,0
+inp,no-extra,Nano Banana Pro,image_0109.png,1,0.007089137565344572,0
+inp,no-extra,Nano Banana Pro,image_0009.png,1,0.5440007448196411,1
+inp,no-extra,Nano Banana Pro,image_0008.png,1,0.32167452573776245,0
+inp,no-extra,Nano Banana Pro,image_0024.png,1,0.5696524381637573,1
+inp,no-extra,Nano Banana Pro,image_0056.png,1,0.763837993144989,1
+inp,no-extra,Nano Banana Pro,image_0060.png,1,0.23107147216796875,0
+inp,no-extra,Nano Banana Pro,image_0130.png,1,0.10924787074327469,0
+inp,no-extra,Nano Banana Pro,image_0155.png,1,0.934403657913208,1
+inp,no-extra,Nano Banana Pro,image_0198.png,1,0.012424750253558159,0
+inp,no-extra,Nano Banana Pro,image_0144.png,1,0.2723676562309265,0
+inp,no-extra,Nano Banana Pro,image_0051.png,1,0.7154032588005066,1
+inp,no-extra,Nano Banana Pro,image_0167.png,1,0.3250272572040558,0
+inp,no-extra,Nano Banana Pro,image_0192.png,1,0.06722920387983322,0
+inp,no-extra,Nano Banana Pro,image_0108.png,1,0.41944751143455505,0
+inp,no-extra,Nano Banana Pro,image_0057.png,1,0.4984230697154999,0
+inp,no-extra,Nano Banana Pro,image_0115.png,1,0.7652713656425476,1
+inp,no-extra,Nano Banana Pro,image_0151.png,1,0.044635649770498276,0
+inp,no-extra,Nano Banana Pro,image_0072.png,1,0.15820756554603577,0
+inp,no-extra,Nano Banana Pro,image_0002.png,1,0.003968571778386831,0
+inp,no-extra,Nano Banana Pro,image_0041.png,1,0.9229755401611328,1
+inp,no-extra,Nano Banana Pro,image_0186.png,1,0.06989407539367676,0
+inp,no-extra,Nano Banana Pro,image_0088.png,1,0.023549910634756088,0
+inp,no-extra,Nano Banana Pro,image_0169.png,1,0.6544143557548523,1
+inp,no-extra,Nano Banana Pro,image_0040.png,1,0.6545383930206299,1
+inp,no-extra,Nano Banana Pro,image_0182.png,1,0.16482028365135193,0
+inp,no-extra,Nano Banana Pro,image_0087.png,1,0.05404654145240784,0
+inp,no-extra,Nano Banana Pro,image_0191.png,1,0.14897657930850983,0
+inp,no-extra,Nano Banana Pro,image_0183.png,1,0.5744446516036987,1
+inp,no-extra,Nano Banana Pro,image_0098.png,1,0.9164372086524963,1
+inp,no-extra,Nano Banana Pro,image_0025.png,1,0.5446796417236328,1
+inp,no-extra,Nano Banana Pro,image_0092.png,1,0.001024654833599925,0
+inp,no-extra,Nano Banana Pro,image_0089.png,1,0.49309301376342773,0
+inp,no-extra,Nano Banana Pro,image_0068.png,1,0.03701119124889374,0
+inp,no-extra,Nano Banana Pro,image_0012.png,1,0.032578177750110626,0
+inp,no-extra,Nano Banana Pro,image_0118.png,1,0.3157472312450409,0
+inp,no-extra,Nano Banana Pro,image_0138.png,1,0.687434196472168,1
+lvp,Q90,Real,real_dataset/animals/animals_49.jpg,0,0.07364226877689362,0
+lvp,Q90,Real,real_dataset/animals/animals_54.jpg,0,0.5850435495376587,1
+lvp,Q90,Real,real_dataset/animals/animals_45.jpg,0,0.000988546060398221,0
+lvp,Q90,Real,real_dataset/animals/animals_112.jpg,0,0.007251331117004156,0
+lvp,Q90,Real,real_dataset/animals/animals_3.jpg,0,0.8101118803024292,1
+lvp,Q90,Real,real_dataset/animals/animals_4.jpg,0,0.0782448947429657,0
+lvp,Q90,Real,real_dataset/animals/animals_2.jpg,0,0.20320206880569458,0
+lvp,Q90,Real,real_dataset/animals/animals_28.jpg,0,0.0715472400188446,0
+lvp,Q90,Real,real_dataset/animals/animals_135.jpg,0,0.023646481335163116,0
+lvp,Q90,Real,real_dataset/animals/animals_24.jpg,0,0.0013114716857671738,0
+lvp,Q90,SDXL,Ai_generated_dataset/animals/image-31.png,1,0.9923304319381714,1
+lvp,Q90,SDXL,Ai_generated_dataset/animals/image-19.png,1,0.166739821434021,0
+lvp,Q90,SDXL,Ai_generated_dataset/animals/image-21.png,1,0.9999854564666748,1
+lvp,Q90,SDXL,Ai_generated_dataset/animals/image-49.png,1,0.9999210834503174,1
+lvp,Q90,SDXL,Ai_generated_dataset/animals/image-28.png,1,0.0062475320883095264,0
+lvp,Q90,SDXL,Ai_generated_dataset/animals/image-47.png,1,0.9931203126907349,1
+lvp,Q90,SDXL,Ai_generated_dataset/animals/image-16.png,1,0.9998536109924316,1
+lvp,Q90,SDXL,Ai_generated_dataset/animals/image-50.png,1,0.02701781876385212,0
+lvp,Q90,SDXL,Ai_generated_dataset/animals/image-20.png,1,0.9999508857727051,1
+lvp,Q90,SDXL,Ai_generated_dataset/animals/image-4.png,1,0.9999725818634033,1
+lvp,Q90,Real,real_dataset/city/city_127.jpg,0,0.00029791955603286624,0
+lvp,Q90,Real,real_dataset/city/city_30.jpg,0,0.001308363862335682,0
+lvp,Q90,Real,real_dataset/city/city_5.jpg,0,0.05030546709895134,0
+lvp,Q90,Real,real_dataset/city/city_133.jpg,0,0.8828261494636536,1
+lvp,Q90,Real,real_dataset/city/city_135.jpg,0,0.09356201440095901,0
+lvp,Q90,Real,real_dataset/city/city_116.jpg,0,0.04846196621656418,0
+lvp,Q90,Real,real_dataset/city/city_62.jpg,0,0.19267834722995758,0
+lvp,Q90,Real,real_dataset/city/city_129.jpg,0,0.0020716034341603518,0
+lvp,Q90,Real,real_dataset/city/city_131.jpg,0,0.3373277187347412,0
+lvp,Q90,Real,real_dataset/city/city_100.jpg,0,0.46333736181259155,0
+lvp,Q90,SDXL,Ai_generated_dataset/city/image-31.png,1,0.9999780654907227,1
+lvp,Q90,SDXL,Ai_generated_dataset/city/image-24.png,1,0.9990707635879517,1
+lvp,Q90,SDXL,Ai_generated_dataset/city/image-50.png,1,0.6482952833175659,1
+lvp,Q90,SDXL,Ai_generated_dataset/city/image-30.png,1,0.9901012182235718,1
+lvp,Q90,SDXL,Ai_generated_dataset/city/image-18.png,1,0.9999252557754517,1
+lvp,Q90,SDXL,Ai_generated_dataset/city/image-25.png,1,0.9988700747489929,1
+lvp,Q90,SDXL,Ai_generated_dataset/city/image-4.png,1,0.9996623992919922,1
+lvp,Q90,SDXL,Ai_generated_dataset/city/image-22.png,1,0.9985103011131287,1
+lvp,Q90,SDXL,Ai_generated_dataset/city/image-41.png,1,0.8830476403236389,1
+lvp,Q90,SDXL,Ai_generated_dataset/city/image-14.png,1,0.9658046364784241,1
+lvp,Q90,Real,real_dataset/food/food_15.jpg,0,0.02468603290617466,0
+lvp,Q90,Real,real_dataset/food/food_67.jpg,0,0.7805187702178955,1
+lvp,Q90,Real,real_dataset/food/food_149.jpg,0,0.11098936200141907,0
+lvp,Q90,Real,real_dataset/food/food_8.jpg,0,0.08237798511981964,0
+lvp,Q90,Real,real_dataset/food/food_117.jpg,0,0.2594875693321228,0
+lvp,Q90,Real,real_dataset/food/food_23.jpg,0,0.4277941584587097,0
+lvp,Q90,Real,real_dataset/food/food_142.jpg,0,0.24584726989269257,0
+lvp,Q90,Real,real_dataset/food/food_119.jpg,0,0.9122609496116638,1
+lvp,Q90,Real,real_dataset/food/food_79.jpg,0,0.0011403163662180305,0
+lvp,Q90,Real,real_dataset/food/food_29.jpg,0,0.014491833746433258,0
+lvp,Q90,SDXL,Ai_generated_dataset/food/image-11.png,1,0.9994006156921387,1
+lvp,Q90,SDXL,Ai_generated_dataset/food/image-19.png,1,0.9999597072601318,1
+lvp,Q90,SDXL,Ai_generated_dataset/food/image-21.png,1,0.5603929758071899,1
+lvp,Q90,SDXL,Ai_generated_dataset/food/image-23.png,1,0.9441172480583191,1
+lvp,Q90,SDXL,Ai_generated_dataset/food/image-28.png,1,0.5812137722969055,1
+lvp,Q90,SDXL,Ai_generated_dataset/food/image-24.png,1,0.7964522838592529,1
+lvp,Q90,SDXL,Ai_generated_dataset/food/image-9.png,1,0.9999756813049316,1
+lvp,Q90,SDXL,Ai_generated_dataset/food/image-3.png,1,0.9956366419792175,1
+lvp,Q90,SDXL,Ai_generated_dataset/food/image-46.png,1,0.9994481205940247,1
+lvp,Q90,SDXL,Ai_generated_dataset/food/image-47.png,1,0.9989997744560242,1
+lvp,Q90,Real,real_dataset/nature/nature_106.jpg,0,0.03311298042535782,0
+lvp,Q90,Real,real_dataset/nature/nature_133.jpg,0,0.0003892936510965228,0
+lvp,Q90,Real,real_dataset/nature/nature_109.jpg,0,0.005505226086825132,0
+lvp,Q90,Real,real_dataset/nature/nature_111.jpg,0,0.0815260037779808,0
+lvp,Q90,Real,real_dataset/nature/nature_39.jpg,0,0.06577980518341064,0
+lvp,Q90,Real,real_dataset/nature/nature_57.jpg,0,0.9787843823432922,1
+lvp,Q90,Real,real_dataset/nature/nature_38.jpg,0,0.028117770329117775,0
+lvp,Q90,Real,real_dataset/nature/nature_101.jpg,0,0.0018902411684393883,0
+lvp,Q90,Real,real_dataset/nature/nature_21.jpg,0,0.001343295443803072,0
+lvp,Q90,Real,real_dataset/nature/nature_110.jpg,0,0.04247133806347847,0
+lvp,Q90,SDXL,Ai_generated_dataset/nature/image-6.png,1,0.35087019205093384,0
+lvp,Q90,SDXL,Ai_generated_dataset/nature/image-8.png,1,0.8108600378036499,1
+lvp,Q90,SDXL,Ai_generated_dataset/nature/image-16.png,1,0.06377659738063812,0
+lvp,Q90,SDXL,Ai_generated_dataset/nature/image-39.png,1,0.2067679911851883,0
+lvp,Q90,SDXL,Ai_generated_dataset/nature/image-34.png,1,0.9860461354255676,1
+lvp,Q90,SDXL,Ai_generated_dataset/nature/image-10.png,1,0.12836432456970215,0
+lvp,Q90,SDXL,Ai_generated_dataset/nature/image-3.png,1,0.8139780759811401,1
+lvp,Q90,SDXL,Ai_generated_dataset/nature/image-48.png,1,0.9950653910636902,1
+lvp,Q90,SDXL,Ai_generated_dataset/nature/image-4.png,1,0.0025455758441239595,0
+lvp,Q90,SDXL,Ai_generated_dataset/nature/image-14.png,1,0.9957992434501648,1
+lvp,Q90,Real,real_dataset/people/people_43.jpg,0,0.10019642114639282,0
+lvp,Q90,Real,real_dataset/people/people_128.jpg,0,0.5895791053771973,1
+lvp,Q90,Real,real_dataset/people/people_110.jpg,0,0.012844482436776161,0
+lvp,Q90,Real,real_dataset/people/people_121.jpg,0,0.00017733767163008451,0
+lvp,Q90,Real,real_dataset/people/people_53.jpg,0,0.00023120577679947019,0
+lvp,Q90,Real,real_dataset/people/people_24.jpg,0,0.9235334992408752,1
+lvp,Q90,Real,real_dataset/people/people_57.jpg,0,0.8678305745124817,1
+lvp,Q90,Real,real_dataset/people/people_99.jpg,0,0.2647460997104645,0
+lvp,Q90,Real,real_dataset/people/people_115.jpg,0,0.9970038533210754,1
+lvp,Q90,Real,real_dataset/people/people_143.jpg,0,0.050701819360256195,0
+lvp,Q90,SDXL,Ai_generated_dataset/people/image-2.png,1,0.9811005592346191,1
+lvp,Q90,SDXL,Ai_generated_dataset/people/image-13.png,1,0.8699327111244202,1
+lvp,Q90,SDXL,Ai_generated_dataset/people/image-14.png,1,0.9959743618965149,1
+lvp,Q90,SDXL,Ai_generated_dataset/people/image-9.png,1,0.9828692078590393,1
+lvp,Q90,SDXL,Ai_generated_dataset/people/image-26.png,1,0.9964558482170105,1
+lvp,Q90,SDXL,Ai_generated_dataset/people/image-19.png,1,0.9993013143539429,1
+lvp,Q90,SDXL,Ai_generated_dataset/people/image-23.png,1,0.47130367159843445,0
+lvp,Q90,SDXL,Ai_generated_dataset/people/image-41.png,1,0.837007999420166,1
+lvp,Q90,SDXL,Ai_generated_dataset/people/image-17.png,1,0.9991621971130371,1
+lvp,Q90,SDXL,Ai_generated_dataset/people/image-35.png,1,0.9853814840316772,1
+lvp,Q90,FLUX.1-dev,images/000654.png,1,0.9389187693595886,1
+lvp,Q90,FLUX.1-dev,images/000114.png,1,0.7114229202270508,1
+lvp,Q90,FLUX.1-dev,images/000025.png,1,0.910724937915802,1
+lvp,Q90,FLUX.1-dev,images/000759.png,1,0.109244205057621,0
+lvp,Q90,FLUX.1-dev,images/000281.png,1,0.999813973903656,1
+lvp,Q90,FLUX.1-dev,images/000250.png,1,0.9649645090103149,1
+lvp,Q90,FLUX.1-dev,images/000228.png,1,0.9941363334655762,1
+lvp,Q90,FLUX.1-dev,images/000142.png,1,0.32069504261016846,0
+lvp,Q90,FLUX.1-dev,images/000754.png,1,0.10346460342407227,0
+lvp,Q90,FLUX.1-dev,images/000104.png,1,0.2091706097126007,0
+lvp,Q90,FLUX.1-dev,images/000692.png,1,0.9745627045631409,1
+lvp,Q90,FLUX.1-dev,images/000758.png,1,0.7456055283546448,1
+lvp,Q90,FLUX.1-dev,images/000558.png,1,0.9924512505531311,1
+lvp,Q90,FLUX.1-dev,images/000089.png,1,0.09596459567546844,0
+lvp,Q90,FLUX.1-dev,images/000604.png,1,0.9855208992958069,1
+lvp,Q90,FLUX.1-dev,images/000432.png,1,0.0007125468691810966,0
+lvp,Q90,FLUX.1-dev,images/000032.png,1,0.9644187688827515,1
+lvp,Q90,FLUX.1-dev,images/000030.png,1,0.666761577129364,1
+lvp,Q90,FLUX.1-dev,images/000095.png,1,0.4156314730644226,0
+lvp,Q90,FLUX.1-dev,images/000223.png,1,0.4313196539878845,0
+lvp,Q90,FLUX.1-dev,images/000238.png,1,0.014360803179442883,0
+lvp,Q90,FLUX.1-dev,images/000517.png,1,0.9899797439575195,1
+lvp,Q90,FLUX.1-dev,images/000616.png,1,0.24917277693748474,0
+lvp,Q90,FLUX.1-dev,images/000027.png,1,0.20515228807926178,0
+lvp,Q90,FLUX.1-dev,images/000574.png,1,0.8926742672920227,1
+lvp,Q90,FLUX.1-dev,images/000203.png,1,0.872735857963562,1
+lvp,Q90,FLUX.1-dev,images/000733.png,1,0.0016155074117705226,0
+lvp,Q90,FLUX.1-dev,images/000665.png,1,0.49736183881759644,0
+lvp,Q90,FLUX.1-dev,images/000718.png,1,0.24045220017433167,0
+lvp,Q90,FLUX.1-dev,images/000429.png,1,0.9825873970985413,1
+lvp,Q90,FLUX.1-dev,images/000225.png,1,0.10901600122451782,0
+lvp,Q90,FLUX.1-dev,images/000459.png,1,0.7483338117599487,1
+lvp,Q90,FLUX.1-dev,images/000603.png,1,0.9423035979270935,1
+lvp,Q90,FLUX.1-dev,images/000284.png,1,0.5866441130638123,1
+lvp,Q90,FLUX.1-dev,images/000006.png,1,0.670777440071106,1
+lvp,Q90,FLUX.1-dev,images/000777.png,1,0.8604238629341125,1
+lvp,Q90,FLUX.1-dev,images/000163.png,1,0.8683212995529175,1
+lvp,Q90,FLUX.1-dev,images/000714.png,1,0.879692792892456,1
+lvp,Q90,FLUX.1-dev,images/000348.png,1,0.0903940200805664,0
+lvp,Q90,FLUX.1-dev,images/000159.png,1,0.9785378575325012,1
+lvp,Q90,FLUX.1-dev,images/000220.png,1,0.791418731212616,1
+lvp,Q90,FLUX.1-dev,images/000781.png,1,0.2876354157924652,0
+lvp,Q90,FLUX.1-dev,images/000344.png,1,0.11675534397363663,0
+lvp,Q90,FLUX.1-dev,images/000094.png,1,0.964535117149353,1
+lvp,Q90,FLUX.1-dev,images/000389.png,1,0.017414802685379982,0
+lvp,Q90,FLUX.1-dev,images/000099.png,1,0.9656999707221985,1
+lvp,Q90,FLUX.1-dev,images/000367.png,1,0.9840903878211975,1
+lvp,Q90,FLUX.1-dev,images/000352.png,1,0.580982506275177,1
+lvp,Q90,FLUX.1-dev,images/000618.png,1,0.25154662132263184,0
+lvp,Q90,FLUX.1-dev,images/000270.png,1,0.006988897919654846,0
+lvp,Q90,FLUX.2-dev,images/000654.png,1,0.33267292380332947,0
+lvp,Q90,FLUX.2-dev,images/000114.png,1,0.048739153891801834,0
+lvp,Q90,FLUX.2-dev,images/000025.png,1,0.9353716969490051,1
+lvp,Q90,FLUX.2-dev,images/000759.png,1,0.9732187986373901,1
+lvp,Q90,FLUX.2-dev,images/000281.png,1,0.9619325399398804,1
+lvp,Q90,FLUX.2-dev,images/000250.png,1,0.0004215079825371504,0
+lvp,Q90,FLUX.2-dev,images/000228.png,1,0.2662737965583801,0
+lvp,Q90,FLUX.2-dev,images/000142.png,1,0.08949422836303711,0
+lvp,Q90,FLUX.2-dev,images/000754.png,1,0.7503336668014526,1
+lvp,Q90,FLUX.2-dev,images/000104.png,1,0.32459139823913574,0
+lvp,Q90,FLUX.2-dev,images/000692.png,1,0.031955890357494354,0
+lvp,Q90,FLUX.2-dev,images/000758.png,1,0.7968661189079285,1
+lvp,Q90,FLUX.2-dev,images/000558.png,1,0.31524819135665894,0
+lvp,Q90,FLUX.2-dev,images/000089.png,1,0.14403767883777618,0
+lvp,Q90,FLUX.2-dev,images/000604.png,1,0.2213442325592041,0
+lvp,Q90,FLUX.2-dev,images/000432.png,1,0.35343602299690247,0
+lvp,Q90,FLUX.2-dev,images/000032.png,1,0.9545361995697021,1
+lvp,Q90,FLUX.2-dev,images/000030.png,1,0.3728630840778351,0
+lvp,Q90,FLUX.2-dev,images/000095.png,1,0.17664141952991486,0
+lvp,Q90,FLUX.2-dev,images/000223.png,1,0.030194006860256195,0
+lvp,Q90,FLUX.2-dev,images/000238.png,1,0.43115997314453125,0
+lvp,Q90,FLUX.2-dev,images/000517.png,1,0.062445271760225296,0
+lvp,Q90,FLUX.2-dev,images/000616.png,1,0.7935134172439575,1
+lvp,Q90,FLUX.2-dev,images/000027.png,1,0.14665105938911438,0
+lvp,Q90,FLUX.2-dev,images/000574.png,1,0.21716687083244324,0
+lvp,Q90,FLUX.2-dev,images/000203.png,1,0.9765601754188538,1
+lvp,Q90,FLUX.2-dev,images/000733.png,1,0.16006219387054443,0
+lvp,Q90,FLUX.2-dev,images/000665.png,1,0.003289345884695649,0
+lvp,Q90,FLUX.2-dev,images/000718.png,1,0.9914855360984802,1
+lvp,Q90,FLUX.2-dev,images/000429.png,1,0.0027128031942993402,0
+lvp,Q90,FLUX.2-dev,images/000225.png,1,0.012711321003735065,0
+lvp,Q90,FLUX.2-dev,images/000459.png,1,0.07209400087594986,0
+lvp,Q90,FLUX.2-dev,images/000603.png,1,0.04227108880877495,0
+lvp,Q90,FLUX.2-dev,images/000284.png,1,0.4261978268623352,0
+lvp,Q90,FLUX.2-dev,images/000006.png,1,0.004807728808373213,0
+lvp,Q90,FLUX.2-dev,images/000777.png,1,0.0006574258441105485,0
+lvp,Q90,FLUX.2-dev,images/000163.png,1,0.5440179705619812,1
+lvp,Q90,FLUX.2-dev,images/000714.png,1,0.8734820485115051,1
+lvp,Q90,FLUX.2-dev,images/000348.png,1,0.7927517294883728,1
+lvp,Q90,FLUX.2-dev,images/000159.png,1,0.01834018900990486,0
+lvp,Q90,FLUX.2-dev,images/000220.png,1,0.1998414695262909,0
+lvp,Q90,FLUX.2-dev,images/000781.png,1,0.010404032655060291,0
+lvp,Q90,FLUX.2-dev,images/000344.png,1,0.004015523009002209,0
+lvp,Q90,FLUX.2-dev,images/000094.png,1,0.00441717216745019,0
+lvp,Q90,FLUX.2-dev,images/000389.png,1,0.0012837834656238556,0
+lvp,Q90,FLUX.2-dev,images/000099.png,1,0.0014533913927152753,0
+lvp,Q90,FLUX.2-dev,images/000367.png,1,0.028612596914172173,0
+lvp,Q90,FLUX.2-dev,images/000352.png,1,0.24352838099002838,0
+lvp,Q90,FLUX.2-dev,images/000618.png,1,0.0004452014109119773,0
+lvp,Q90,FLUX.2-dev,images/000270.png,1,0.24832402169704437,0
+lvp,Q90,Qwen-Image,images/000654.png,1,0.6163862347602844,1
+lvp,Q90,Qwen-Image,images/000114.png,1,0.20684538781642914,0
+lvp,Q90,Qwen-Image,images/000025.png,1,0.23178523778915405,0
+lvp,Q90,Qwen-Image,images/000759.png,1,0.8719205260276794,1
+lvp,Q90,Qwen-Image,images/000281.png,1,0.9929733276367188,1
+lvp,Q90,Qwen-Image,images/000250.png,1,0.44607284665107727,0
+lvp,Q90,Qwen-Image,images/000228.png,1,0.7132583260536194,1
+lvp,Q90,Qwen-Image,images/000142.png,1,0.04425534978508949,0
+lvp,Q90,Qwen-Image,images/000754.png,1,0.9998055100440979,1
+lvp,Q90,Qwen-Image,images/000104.png,1,0.0032270855735987425,0
+lvp,Q90,Qwen-Image,images/000692.png,1,0.9837968945503235,1
+lvp,Q90,Qwen-Image,images/000758.png,1,0.9543364644050598,1
+lvp,Q90,Qwen-Image,images/000558.png,1,0.45581233501434326,0
+lvp,Q90,Qwen-Image,images/000089.png,1,0.24544434249401093,0
+lvp,Q90,Qwen-Image,images/000604.png,1,0.9522354006767273,1
+lvp,Q90,Qwen-Image,images/000432.png,1,0.7964188456535339,1
+lvp,Q90,Qwen-Image,images/000032.png,1,0.9804077744483948,1
+lvp,Q90,Qwen-Image,images/000030.png,1,0.22735562920570374,0
+lvp,Q90,Qwen-Image,images/000095.png,1,0.3520960211753845,0
+lvp,Q90,Qwen-Image,images/000223.png,1,0.8277643918991089,1
+lvp,Q90,Qwen-Image,images/000238.png,1,0.17272499203681946,0
+lvp,Q90,Qwen-Image,images/000517.png,1,0.2801981568336487,0
+lvp,Q90,Qwen-Image,images/000616.png,1,0.014753643423318863,0
+lvp,Q90,Qwen-Image,images/000027.png,1,0.2140684574842453,0
+lvp,Q90,Qwen-Image,images/000574.png,1,0.14884833991527557,0
+lvp,Q90,Qwen-Image,images/000203.png,1,0.21366816759109497,0
+lvp,Q90,Qwen-Image,images/000733.png,1,0.9268326163291931,1
+lvp,Q90,Qwen-Image,images/000665.png,1,0.39764687418937683,0
+lvp,Q90,Qwen-Image,images/000718.png,1,0.9978043437004089,1
+lvp,Q90,Qwen-Image,images/000429.png,1,0.1834603250026703,0
+lvp,Q90,Qwen-Image,images/000225.png,1,0.06630884855985641,0
+lvp,Q90,Qwen-Image,images/000459.png,1,0.12200754135847092,0
+lvp,Q90,Qwen-Image,images/000603.png,1,0.5958272814750671,1
+lvp,Q90,Qwen-Image,images/000284.png,1,0.038917019963264465,0
+lvp,Q90,Qwen-Image,images/000006.png,1,0.8056787848472595,1
+lvp,Q90,Qwen-Image,images/000777.png,1,0.09735185652971268,0
+lvp,Q90,Qwen-Image,images/000163.png,1,0.8415787816047668,1
+lvp,Q90,Qwen-Image,images/000714.png,1,0.9999102354049683,1
+lvp,Q90,Qwen-Image,images/000348.png,1,0.995970606803894,1
+lvp,Q90,Qwen-Image,images/000159.png,1,0.2953687012195587,0
+lvp,Q90,Qwen-Image,images/000220.png,1,0.008109751157462597,0
+lvp,Q90,Qwen-Image,images/000781.png,1,0.19934654235839844,0
+lvp,Q90,Qwen-Image,images/000344.png,1,0.9249695539474487,1
+lvp,Q90,Qwen-Image,images/000094.png,1,0.0004644963191822171,0
+lvp,Q90,Qwen-Image,images/000389.png,1,0.3364045321941376,0
+lvp,Q90,Qwen-Image,images/000099.png,1,0.006956860888749361,0
+lvp,Q90,Qwen-Image,images/000367.png,1,0.03339237719774246,0
+lvp,Q90,Qwen-Image,images/000352.png,1,0.4408399760723114,0
+lvp,Q90,Qwen-Image,images/000618.png,1,0.12927177548408508,0
+lvp,Q90,Qwen-Image,images/000270.png,1,0.7434582710266113,1
+lvp,Q90,Nano Banana Pro,image_0164.png,1,0.007609623949974775,0
+lvp,Q90,Nano Banana Pro,image_0029.png,1,0.018960729241371155,0
+lvp,Q90,Nano Banana Pro,image_0007.png,1,0.0001048393824021332,0
+lvp,Q90,Nano Banana Pro,image_0190.png,1,0.11016900092363358,0
+lvp,Q90,Nano Banana Pro,image_0071.png,1,0.3447308838367462,0
+lvp,Q90,Nano Banana Pro,image_0063.png,1,0.6603320837020874,1
+lvp,Q90,Nano Banana Pro,image_0058.png,1,0.14286111295223236,0
+lvp,Q90,Nano Banana Pro,image_0036.png,1,0.1567448079586029,0
+lvp,Q90,Nano Banana Pro,image_0189.png,1,0.8534022569656372,1
+lvp,Q90,Nano Banana Pro,image_0027.png,1,0.006063131615519524,0
+lvp,Q90,Nano Banana Pro,image_0174.png,1,0.6654676795005798,1
+lvp,Q90,Nano Banana Pro,image_0140.png,1,0.012478477321565151,0
+lvp,Q90,Nano Banana Pro,image_0023.png,1,0.39152705669403076,0
+lvp,Q90,Nano Banana Pro,image_0152.png,1,0.0024065535981208086,0
+lvp,Q90,Nano Banana Pro,image_0109.png,1,0.6004604697227478,1
+lvp,Q90,Nano Banana Pro,image_0009.png,1,0.00012538509326986969,0
+lvp,Q90,Nano Banana Pro,image_0008.png,1,0.03684448450803757,0
+lvp,Q90,Nano Banana Pro,image_0024.png,1,0.3102324903011322,0
+lvp,Q90,Nano Banana Pro,image_0056.png,1,0.43999820947647095,0
+lvp,Q90,Nano Banana Pro,image_0060.png,1,0.10857782512903214,0
+lvp,Q90,Nano Banana Pro,image_0130.png,1,0.2436477243900299,0
+lvp,Q90,Nano Banana Pro,image_0155.png,1,0.006800506729632616,0
+lvp,Q90,Nano Banana Pro,image_0198.png,1,0.0007716862019151449,0
+lvp,Q90,Nano Banana Pro,image_0144.png,1,0.8263590335845947,1
+lvp,Q90,Nano Banana Pro,image_0051.png,1,0.48357275128364563,0
+lvp,Q90,Nano Banana Pro,image_0167.png,1,0.5409842729568481,1
+lvp,Q90,Nano Banana Pro,image_0192.png,1,0.0005299336626194417,0
+lvp,Q90,Nano Banana Pro,image_0108.png,1,0.00164320832118392,0
+lvp,Q90,Nano Banana Pro,image_0057.png,1,0.11232749372720718,0
+lvp,Q90,Nano Banana Pro,image_0115.png,1,0.21928277611732483,0
+lvp,Q90,Nano Banana Pro,image_0151.png,1,0.034402213990688324,0
+lvp,Q90,Nano Banana Pro,image_0072.png,1,0.0065329051576554775,0
+lvp,Q90,Nano Banana Pro,image_0002.png,1,0.17588403820991516,0
+lvp,Q90,Nano Banana Pro,image_0041.png,1,0.010067160241305828,0
+lvp,Q90,Nano Banana Pro,image_0186.png,1,0.009088528342545033,0
+lvp,Q90,Nano Banana Pro,image_0088.png,1,0.8160043358802795,1
+lvp,Q90,Nano Banana Pro,image_0169.png,1,0.07626581937074661,0
+lvp,Q90,Nano Banana Pro,image_0040.png,1,0.27135977149009705,0
+lvp,Q90,Nano Banana Pro,image_0182.png,1,0.27909544110298157,0
+lvp,Q90,Nano Banana Pro,image_0087.png,1,0.09669556468725204,0
+lvp,Q90,Nano Banana Pro,image_0191.png,1,0.2656787931919098,0
+lvp,Q90,Nano Banana Pro,image_0183.png,1,0.014809446409344673,0
+lvp,Q90,Nano Banana Pro,image_0098.png,1,0.8974429965019226,1
+lvp,Q90,Nano Banana Pro,image_0025.png,1,0.024884840473532677,0
+lvp,Q90,Nano Banana Pro,image_0092.png,1,0.004622472450137138,0
+lvp,Q90,Nano Banana Pro,image_0089.png,1,0.052071165293455124,0
+lvp,Q90,Nano Banana Pro,image_0068.png,1,0.07393278926610947,0
+lvp,Q90,Nano Banana Pro,image_0012.png,1,0.009080613031983376,0
+lvp,Q90,Nano Banana Pro,image_0118.png,1,0.1386307030916214,0
+lvp,Q90,Nano Banana Pro,image_0138.png,1,0.7387654781341553,1
+lvp,Q90-Q50,Real,real_dataset/animals/animals_49.jpg,0,0.0011378732742741704,0
+lvp,Q90-Q50,Real,real_dataset/animals/animals_54.jpg,0,0.003586367005482316,0
+lvp,Q90-Q50,Real,real_dataset/animals/animals_45.jpg,0,2.883398519770708e-05,0
+lvp,Q90-Q50,Real,real_dataset/animals/animals_112.jpg,0,0.00011060253018513322,0
+lvp,Q90-Q50,Real,real_dataset/animals/animals_3.jpg,0,0.015233635902404785,0
+lvp,Q90-Q50,Real,real_dataset/animals/animals_4.jpg,0,0.000633101852145046,0
+lvp,Q90-Q50,Real,real_dataset/animals/animals_2.jpg,0,0.00449728686362505,0
+lvp,Q90-Q50,Real,real_dataset/animals/animals_28.jpg,0,0.016867363825440407,0
+lvp,Q90-Q50,Real,real_dataset/animals/animals_135.jpg,0,0.004483112134039402,0
+lvp,Q90-Q50,Real,real_dataset/animals/animals_24.jpg,0,0.0002514494117349386,0
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/animals/image-31.png,1,0.4471052289009094,0
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/animals/image-19.png,1,0.12120719254016876,0
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/animals/image-21.png,1,0.9979666471481323,1
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/animals/image-49.png,1,0.9367935657501221,1
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/animals/image-28.png,1,0.02031463198363781,0
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/animals/image-47.png,1,0.26429545879364014,0
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/animals/image-16.png,1,0.9930843114852905,1
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/animals/image-50.png,1,0.0042501953430473804,0
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/animals/image-20.png,1,0.9935078620910645,1
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/animals/image-4.png,1,0.9650552868843079,1
+lvp,Q90-Q50,Real,real_dataset/city/city_127.jpg,0,0.0006471709348261356,0
+lvp,Q90-Q50,Real,real_dataset/city/city_30.jpg,0,9.081373718800023e-05,0
+lvp,Q90-Q50,Real,real_dataset/city/city_5.jpg,0,0.03011995181441307,0
+lvp,Q90-Q50,Real,real_dataset/city/city_133.jpg,0,0.23648309707641602,0
+lvp,Q90-Q50,Real,real_dataset/city/city_135.jpg,0,0.001290897955186665,0
+lvp,Q90-Q50,Real,real_dataset/city/city_116.jpg,0,0.04393940791487694,0
+lvp,Q90-Q50,Real,real_dataset/city/city_62.jpg,0,0.005975405219942331,0
+lvp,Q90-Q50,Real,real_dataset/city/city_129.jpg,0,6.3396139012184e-05,0
+lvp,Q90-Q50,Real,real_dataset/city/city_131.jpg,0,0.010962498374283314,0
+lvp,Q90-Q50,Real,real_dataset/city/city_100.jpg,0,0.030748391523957253,0
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/city/image-31.png,1,0.9995266199111938,1
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/city/image-24.png,1,0.9665361642837524,1
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/city/image-50.png,1,0.8145684003829956,1
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/city/image-30.png,1,0.9070729613304138,1
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/city/image-18.png,1,0.9997527003288269,1
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/city/image-25.png,1,0.9872275590896606,1
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/city/image-4.png,1,0.9930572509765625,1
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/city/image-22.png,1,0.6343662142753601,1
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/city/image-41.png,1,0.973944365978241,1
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/city/image-14.png,1,0.9909148812294006,1
+lvp,Q90-Q50,Real,real_dataset/food/food_15.jpg,0,0.0029216448310762644,0
+lvp,Q90-Q50,Real,real_dataset/food/food_67.jpg,0,0.008854575455188751,0
+lvp,Q90-Q50,Real,real_dataset/food/food_149.jpg,0,0.0026062573306262493,0
+lvp,Q90-Q50,Real,real_dataset/food/food_8.jpg,0,0.10715094953775406,0
+lvp,Q90-Q50,Real,real_dataset/food/food_117.jpg,0,0.0016679078107699752,0
+lvp,Q90-Q50,Real,real_dataset/food/food_23.jpg,0,0.003591731656342745,0
+lvp,Q90-Q50,Real,real_dataset/food/food_142.jpg,0,0.0016366568161174655,0
+lvp,Q90-Q50,Real,real_dataset/food/food_119.jpg,0,0.12347757071256638,0
+lvp,Q90-Q50,Real,real_dataset/food/food_79.jpg,0,1.3681811651622411e-05,0
+lvp,Q90-Q50,Real,real_dataset/food/food_29.jpg,0,0.0016552378656342626,0
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/food/image-11.png,1,0.8773118257522583,1
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/food/image-19.png,1,0.9993461966514587,1
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/food/image-21.png,1,0.20694482326507568,0
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/food/image-23.png,1,0.5890838503837585,1
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/food/image-28.png,1,0.428409606218338,0
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/food/image-24.png,1,0.10904956609010696,0
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/food/image-9.png,1,0.960676372051239,1
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/food/image-3.png,1,0.9093507528305054,1
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/food/image-46.png,1,0.9230348467826843,1
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/food/image-47.png,1,0.997614860534668,1
+lvp,Q90-Q50,Real,real_dataset/nature/nature_106.jpg,0,0.004114301409572363,0
+lvp,Q90-Q50,Real,real_dataset/nature/nature_133.jpg,0,0.0003475148987490684,0
+lvp,Q90-Q50,Real,real_dataset/nature/nature_109.jpg,0,0.0013831042451784015,0
+lvp,Q90-Q50,Real,real_dataset/nature/nature_111.jpg,0,0.0014705536887049675,0
+lvp,Q90-Q50,Real,real_dataset/nature/nature_39.jpg,0,0.00033378880470991135,0
+lvp,Q90-Q50,Real,real_dataset/nature/nature_57.jpg,0,0.06639188528060913,0
+lvp,Q90-Q50,Real,real_dataset/nature/nature_38.jpg,0,0.004377284087240696,0
+lvp,Q90-Q50,Real,real_dataset/nature/nature_101.jpg,0,0.00023609753407072276,0
+lvp,Q90-Q50,Real,real_dataset/nature/nature_21.jpg,0,9.610671986592934e-05,0
+lvp,Q90-Q50,Real,real_dataset/nature/nature_110.jpg,0,0.009829252026975155,0
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/nature/image-6.png,1,0.19535240530967712,0
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/nature/image-8.png,1,0.15083101391792297,0
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/nature/image-16.png,1,0.007491723168641329,0
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/nature/image-39.png,1,0.0011917906813323498,0
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/nature/image-34.png,1,0.9406405687332153,1
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/nature/image-10.png,1,0.04625449702143669,0
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/nature/image-3.png,1,0.09478882700204849,0
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/nature/image-48.png,1,0.850232720375061,1
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/nature/image-4.png,1,0.0025201316457241774,0
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/nature/image-14.png,1,0.733189582824707,1
+lvp,Q90-Q50,Real,real_dataset/people/people_43.jpg,0,0.0943596139550209,0
+lvp,Q90-Q50,Real,real_dataset/people/people_128.jpg,0,0.16983424127101898,0
+lvp,Q90-Q50,Real,real_dataset/people/people_110.jpg,0,0.0030738820787519217,0
+lvp,Q90-Q50,Real,real_dataset/people/people_121.jpg,0,0.0005365634569898248,0
+lvp,Q90-Q50,Real,real_dataset/people/people_53.jpg,0,0.0009683734970167279,0
+lvp,Q90-Q50,Real,real_dataset/people/people_24.jpg,0,0.2598994970321655,0
+lvp,Q90-Q50,Real,real_dataset/people/people_57.jpg,0,0.01618870161473751,0
+lvp,Q90-Q50,Real,real_dataset/people/people_99.jpg,0,0.004275179002434015,0
+lvp,Q90-Q50,Real,real_dataset/people/people_115.jpg,0,0.3148592412471771,0
+lvp,Q90-Q50,Real,real_dataset/people/people_143.jpg,0,0.007811322808265686,0
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/people/image-2.png,1,0.6512123942375183,1
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/people/image-13.png,1,0.07031325250864029,0
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/people/image-14.png,1,0.9977548718452454,1
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/people/image-9.png,1,0.895159900188446,1
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/people/image-26.png,1,0.8340051174163818,1
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/people/image-19.png,1,0.8541920185089111,1
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/people/image-23.png,1,0.039979834109544754,0
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/people/image-41.png,1,0.38642755150794983,0
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/people/image-17.png,1,0.9719852805137634,1
+lvp,Q90-Q50,SDXL,Ai_generated_dataset/people/image-35.png,1,0.22691763937473297,0
+lvp,Q90-Q50,FLUX.1-dev,images/000654.png,1,0.00729736965149641,0
+lvp,Q90-Q50,FLUX.1-dev,images/000114.png,1,0.014515743590891361,0
+lvp,Q90-Q50,FLUX.1-dev,images/000025.png,1,0.8350681662559509,1
+lvp,Q90-Q50,FLUX.1-dev,images/000759.png,1,0.006250747945159674,0
+lvp,Q90-Q50,FLUX.1-dev,images/000281.png,1,0.8975113034248352,1
+lvp,Q90-Q50,FLUX.1-dev,images/000250.png,1,0.7776492238044739,1
+lvp,Q90-Q50,FLUX.1-dev,images/000228.png,1,0.1650332510471344,0
+lvp,Q90-Q50,FLUX.1-dev,images/000142.png,1,0.0021804329007864,0
+lvp,Q90-Q50,FLUX.1-dev,images/000754.png,1,0.11420082300901413,0
+lvp,Q90-Q50,FLUX.1-dev,images/000104.png,1,0.005593679379671812,0
+lvp,Q90-Q50,FLUX.1-dev,images/000692.png,1,0.6162269115447998,1
+lvp,Q90-Q50,FLUX.1-dev,images/000758.png,1,0.026460343971848488,0
+lvp,Q90-Q50,FLUX.1-dev,images/000558.png,1,0.1984146535396576,0
+lvp,Q90-Q50,FLUX.1-dev,images/000089.png,1,0.010051742196083069,0
+lvp,Q90-Q50,FLUX.1-dev,images/000604.png,1,0.4625079333782196,0
+lvp,Q90-Q50,FLUX.1-dev,images/000432.png,1,0.0027759624645113945,0
+lvp,Q90-Q50,FLUX.1-dev,images/000032.png,1,0.337881475687027,0
+lvp,Q90-Q50,FLUX.1-dev,images/000030.png,1,0.04665111005306244,0
+lvp,Q90-Q50,FLUX.1-dev,images/000095.png,1,0.06036822497844696,0
+lvp,Q90-Q50,FLUX.1-dev,images/000223.png,1,0.0030939660500735044,0
+lvp,Q90-Q50,FLUX.1-dev,images/000238.png,1,0.010936564765870571,0
+lvp,Q90-Q50,FLUX.1-dev,images/000517.png,1,0.5611121654510498,1
+lvp,Q90-Q50,FLUX.1-dev,images/000616.png,1,0.01986820623278618,0
+lvp,Q90-Q50,FLUX.1-dev,images/000027.png,1,0.035013262182474136,0
+lvp,Q90-Q50,FLUX.1-dev,images/000574.png,1,0.11329476535320282,0
+lvp,Q90-Q50,FLUX.1-dev,images/000203.png,1,0.17033983767032623,0
+lvp,Q90-Q50,FLUX.1-dev,images/000733.png,1,0.0006895418628118932,0
+lvp,Q90-Q50,FLUX.1-dev,images/000665.png,1,0.010526349768042564,0
+lvp,Q90-Q50,FLUX.1-dev,images/000718.png,1,0.1454843133687973,0
+lvp,Q90-Q50,FLUX.1-dev,images/000429.png,1,0.16324548423290253,0
+lvp,Q90-Q50,FLUX.1-dev,images/000225.png,1,0.057875409722328186,0
+lvp,Q90-Q50,FLUX.1-dev,images/000459.png,1,0.020460648462176323,0
+lvp,Q90-Q50,FLUX.1-dev,images/000603.png,1,0.41034767031669617,0
+lvp,Q90-Q50,FLUX.1-dev,images/000284.png,1,0.019598044455051422,0
+lvp,Q90-Q50,FLUX.1-dev,images/000006.png,1,0.14212673902511597,0
+lvp,Q90-Q50,FLUX.1-dev,images/000777.png,1,0.025265250355005264,0
+lvp,Q90-Q50,FLUX.1-dev,images/000163.png,1,0.005523701198399067,0
+lvp,Q90-Q50,FLUX.1-dev,images/000714.png,1,0.5759690403938293,1
+lvp,Q90-Q50,FLUX.1-dev,images/000348.png,1,0.008700709789991379,0
+lvp,Q90-Q50,FLUX.1-dev,images/000159.png,1,0.00563138397410512,0
+lvp,Q90-Q50,FLUX.1-dev,images/000220.png,1,0.004300388507544994,0
+lvp,Q90-Q50,FLUX.1-dev,images/000781.png,1,0.006581318099051714,0
+lvp,Q90-Q50,FLUX.1-dev,images/000344.png,1,0.0028829416260123253,0
+lvp,Q90-Q50,FLUX.1-dev,images/000094.png,1,0.01647721417248249,0
+lvp,Q90-Q50,FLUX.1-dev,images/000389.png,1,0.0022152457386255264,0
+lvp,Q90-Q50,FLUX.1-dev,images/000099.png,1,0.1382991522550583,0
+lvp,Q90-Q50,FLUX.1-dev,images/000367.png,1,0.5284152030944824,1
+lvp,Q90-Q50,FLUX.1-dev,images/000352.png,1,0.06569705158472061,0
+lvp,Q90-Q50,FLUX.1-dev,images/000618.png,1,0.04587822034955025,0
+lvp,Q90-Q50,FLUX.1-dev,images/000270.png,1,0.011927238665521145,0
+lvp,Q90-Q50,FLUX.2-dev,images/000654.png,1,0.12134147435426712,0
+lvp,Q90-Q50,FLUX.2-dev,images/000114.png,1,0.022649003192782402,0
+lvp,Q90-Q50,FLUX.2-dev,images/000025.png,1,0.03768255561590195,0
+lvp,Q90-Q50,FLUX.2-dev,images/000759.png,1,0.5557398796081543,1
+lvp,Q90-Q50,FLUX.2-dev,images/000281.png,1,0.6122463941574097,1
+lvp,Q90-Q50,FLUX.2-dev,images/000250.png,1,6.313352059805766e-05,0
+lvp,Q90-Q50,FLUX.2-dev,images/000228.png,1,0.01809021085500717,0
+lvp,Q90-Q50,FLUX.2-dev,images/000142.png,1,0.014871561899781227,0
+lvp,Q90-Q50,FLUX.2-dev,images/000754.png,1,0.10891973227262497,0
+lvp,Q90-Q50,FLUX.2-dev,images/000104.png,1,0.022678587585687637,0
+lvp,Q90-Q50,FLUX.2-dev,images/000692.png,1,0.001842672354541719,0
+lvp,Q90-Q50,FLUX.2-dev,images/000758.png,1,0.08355460315942764,0
+lvp,Q90-Q50,FLUX.2-dev,images/000558.png,1,0.008568900637328625,0
+lvp,Q90-Q50,FLUX.2-dev,images/000089.png,1,0.04400427266955376,0
+lvp,Q90-Q50,FLUX.2-dev,images/000604.png,1,0.005268278531730175,0
+lvp,Q90-Q50,FLUX.2-dev,images/000432.png,1,0.020657895132899284,0
+lvp,Q90-Q50,FLUX.2-dev,images/000032.png,1,0.5544139742851257,1
+lvp,Q90-Q50,FLUX.2-dev,images/000030.png,1,0.0070159235037863255,0
+lvp,Q90-Q50,FLUX.2-dev,images/000095.png,1,0.019442852586507797,0
+lvp,Q90-Q50,FLUX.2-dev,images/000223.png,1,0.006622095592319965,0
+lvp,Q90-Q50,FLUX.2-dev,images/000238.png,1,0.006893348414450884,0
+lvp,Q90-Q50,FLUX.2-dev,images/000517.png,1,0.014533442445099354,0
+lvp,Q90-Q50,FLUX.2-dev,images/000616.png,1,0.02079830877482891,0
+lvp,Q90-Q50,FLUX.2-dev,images/000027.png,1,0.029939383268356323,0
+lvp,Q90-Q50,FLUX.2-dev,images/000574.png,1,0.032327719032764435,0
+lvp,Q90-Q50,FLUX.2-dev,images/000203.png,1,0.0293163750320673,0
+lvp,Q90-Q50,FLUX.2-dev,images/000733.png,1,0.009220793843269348,0
+lvp,Q90-Q50,FLUX.2-dev,images/000665.png,1,0.007168935611844063,0
+lvp,Q90-Q50,FLUX.2-dev,images/000718.png,1,0.06684941053390503,0
+lvp,Q90-Q50,FLUX.2-dev,images/000429.png,1,0.0003295316710136831,0
+lvp,Q90-Q50,FLUX.2-dev,images/000225.png,1,0.0036220261827111244,0
+lvp,Q90-Q50,FLUX.2-dev,images/000459.png,1,0.007919768802821636,0
+lvp,Q90-Q50,FLUX.2-dev,images/000603.png,1,0.003956619184464216,0
+lvp,Q90-Q50,FLUX.2-dev,images/000284.png,1,0.06937094777822495,0
+lvp,Q90-Q50,FLUX.2-dev,images/000006.png,1,0.0068360199220478535,0
+lvp,Q90-Q50,FLUX.2-dev,images/000777.png,1,6.83895341353491e-05,0
+lvp,Q90-Q50,FLUX.2-dev,images/000163.png,1,0.5699865221977234,1
+lvp,Q90-Q50,FLUX.2-dev,images/000714.png,1,0.0035523739643394947,0
+lvp,Q90-Q50,FLUX.2-dev,images/000348.png,1,0.13535968959331512,0
+lvp,Q90-Q50,FLUX.2-dev,images/000159.png,1,0.002066277200356126,0
+lvp,Q90-Q50,FLUX.2-dev,images/000220.png,1,0.0041906763799488544,0
+lvp,Q90-Q50,FLUX.2-dev,images/000781.png,1,0.0011275745928287506,0
+lvp,Q90-Q50,FLUX.2-dev,images/000344.png,1,0.0007523265667259693,0
+lvp,Q90-Q50,FLUX.2-dev,images/000094.png,1,0.00012778732343576849,0
+lvp,Q90-Q50,FLUX.2-dev,images/000389.png,1,1.3687305909115821e-05,0
+lvp,Q90-Q50,FLUX.2-dev,images/000099.png,1,3.266554995207116e-05,0
+lvp,Q90-Q50,FLUX.2-dev,images/000367.png,1,0.017025338485836983,0
+lvp,Q90-Q50,FLUX.2-dev,images/000352.png,1,0.00046129507245495915,0
+lvp,Q90-Q50,FLUX.2-dev,images/000618.png,1,0.0002969655906781554,0
+lvp,Q90-Q50,FLUX.2-dev,images/000270.png,1,0.030279183760285378,0
+lvp,Q90-Q50,Qwen-Image,images/000654.png,1,0.19029498100280762,0
+lvp,Q90-Q50,Qwen-Image,images/000114.png,1,0.09497488290071487,0
+lvp,Q90-Q50,Qwen-Image,images/000025.png,1,0.02008090540766716,0
+lvp,Q90-Q50,Qwen-Image,images/000759.png,1,0.3124319911003113,0
+lvp,Q90-Q50,Qwen-Image,images/000281.png,1,0.15504923462867737,0
+lvp,Q90-Q50,Qwen-Image,images/000250.png,1,0.02755396068096161,0
+lvp,Q90-Q50,Qwen-Image,images/000228.png,1,0.03790562227368355,0
+lvp,Q90-Q50,Qwen-Image,images/000142.png,1,0.003533754963427782,0
+lvp,Q90-Q50,Qwen-Image,images/000754.png,1,0.08659142255783081,0
+lvp,Q90-Q50,Qwen-Image,images/000104.png,1,0.011546279303729534,0
+lvp,Q90-Q50,Qwen-Image,images/000692.png,1,0.10382870584726334,0
+lvp,Q90-Q50,Qwen-Image,images/000758.png,1,0.14127962291240692,0
+lvp,Q90-Q50,Qwen-Image,images/000558.png,1,0.005990829784423113,0
+lvp,Q90-Q50,Qwen-Image,images/000089.png,1,0.03664449602365494,0
+lvp,Q90-Q50,Qwen-Image,images/000604.png,1,0.026253394782543182,0
+lvp,Q90-Q50,Qwen-Image,images/000432.png,1,0.09451578557491302,0
+lvp,Q90-Q50,Qwen-Image,images/000032.png,1,0.43377256393432617,0
+lvp,Q90-Q50,Qwen-Image,images/000030.png,1,0.012243373319506645,0
+lvp,Q90-Q50,Qwen-Image,images/000095.png,1,0.019464794546365738,0
+lvp,Q90-Q50,Qwen-Image,images/000223.png,1,0.036873724311590195,0
+lvp,Q90-Q50,Qwen-Image,images/000238.png,1,0.033491916954517365,0
+lvp,Q90-Q50,Qwen-Image,images/000517.png,1,0.0019023030763491988,0
+lvp,Q90-Q50,Qwen-Image,images/000616.png,1,0.0028257309459149837,0
+lvp,Q90-Q50,Qwen-Image,images/000027.png,1,0.026979347690939903,0
+lvp,Q90-Q50,Qwen-Image,images/000574.png,1,0.0032015228644013405,0
+lvp,Q90-Q50,Qwen-Image,images/000203.png,1,0.01708635874092579,0
+lvp,Q90-Q50,Qwen-Image,images/000733.png,1,0.2978791892528534,0
+lvp,Q90-Q50,Qwen-Image,images/000665.png,1,0.013915819115936756,0
+lvp,Q90-Q50,Qwen-Image,images/000718.png,1,0.2113151103258133,0
+lvp,Q90-Q50,Qwen-Image,images/000429.png,1,0.023665810003876686,0
+lvp,Q90-Q50,Qwen-Image,images/000225.png,1,0.04236893355846405,0
+lvp,Q90-Q50,Qwen-Image,images/000459.png,1,0.08877555280923843,0
+lvp,Q90-Q50,Qwen-Image,images/000603.png,1,0.335881769657135,0
+lvp,Q90-Q50,Qwen-Image,images/000284.png,1,0.0017244573682546616,0
+lvp,Q90-Q50,Qwen-Image,images/000006.png,1,0.4397881031036377,0
+lvp,Q90-Q50,Qwen-Image,images/000777.png,1,0.0036703043151646852,0
+lvp,Q90-Q50,Qwen-Image,images/000163.png,1,0.11256377398967743,0
+lvp,Q90-Q50,Qwen-Image,images/000714.png,1,0.5403851866722107,1
+lvp,Q90-Q50,Qwen-Image,images/000348.png,1,0.1133493110537529,0
+lvp,Q90-Q50,Qwen-Image,images/000159.png,1,0.0037639974616467953,0
+lvp,Q90-Q50,Qwen-Image,images/000220.png,1,0.007410943973809481,0
+lvp,Q90-Q50,Qwen-Image,images/000781.png,1,0.010624485090374947,0
+lvp,Q90-Q50,Qwen-Image,images/000344.png,1,0.007498122751712799,0
+lvp,Q90-Q50,Qwen-Image,images/000094.png,1,3.7180321669438854e-05,0
+lvp,Q90-Q50,Qwen-Image,images/000389.png,1,0.470207542181015,0
+lvp,Q90-Q50,Qwen-Image,images/000099.png,1,0.0044267321936786175,0
+lvp,Q90-Q50,Qwen-Image,images/000367.png,1,0.001372733386233449,0
+lvp,Q90-Q50,Qwen-Image,images/000352.png,1,0.015512362122535706,0
+lvp,Q90-Q50,Qwen-Image,images/000618.png,1,0.0036249079275876284,0
+lvp,Q90-Q50,Qwen-Image,images/000270.png,1,0.09187405556440353,0
+lvp,Q90-Q50,Nano Banana Pro,image_0164.png,1,0.004705439321696758,0
+lvp,Q90-Q50,Nano Banana Pro,image_0029.png,1,0.005921714473515749,0
+lvp,Q90-Q50,Nano Banana Pro,image_0007.png,1,0.00016564660472795367,0
+lvp,Q90-Q50,Nano Banana Pro,image_0190.png,1,0.0279628224670887,0
+lvp,Q90-Q50,Nano Banana Pro,image_0071.png,1,0.27274641394615173,0
+lvp,Q90-Q50,Nano Banana Pro,image_0063.png,1,0.023092420771718025,0
+lvp,Q90-Q50,Nano Banana Pro,image_0058.png,1,0.03096832148730755,0
+lvp,Q90-Q50,Nano Banana Pro,image_0036.png,1,0.04246995225548744,0
+lvp,Q90-Q50,Nano Banana Pro,image_0189.png,1,0.07233758270740509,0
+lvp,Q90-Q50,Nano Banana Pro,image_0027.png,1,0.0009802384302020073,0
+lvp,Q90-Q50,Nano Banana Pro,image_0174.png,1,0.13567914068698883,0
+lvp,Q90-Q50,Nano Banana Pro,image_0140.png,1,0.0017048701411113143,0
+lvp,Q90-Q50,Nano Banana Pro,image_0023.png,1,0.017868082970380783,0
+lvp,Q90-Q50,Nano Banana Pro,image_0152.png,1,0.005238237790763378,0
+lvp,Q90-Q50,Nano Banana Pro,image_0109.png,1,0.032761283218860626,0
+lvp,Q90-Q50,Nano Banana Pro,image_0009.png,1,2.5771969376364723e-05,0
+lvp,Q90-Q50,Nano Banana Pro,image_0008.png,1,0.03523297235369682,0
+lvp,Q90-Q50,Nano Banana Pro,image_0024.png,1,0.18054233491420746,0
+lvp,Q90-Q50,Nano Banana Pro,image_0056.png,1,0.21747879683971405,0
+lvp,Q90-Q50,Nano Banana Pro,image_0060.png,1,0.004532612394541502,0
+lvp,Q90-Q50,Nano Banana Pro,image_0130.png,1,0.11467669159173965,0
+lvp,Q90-Q50,Nano Banana Pro,image_0155.png,1,0.00016792920359876007,0
+lvp,Q90-Q50,Nano Banana Pro,image_0198.png,1,3.1678206141805276e-05,0
+lvp,Q90-Q50,Nano Banana Pro,image_0144.png,1,0.008862320333719254,0
+lvp,Q90-Q50,Nano Banana Pro,image_0051.png,1,0.019429251551628113,0
+lvp,Q90-Q50,Nano Banana Pro,image_0167.png,1,0.07204339653253555,0
+lvp,Q90-Q50,Nano Banana Pro,image_0192.png,1,0.00015687476843595505,0
+lvp,Q90-Q50,Nano Banana Pro,image_0108.png,1,0.00047008515684865415,0
+lvp,Q90-Q50,Nano Banana Pro,image_0057.png,1,0.006260773632675409,0
+lvp,Q90-Q50,Nano Banana Pro,image_0115.png,1,0.08724276721477509,0
+lvp,Q90-Q50,Nano Banana Pro,image_0151.png,1,0.0004393316921778023,0
+lvp,Q90-Q50,Nano Banana Pro,image_0072.png,1,0.0007075320463627577,0
+lvp,Q90-Q50,Nano Banana Pro,image_0002.png,1,0.09588183462619781,0
+lvp,Q90-Q50,Nano Banana Pro,image_0041.png,1,0.000208548954105936,0
+lvp,Q90-Q50,Nano Banana Pro,image_0186.png,1,0.0006215305184014142,0
+lvp,Q90-Q50,Nano Banana Pro,image_0088.png,1,0.373879998922348,0
+lvp,Q90-Q50,Nano Banana Pro,image_0169.png,1,0.003380386857315898,0
+lvp,Q90-Q50,Nano Banana Pro,image_0040.png,1,0.09584050625562668,0
+lvp,Q90-Q50,Nano Banana Pro,image_0182.png,1,0.16256187856197357,0
+lvp,Q90-Q50,Nano Banana Pro,image_0087.png,1,0.008025797083973885,0
+lvp,Q90-Q50,Nano Banana Pro,image_0191.png,1,0.4786946177482605,0
+lvp,Q90-Q50,Nano Banana Pro,image_0183.png,1,0.011635702103376389,0
+lvp,Q90-Q50,Nano Banana Pro,image_0098.png,1,0.9076502323150635,1
+lvp,Q90-Q50,Nano Banana Pro,image_0025.png,1,0.02388210967183113,0
+lvp,Q90-Q50,Nano Banana Pro,image_0092.png,1,4.216321394778788e-05,0
+lvp,Q90-Q50,Nano Banana Pro,image_0089.png,1,0.011054766364395618,0
+lvp,Q90-Q50,Nano Banana Pro,image_0068.png,1,0.08469220250844955,0
+lvp,Q90-Q50,Nano Banana Pro,image_0012.png,1,0.0009745173156261444,0
+lvp,Q90-Q50,Nano Banana Pro,image_0118.png,1,0.03349263593554497,0
+lvp,Q90-Q50,Nano Banana Pro,image_0138.png,1,0.5525560975074768,1
+lvp,no-extra,Real,real_dataset/animals/animals_49.jpg,0,0.10630183666944504,0
+lvp,no-extra,Real,real_dataset/animals/animals_54.jpg,0,0.8987731337547302,1
+lvp,no-extra,Real,real_dataset/animals/animals_45.jpg,0,0.00348239135928452,0
+lvp,no-extra,Real,real_dataset/animals/animals_112.jpg,0,0.010458381846547127,0
+lvp,no-extra,Real,real_dataset/animals/animals_3.jpg,0,0.8085595965385437,1
+lvp,no-extra,Real,real_dataset/animals/animals_4.jpg,0,0.0037508474197238684,0
+lvp,no-extra,Real,real_dataset/animals/animals_2.jpg,0,0.09263253211975098,0
+lvp,no-extra,Real,real_dataset/animals/animals_28.jpg,0,0.36126649379730225,0
+lvp,no-extra,Real,real_dataset/animals/animals_135.jpg,0,0.11363068222999573,0
+lvp,no-extra,Real,real_dataset/animals/animals_24.jpg,0,0.005101064220070839,0
+lvp,no-extra,SDXL,Ai_generated_dataset/animals/image-31.png,1,0.9095219373703003,1
+lvp,no-extra,SDXL,Ai_generated_dataset/animals/image-19.png,1,0.16950470209121704,0
+lvp,no-extra,SDXL,Ai_generated_dataset/animals/image-21.png,1,0.9436450600624084,1
+lvp,no-extra,SDXL,Ai_generated_dataset/animals/image-49.png,1,0.985844612121582,1
+lvp,no-extra,SDXL,Ai_generated_dataset/animals/image-28.png,1,0.0011201873421669006,0
+lvp,no-extra,SDXL,Ai_generated_dataset/animals/image-47.png,1,0.29951581358909607,0
+lvp,no-extra,SDXL,Ai_generated_dataset/animals/image-16.png,1,0.989270806312561,1
+lvp,no-extra,SDXL,Ai_generated_dataset/animals/image-50.png,1,0.011141118593513966,0
+lvp,no-extra,SDXL,Ai_generated_dataset/animals/image-20.png,1,0.5391841530799866,1
+lvp,no-extra,SDXL,Ai_generated_dataset/animals/image-4.png,1,0.9774121046066284,1
+lvp,no-extra,Real,real_dataset/city/city_127.jpg,0,0.9871717095375061,1
+lvp,no-extra,Real,real_dataset/city/city_30.jpg,0,0.04958367347717285,0
+lvp,no-extra,Real,real_dataset/city/city_5.jpg,0,0.10848022252321243,0
+lvp,no-extra,Real,real_dataset/city/city_133.jpg,0,0.6248489022254944,1
+lvp,no-extra,Real,real_dataset/city/city_135.jpg,0,0.9826829433441162,1
+lvp,no-extra,Real,real_dataset/city/city_116.jpg,0,0.24507026374340057,0
+lvp,no-extra,Real,real_dataset/city/city_62.jpg,0,0.020025264471769333,0
+lvp,no-extra,Real,real_dataset/city/city_129.jpg,0,0.9999816417694092,1
+lvp,no-extra,Real,real_dataset/city/city_131.jpg,0,0.4290924370288849,0
+lvp,no-extra,Real,real_dataset/city/city_100.jpg,0,0.7862242460250854,1
+lvp,no-extra,SDXL,Ai_generated_dataset/city/image-31.png,1,0.9982669353485107,1
+lvp,no-extra,SDXL,Ai_generated_dataset/city/image-24.png,1,0.99524986743927,1
+lvp,no-extra,SDXL,Ai_generated_dataset/city/image-50.png,1,0.8733820915222168,1
+lvp,no-extra,SDXL,Ai_generated_dataset/city/image-30.png,1,0.4152994155883789,0
+lvp,no-extra,SDXL,Ai_generated_dataset/city/image-18.png,1,0.9955437779426575,1
+lvp,no-extra,SDXL,Ai_generated_dataset/city/image-25.png,1,0.999988317489624,1
+lvp,no-extra,SDXL,Ai_generated_dataset/city/image-4.png,1,0.9910653233528137,1
+lvp,no-extra,SDXL,Ai_generated_dataset/city/image-22.png,1,0.9060571789741516,1
+lvp,no-extra,SDXL,Ai_generated_dataset/city/image-41.png,1,0.1564178466796875,0
+lvp,no-extra,SDXL,Ai_generated_dataset/city/image-14.png,1,0.9666338562965393,1
+lvp,no-extra,Real,real_dataset/food/food_15.jpg,0,0.06580419093370438,0
+lvp,no-extra,Real,real_dataset/food/food_67.jpg,0,0.6255170702934265,1
+lvp,no-extra,Real,real_dataset/food/food_149.jpg,0,0.007952968589961529,0
+lvp,no-extra,Real,real_dataset/food/food_8.jpg,0,0.962941586971283,1
+lvp,no-extra,Real,real_dataset/food/food_117.jpg,0,0.9784145951271057,1
+lvp,no-extra,Real,real_dataset/food/food_23.jpg,0,0.05453058332204819,0
+lvp,no-extra,Real,real_dataset/food/food_142.jpg,0,0.018292022868990898,0
+lvp,no-extra,Real,real_dataset/food/food_119.jpg,0,0.8115761280059814,1
+lvp,no-extra,Real,real_dataset/food/food_79.jpg,0,0.46255117654800415,0
+lvp,no-extra,Real,real_dataset/food/food_29.jpg,0,0.023484064266085625,0
+lvp,no-extra,SDXL,Ai_generated_dataset/food/image-11.png,1,0.1150161474943161,0
+lvp,no-extra,SDXL,Ai_generated_dataset/food/image-19.png,1,0.9929453730583191,1
+lvp,no-extra,SDXL,Ai_generated_dataset/food/image-21.png,1,0.6301850080490112,1
+lvp,no-extra,SDXL,Ai_generated_dataset/food/image-23.png,1,0.8033364415168762,1
+lvp,no-extra,SDXL,Ai_generated_dataset/food/image-28.png,1,0.36441946029663086,0
+lvp,no-extra,SDXL,Ai_generated_dataset/food/image-24.png,1,0.2680648863315582,0
+lvp,no-extra,SDXL,Ai_generated_dataset/food/image-9.png,1,0.9999847412109375,1
+lvp,no-extra,SDXL,Ai_generated_dataset/food/image-3.png,1,0.9983400106430054,1
+lvp,no-extra,SDXL,Ai_generated_dataset/food/image-46.png,1,0.9172624349594116,1
+lvp,no-extra,SDXL,Ai_generated_dataset/food/image-47.png,1,0.9986932873725891,1
+lvp,no-extra,Real,real_dataset/nature/nature_106.jpg,0,0.12412973493337631,0
+lvp,no-extra,Real,real_dataset/nature/nature_133.jpg,0,0.0054802801460027695,0
+lvp,no-extra,Real,real_dataset/nature/nature_109.jpg,0,0.004635083023458719,0
+lvp,no-extra,Real,real_dataset/nature/nature_111.jpg,0,0.7124098539352417,1
+lvp,no-extra,Real,real_dataset/nature/nature_39.jpg,0,0.000568284944165498,0
+lvp,no-extra,Real,real_dataset/nature/nature_57.jpg,0,0.9999992847442627,1
+lvp,no-extra,Real,real_dataset/nature/nature_38.jpg,0,0.09388139098882675,0
+lvp,no-extra,Real,real_dataset/nature/nature_101.jpg,0,0.9517500400543213,1
+lvp,no-extra,Real,real_dataset/nature/nature_21.jpg,0,0.7732365131378174,1
+lvp,no-extra,Real,real_dataset/nature/nature_110.jpg,0,0.2218153327703476,0
+lvp,no-extra,SDXL,Ai_generated_dataset/nature/image-6.png,1,0.6393129229545593,1
+lvp,no-extra,SDXL,Ai_generated_dataset/nature/image-8.png,1,0.9157525897026062,1
+lvp,no-extra,SDXL,Ai_generated_dataset/nature/image-16.png,1,0.13360212743282318,0
+lvp,no-extra,SDXL,Ai_generated_dataset/nature/image-39.png,1,0.9999034404754639,1
+lvp,no-extra,SDXL,Ai_generated_dataset/nature/image-34.png,1,0.9998487234115601,1
+lvp,no-extra,SDXL,Ai_generated_dataset/nature/image-10.png,1,0.8684927225112915,1
+lvp,no-extra,SDXL,Ai_generated_dataset/nature/image-3.png,1,0.9771187901496887,1
+lvp,no-extra,SDXL,Ai_generated_dataset/nature/image-48.png,1,0.9553542137145996,1
+lvp,no-extra,SDXL,Ai_generated_dataset/nature/image-4.png,1,0.1881769746541977,0
+lvp,no-extra,SDXL,Ai_generated_dataset/nature/image-14.png,1,0.9991903901100159,1
+lvp,no-extra,Real,real_dataset/people/people_43.jpg,0,0.2966051399707794,0
+lvp,no-extra,Real,real_dataset/people/people_128.jpg,0,0.061482418328523636,0
+lvp,no-extra,Real,real_dataset/people/people_110.jpg,0,0.013277010060846806,0
+lvp,no-extra,Real,real_dataset/people/people_121.jpg,0,0.0009104272467084229,0
+lvp,no-extra,Real,real_dataset/people/people_53.jpg,0,0.00011152464867336676,0
+lvp,no-extra,Real,real_dataset/people/people_24.jpg,0,0.9992471933364868,1
+lvp,no-extra,Real,real_dataset/people/people_57.jpg,0,0.9694159030914307,1
+lvp,no-extra,Real,real_dataset/people/people_99.jpg,0,0.9875269532203674,1
+lvp,no-extra,Real,real_dataset/people/people_115.jpg,0,0.9569068551063538,1
+lvp,no-extra,Real,real_dataset/people/people_143.jpg,0,0.34047648310661316,0
+lvp,no-extra,SDXL,Ai_generated_dataset/people/image-2.png,1,0.987373411655426,1
+lvp,no-extra,SDXL,Ai_generated_dataset/people/image-13.png,1,0.9526511430740356,1
+lvp,no-extra,SDXL,Ai_generated_dataset/people/image-14.png,1,0.9963176250457764,1
+lvp,no-extra,SDXL,Ai_generated_dataset/people/image-9.png,1,0.9780727028846741,1
+lvp,no-extra,SDXL,Ai_generated_dataset/people/image-26.png,1,0.9993420243263245,1
+lvp,no-extra,SDXL,Ai_generated_dataset/people/image-19.png,1,0.9877806901931763,1
+lvp,no-extra,SDXL,Ai_generated_dataset/people/image-23.png,1,0.35723602771759033,0
+lvp,no-extra,SDXL,Ai_generated_dataset/people/image-41.png,1,0.9826651811599731,1
+lvp,no-extra,SDXL,Ai_generated_dataset/people/image-17.png,1,0.9664853811264038,1
+lvp,no-extra,SDXL,Ai_generated_dataset/people/image-35.png,1,0.8917376399040222,1
+lvp,no-extra,FLUX.1-dev,images/000654.png,1,0.7422083020210266,1
+lvp,no-extra,FLUX.1-dev,images/000114.png,1,0.1193791925907135,0
+lvp,no-extra,FLUX.1-dev,images/000025.png,1,0.8552536964416504,1
+lvp,no-extra,FLUX.1-dev,images/000759.png,1,0.05519554391503334,0
+lvp,no-extra,FLUX.1-dev,images/000281.png,1,0.8789730072021484,1
+lvp,no-extra,FLUX.1-dev,images/000250.png,1,0.8272455930709839,1
+lvp,no-extra,FLUX.1-dev,images/000228.png,1,0.9361634850502014,1
+lvp,no-extra,FLUX.1-dev,images/000142.png,1,0.013144978322088718,0
+lvp,no-extra,FLUX.1-dev,images/000754.png,1,0.0011439686641097069,0
+lvp,no-extra,FLUX.1-dev,images/000104.png,1,0.043528247624635696,0
+lvp,no-extra,FLUX.1-dev,images/000692.png,1,0.9925282001495361,1
+lvp,no-extra,FLUX.1-dev,images/000758.png,1,0.0005718512111343443,0
+lvp,no-extra,FLUX.1-dev,images/000558.png,1,0.9781831502914429,1
+lvp,no-extra,FLUX.1-dev,images/000089.png,1,0.24059002101421356,0
+lvp,no-extra,FLUX.1-dev,images/000604.png,1,0.9837333559989929,1
+lvp,no-extra,FLUX.1-dev,images/000432.png,1,0.9999847412109375,1
+lvp,no-extra,FLUX.1-dev,images/000032.png,1,0.8620477914810181,1
+lvp,no-extra,FLUX.1-dev,images/000030.png,1,0.002893969649448991,0
+lvp,no-extra,FLUX.1-dev,images/000095.png,1,0.02974364347755909,0
+lvp,no-extra,FLUX.1-dev,images/000223.png,1,0.007193482015281916,0
+lvp,no-extra,FLUX.1-dev,images/000238.png,1,0.018310511484742165,0
+lvp,no-extra,FLUX.1-dev,images/000517.png,1,0.6289038062095642,1
+lvp,no-extra,FLUX.1-dev,images/000616.png,1,0.38453951478004456,0
+lvp,no-extra,FLUX.1-dev,images/000027.png,1,0.26906803250312805,0
+lvp,no-extra,FLUX.1-dev,images/000574.png,1,0.8243540525436401,1
+lvp,no-extra,FLUX.1-dev,images/000203.png,1,0.8867525458335876,1
+lvp,no-extra,FLUX.1-dev,images/000733.png,1,1.1525705303938594e-05,0
+lvp,no-extra,FLUX.1-dev,images/000665.png,1,0.13293184340000153,0
+lvp,no-extra,FLUX.1-dev,images/000718.png,1,0.004164792597293854,0
+lvp,no-extra,FLUX.1-dev,images/000429.png,1,0.7060999870300293,1
+lvp,no-extra,FLUX.1-dev,images/000225.png,1,0.0603141114115715,0
+lvp,no-extra,FLUX.1-dev,images/000459.png,1,0.9219661951065063,1
+lvp,no-extra,FLUX.1-dev,images/000603.png,1,0.5926292538642883,1
+lvp,no-extra,FLUX.1-dev,images/000284.png,1,0.004742687568068504,0
+lvp,no-extra,FLUX.1-dev,images/000006.png,1,0.6303711533546448,1
+lvp,no-extra,FLUX.1-dev,images/000777.png,1,0.49968692660331726,0
+lvp,no-extra,FLUX.1-dev,images/000163.png,1,0.9985462427139282,1
+lvp,no-extra,FLUX.1-dev,images/000714.png,1,0.1890975832939148,0
+lvp,no-extra,FLUX.1-dev,images/000348.png,1,0.0031216773204505444,0
+lvp,no-extra,FLUX.1-dev,images/000159.png,1,0.4953301250934601,0
+lvp,no-extra,FLUX.1-dev,images/000220.png,1,0.6742801070213318,1
+lvp,no-extra,FLUX.1-dev,images/000781.png,1,0.0012243288801982999,0
+lvp,no-extra,FLUX.1-dev,images/000344.png,1,0.02709723263978958,0
+lvp,no-extra,FLUX.1-dev,images/000094.png,1,0.99822598695755,1
+lvp,no-extra,FLUX.1-dev,images/000389.png,1,0.0004306561895646155,0
+lvp,no-extra,FLUX.1-dev,images/000099.png,1,0.9899864792823792,1
+lvp,no-extra,FLUX.1-dev,images/000367.png,1,0.5724080204963684,1
+lvp,no-extra,FLUX.1-dev,images/000352.png,1,0.039097364991903305,0
+lvp,no-extra,FLUX.1-dev,images/000618.png,1,0.04137030616402626,0
+lvp,no-extra,FLUX.1-dev,images/000270.png,1,0.001310917898081243,0
+lvp,no-extra,FLUX.2-dev,images/000654.png,1,0.6549720764160156,1
+lvp,no-extra,FLUX.2-dev,images/000114.png,1,0.13766540586948395,0
+lvp,no-extra,FLUX.2-dev,images/000025.png,1,0.9964472651481628,1
+lvp,no-extra,FLUX.2-dev,images/000759.png,1,0.8844203948974609,1
+lvp,no-extra,FLUX.2-dev,images/000281.png,1,0.20778658986091614,0
+lvp,no-extra,FLUX.2-dev,images/000250.png,1,0.0011819555656984448,0
+lvp,no-extra,FLUX.2-dev,images/000228.png,1,0.35128235816955566,0
+lvp,no-extra,FLUX.2-dev,images/000142.png,1,0.0030954754911363125,0
+lvp,no-extra,FLUX.2-dev,images/000754.png,1,0.03274175897240639,0
+lvp,no-extra,FLUX.2-dev,images/000104.png,1,0.9985528588294983,1
+lvp,no-extra,FLUX.2-dev,images/000692.png,1,0.0035015263129025698,0
+lvp,no-extra,FLUX.2-dev,images/000758.png,1,0.009810798801481724,0
+lvp,no-extra,FLUX.2-dev,images/000558.png,1,0.118502177298069,0
+lvp,no-extra,FLUX.2-dev,images/000089.png,1,0.9780594706535339,1
+lvp,no-extra,FLUX.2-dev,images/000604.png,1,0.9665565490722656,1
+lvp,no-extra,FLUX.2-dev,images/000432.png,1,0.6163887977600098,1
+lvp,no-extra,FLUX.2-dev,images/000032.png,1,0.28971996903419495,0
+lvp,no-extra,FLUX.2-dev,images/000030.png,1,0.14347659051418304,0
+lvp,no-extra,FLUX.2-dev,images/000095.png,1,0.01117315236479044,0
+lvp,no-extra,FLUX.2-dev,images/000223.png,1,0.07025552541017532,0
+lvp,no-extra,FLUX.2-dev,images/000238.png,1,0.6807391047477722,1
+lvp,no-extra,FLUX.2-dev,images/000517.png,1,0.033689945936203,0
+lvp,no-extra,FLUX.2-dev,images/000616.png,1,0.6038901805877686,1
+lvp,no-extra,FLUX.2-dev,images/000027.png,1,0.0825609490275383,0
+lvp,no-extra,FLUX.2-dev,images/000574.png,1,0.6087232232093811,1
+lvp,no-extra,FLUX.2-dev,images/000203.png,1,0.9282621741294861,1
+lvp,no-extra,FLUX.2-dev,images/000733.png,1,0.04418901354074478,0
+lvp,no-extra,FLUX.2-dev,images/000665.png,1,0.003628121456131339,0
+lvp,no-extra,FLUX.2-dev,images/000718.png,1,0.012482644990086555,0
+lvp,no-extra,FLUX.2-dev,images/000429.png,1,0.0010469211265444756,0
+lvp,no-extra,FLUX.2-dev,images/000225.png,1,0.0034852188546210527,0
+lvp,no-extra,FLUX.2-dev,images/000459.png,1,0.06473428755998611,0
+lvp,no-extra,FLUX.2-dev,images/000603.png,1,0.002719653071835637,0
+lvp,no-extra,FLUX.2-dev,images/000284.png,1,0.7742559313774109,1
+lvp,no-extra,FLUX.2-dev,images/000006.png,1,0.05640585348010063,0
+lvp,no-extra,FLUX.2-dev,images/000777.png,1,0.003575576702132821,0
+lvp,no-extra,FLUX.2-dev,images/000163.png,1,0.7169857621192932,1
+lvp,no-extra,FLUX.2-dev,images/000714.png,1,0.07078412175178528,0
+lvp,no-extra,FLUX.2-dev,images/000348.png,1,0.11845363676548004,0
+lvp,no-extra,FLUX.2-dev,images/000159.png,1,0.03299028053879738,0
+lvp,no-extra,FLUX.2-dev,images/000220.png,1,0.052540767937898636,0
+lvp,no-extra,FLUX.2-dev,images/000781.png,1,0.00039159541483968496,0
+lvp,no-extra,FLUX.2-dev,images/000344.png,1,0.0008466810686513782,0
+lvp,no-extra,FLUX.2-dev,images/000094.png,1,0.006374971941113472,0
+lvp,no-extra,FLUX.2-dev,images/000389.png,1,0.000421312142862007,0
+lvp,no-extra,FLUX.2-dev,images/000099.png,1,0.00019366396008990705,0
+lvp,no-extra,FLUX.2-dev,images/000367.png,1,0.023463094606995583,0
+lvp,no-extra,FLUX.2-dev,images/000352.png,1,0.0209649708122015,0
+lvp,no-extra,FLUX.2-dev,images/000618.png,1,0.0001929905847646296,0
+lvp,no-extra,FLUX.2-dev,images/000270.png,1,0.005997924599796534,0
+lvp,no-extra,Qwen-Image,images/000654.png,1,0.009822534397244453,0
+lvp,no-extra,Qwen-Image,images/000114.png,1,0.12082046270370483,0
+lvp,no-extra,Qwen-Image,images/000025.png,1,0.6664923429489136,1
+lvp,no-extra,Qwen-Image,images/000759.png,1,0.4999990463256836,0
+lvp,no-extra,Qwen-Image,images/000281.png,1,0.9587771892547607,1
+lvp,no-extra,Qwen-Image,images/000250.png,1,0.6899360418319702,1
+lvp,no-extra,Qwen-Image,images/000228.png,1,0.8231869339942932,1
+lvp,no-extra,Qwen-Image,images/000142.png,1,0.7322360873222351,1
+lvp,no-extra,Qwen-Image,images/000754.png,1,0.9995874762535095,1
+lvp,no-extra,Qwen-Image,images/000104.png,1,0.014431341551244259,0
+lvp,no-extra,Qwen-Image,images/000692.png,1,0.9358323812484741,1
+lvp,no-extra,Qwen-Image,images/000758.png,1,0.564926266670227,1
+lvp,no-extra,Qwen-Image,images/000558.png,1,0.03538462147116661,0
+lvp,no-extra,Qwen-Image,images/000089.png,1,0.00807253085076809,0
+lvp,no-extra,Qwen-Image,images/000604.png,1,0.597670316696167,1
+lvp,no-extra,Qwen-Image,images/000432.png,1,0.3349309265613556,0
+lvp,no-extra,Qwen-Image,images/000032.png,1,0.9983583092689514,1
+lvp,no-extra,Qwen-Image,images/000030.png,1,0.07312635332345963,0
+lvp,no-extra,Qwen-Image,images/000095.png,1,0.5523936748504639,1
+lvp,no-extra,Qwen-Image,images/000223.png,1,0.37141990661621094,0
+lvp,no-extra,Qwen-Image,images/000238.png,1,0.0360870435833931,0
+lvp,no-extra,Qwen-Image,images/000517.png,1,0.0011908200103789568,0
+lvp,no-extra,Qwen-Image,images/000616.png,1,0.0024946173653006554,0
+lvp,no-extra,Qwen-Image,images/000027.png,1,0.4486355781555176,0
+lvp,no-extra,Qwen-Image,images/000574.png,1,0.03138149529695511,0
+lvp,no-extra,Qwen-Image,images/000203.png,1,0.781996488571167,1
+lvp,no-extra,Qwen-Image,images/000733.png,1,0.9890333414077759,1
+lvp,no-extra,Qwen-Image,images/000665.png,1,0.4300243854522705,0
+lvp,no-extra,Qwen-Image,images/000718.png,1,0.9776121377944946,1
+lvp,no-extra,Qwen-Image,images/000429.png,1,0.09229639917612076,0
+lvp,no-extra,Qwen-Image,images/000225.png,1,0.0849311500787735,0
+lvp,no-extra,Qwen-Image,images/000459.png,1,0.03335146978497505,0
+lvp,no-extra,Qwen-Image,images/000603.png,1,0.12862549722194672,0
+lvp,no-extra,Qwen-Image,images/000284.png,1,0.6576983332633972,1
+lvp,no-extra,Qwen-Image,images/000006.png,1,0.9529391527175903,1
+lvp,no-extra,Qwen-Image,images/000777.png,1,0.05712879076600075,0
+lvp,no-extra,Qwen-Image,images/000163.png,1,0.12477928400039673,0
+lvp,no-extra,Qwen-Image,images/000714.png,1,0.6728618741035461,1
+lvp,no-extra,Qwen-Image,images/000348.png,1,0.9354583621025085,1
+lvp,no-extra,Qwen-Image,images/000159.png,1,0.004870566539466381,0
+lvp,no-extra,Qwen-Image,images/000220.png,1,0.04445398226380348,0
+lvp,no-extra,Qwen-Image,images/000781.png,1,0.383324533700943,0
+lvp,no-extra,Qwen-Image,images/000344.png,1,0.12115563452243805,0
+lvp,no-extra,Qwen-Image,images/000094.png,1,0.002975224982947111,0
+lvp,no-extra,Qwen-Image,images/000389.png,1,0.4899429976940155,0
+lvp,no-extra,Qwen-Image,images/000099.png,1,0.0006585521623492241,0
+lvp,no-extra,Qwen-Image,images/000367.png,1,0.004332579672336578,0
+lvp,no-extra,Qwen-Image,images/000352.png,1,0.059231169521808624,0
+lvp,no-extra,Qwen-Image,images/000618.png,1,0.005885112565010786,0
+lvp,no-extra,Qwen-Image,images/000270.png,1,0.28996747732162476,0
+lvp,no-extra,Nano Banana Pro,image_0164.png,1,0.004710877779871225,0
+lvp,no-extra,Nano Banana Pro,image_0029.png,1,0.03073418140411377,0
+lvp,no-extra,Nano Banana Pro,image_0007.png,1,2.6783123757923022e-05,0
+lvp,no-extra,Nano Banana Pro,image_0190.png,1,0.34834936261177063,0
+lvp,no-extra,Nano Banana Pro,image_0071.png,1,0.3356192409992218,0
+lvp,no-extra,Nano Banana Pro,image_0063.png,1,0.4787159264087677,0
+lvp,no-extra,Nano Banana Pro,image_0058.png,1,0.04768143966794014,0
+lvp,no-extra,Nano Banana Pro,image_0036.png,1,0.11172562092542648,0
+lvp,no-extra,Nano Banana Pro,image_0189.png,1,0.9762476682662964,1
+lvp,no-extra,Nano Banana Pro,image_0027.png,1,0.0043146344833076,0
+lvp,no-extra,Nano Banana Pro,image_0174.png,1,0.6183738112449646,1
+lvp,no-extra,Nano Banana Pro,image_0140.png,1,0.08824817091226578,0
+lvp,no-extra,Nano Banana Pro,image_0023.png,1,0.948919415473938,1
+lvp,no-extra,Nano Banana Pro,image_0152.png,1,0.49730828404426575,0
+lvp,no-extra,Nano Banana Pro,image_0109.png,1,0.5581818222999573,1
+lvp,no-extra,Nano Banana Pro,image_0009.png,1,0.0003800787089858204,0
+lvp,no-extra,Nano Banana Pro,image_0008.png,1,0.027745528146624565,0
+lvp,no-extra,Nano Banana Pro,image_0024.png,1,0.8938760161399841,1
+lvp,no-extra,Nano Banana Pro,image_0056.png,1,0.8112709522247314,1
+lvp,no-extra,Nano Banana Pro,image_0060.png,1,0.9592190980911255,1
+lvp,no-extra,Nano Banana Pro,image_0130.png,1,0.04776361212134361,0
+lvp,no-extra,Nano Banana Pro,image_0155.png,1,0.021198486909270287,0
+lvp,no-extra,Nano Banana Pro,image_0198.png,1,0.001715298742055893,0
+lvp,no-extra,Nano Banana Pro,image_0144.png,1,0.9920775294303894,1
+lvp,no-extra,Nano Banana Pro,image_0051.png,1,0.3244878351688385,0
+lvp,no-extra,Nano Banana Pro,image_0167.png,1,0.8306014537811279,1
+lvp,no-extra,Nano Banana Pro,image_0192.png,1,0.6138277649879456,1
+lvp,no-extra,Nano Banana Pro,image_0108.png,1,0.005105664022266865,0
+lvp,no-extra,Nano Banana Pro,image_0057.png,1,0.3954636752605438,0
+lvp,no-extra,Nano Banana Pro,image_0115.png,1,0.941199779510498,1
+lvp,no-extra,Nano Banana Pro,image_0151.png,1,0.08385975658893585,0
+lvp,no-extra,Nano Banana Pro,image_0072.png,1,0.0817360207438469,0
+lvp,no-extra,Nano Banana Pro,image_0002.png,1,0.9475014209747314,1
+lvp,no-extra,Nano Banana Pro,image_0041.png,1,0.03475179150700569,0
+lvp,no-extra,Nano Banana Pro,image_0186.png,1,0.9073306918144226,1
+lvp,no-extra,Nano Banana Pro,image_0088.png,1,0.905979573726654,1
+lvp,no-extra,Nano Banana Pro,image_0169.png,1,0.14005932211875916,0
+lvp,no-extra,Nano Banana Pro,image_0040.png,1,0.9906065464019775,1
+lvp,no-extra,Nano Banana Pro,image_0182.png,1,0.9033888578414917,1
+lvp,no-extra,Nano Banana Pro,image_0087.png,1,0.616494357585907,1
+lvp,no-extra,Nano Banana Pro,image_0191.png,1,0.4561663866043091,0
+lvp,no-extra,Nano Banana Pro,image_0183.png,1,0.14743880927562714,0
+lvp,no-extra,Nano Banana Pro,image_0098.png,1,0.9738394021987915,1
+lvp,no-extra,Nano Banana Pro,image_0025.png,1,0.7975545525550842,1
+lvp,no-extra,Nano Banana Pro,image_0092.png,1,0.00142150919418782,0
+lvp,no-extra,Nano Banana Pro,image_0089.png,1,0.9986099004745483,1
+lvp,no-extra,Nano Banana Pro,image_0068.png,1,0.4354611933231354,0
+lvp,no-extra,Nano Banana Pro,image_0012.png,1,0.09518168121576309,0
+lvp,no-extra,Nano Banana Pro,image_0118.png,1,0.4836178123950958,0
+lvp,no-extra,Nano Banana Pro,image_0138.png,1,0.9767196178436279,1
