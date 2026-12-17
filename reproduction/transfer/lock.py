@@ -27,7 +27,7 @@ if __name__=='__main__':
         # Midpoint, exactly six of sixty calibration photos above threshold.
         threshold=np.sort(sc)[-7:-5].mean()
         assert len(sc)==60 and (sc>=threshold).sum()==6
-        cuts[name]=dict(config=setting,weight=weight,threshold=threshold)
+        cuts[name]=dict(config=setting,weight=weight,threshold=float(threshold))
     (ROOT/'locked.json').write_text(json.dumps(cuts,indent=2)+'\n')
     # Save extracted descriptors for reproducing fit/metrics without raw downloads.
     np.savez_compressed(ROOT/'inputs.npz',**d)

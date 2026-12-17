@@ -1,0 +1,47 @@
+{
+  "v4": {
+    "config": null,
+    "weight": 0,
+    "threshold": 3.794278860092163
+  },
+  "v5": {
+    "config": [
+      "sdxl",
+      "both",
+      "linear",
+      0.1
+    ],
+    "weight": 0.1,
+    "threshold": -1.0214868361244271
+  },
+  "native_only": {
+    "config": [
+      "sdxl",
+      "both",
+      "linear",
+      0.0
+    ],
+    "weight": 0.0,
+    "threshold": -1.1801258771109062
+  },
+  "mixed": {
+    "config": [
+      "mixed",
+      "both",
+      "rbf",
+      0.1
+    ],
+    "weight": 0.1,
+    "threshold": -0.26873849661746874
+  },
+  "adapted": {
+    "config": [
+      "all4",
+      "both",
+      "linear",
+      0.1
+    ],
+    "weight": 0.1,
+    "threshold": -0.8801570846726587
+  }
+}
