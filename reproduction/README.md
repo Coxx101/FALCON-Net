@@ -1,10 +1,28 @@
 # FALCON-Net 课程复现
 
-本目录包含抽样图像、划分清单、三组权重、训练日志、逐图预测、图表及中文实验报告。使用 Python 3.12，在解压后的项目目录执行。建议先创建独立虚拟环境。
+本目录收录五个阶段的代码、七份训练权重、数据清单、逐图预测、图表和报告。原始图像与训练集裁剪需从各阶段列出的数据源重建。下文及子目录文档中的项目根目录均指 `reproduction/`。版本标签保留各阶段实验快照，权重在后续提交中集中加入，请用 main 分支运行。
+
+## 快速开始
+
+使用 Python 3.12 和独立虚拟环境。从仓库根目录进入本目录，安装 CPU 版本依赖。V5 可直接检测短边至少 512 像素的自备图像，也可只用已保存的特征复算结果。
 
 ```bash
+cd reproduction
 python -m pip install torch==2.7.1 --index-url https://download.pytorch.org/whl/cpu
-python -m pip install -r requirements.txt
+python -m pip install -r requirements.txt -r jpeg/requirements-extra.txt
+sha256sum -c weights.sha256
+python transfer/predict.py /path/to/image.jpg
+python transfer/verify.py
+```
+
+[V5 复核](transfer/README.md)中，预先选定的流程在 Z-Image-Turbo 和 Flickr2K 各 50 张图上准确率为 68%，原流程为 43%。样本量小，图像格式和来源有差异，不能据此判断任意图片真伪。参见[交互图表构建说明](viewer/README.md)。
+
+## V1 CIFAKE 基线
+
+下载下方列出的 CIFAKE 归档，在本目录重建样本后运行。
+
+```bash
+python sample.py /path/to/cifake.zip
 python run.py data/test/REAL/0.jpg
 python evaluate.py
 ```
@@ -21,7 +39,7 @@ python evaluate.py
 - run.py 提供训练、加载、输入预处理及推理。both、inp、lvp 分别代表双分支、仅频域、仅纹理。对应的 .csv 记录每轮训练情况，.pt 是最佳验证权重。
 - evaluate.py 使用固定权重评估。metrics.csv 中 tn、fp、fn、tp 依次是真实正确、真实误报、生成漏检、生成正确。predictions.csv 按测试路径匹配同一张图片。0 为真实，1 为生成。
 - features.png 固定展示每类前两张原图。INP 和 LVP 分别按 RGB 三通道均值绘制，每列共享色标。绿色表示正确，红色表示错误。accuracy.png 虚线是均衡测试集的 50% 参考线。
-- manifest.csv 保存原始路径、标签和解码后 RGB 的 SHA-256。可选执行 python sample.py /path/to/cifake.zip 重新抽样，原始归档 SHA-256 为 1839206c1462371f5c885eda1660b448ea7abf52ee81fcc71e5e4651a4a11389。随包样本已可直接使用。
+- manifest.csv 保存原始路径、标签和解码后 RGB 的 SHA-256。可选执行 python sample.py /path/to/cifake.zip 重新抽样，原始归档 SHA-256 为 1839206c1462371f5c885eda1660b448ea7abf52ee81fcc71e5e4651a4a11389。
 
 ## 来源及适用范围
 
@@ -31,7 +49,7 @@ python evaluate.py
 
 ## 高分辨率实验
 
-参见 [高分辨率实验报告](highres/README.md)。上面的训练与评估命令仅适用于 CIFAKE。两个实验分别保存权重。Git 标签 v1.0-cifake 为基线，v2.0-highres 为配对实验。Git 不跟踪数据和权重，随包文件可直接评估。
+参见 [高分辨率实验报告](highres/README.md)。上面的训练与评估命令仅适用于 CIFAKE。两个实验分别保存权重。Git 标签 v1.0-cifake 为基线，v2.0-highres 为配对实验。
 
 ## JPEG 编码历史与分支实验
 

@@ -19,7 +19,7 @@ Q90、双分支、固定阈值 0.5 时，SDXL 参照组检出 43/50。新图共 
 
 ## 运行
 
-在项目根目录安装 requirements.txt 和 jpeg/requirements-extra.txt。已有得分可直接执行 python generators/summarize.py。项目包中包含三组权重和无损保存的中心裁剪，python generators/test_new.py 会复核旧预测并重跑主测试。需要整张源图时依次执行以下命令，原始下载目录由用户指定。
+在项目根目录安装 requirements.txt 和 jpeg/requirements-extra.txt。已有得分可直接执行 python generators/summarize.py。重建测试输入后，python generators/test_new.py 会复核旧预测并重跑主测试。需要整张源图时依次执行以下命令，原始下载目录由用户指定。
 
 ```bash
 python generators/fetch.py ../raw-generators
@@ -28,4 +28,4 @@ python generators/full_frame.py ../raw-generators
 python generators/summarize.py
 ```
 
-完整权重和裁剪存于项目包，Git 仅跟踪脚本、来源清单及结果。Git 单独恢复还需按此前说明重建训练和测试数据及模型。原始整图不随包分发。
+main 分支包含权重。请先按 highres 和 jpeg 的说明恢复原有测试输入，再使用 fetch.py 获取新样本。

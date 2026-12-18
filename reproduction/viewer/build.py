@@ -27,3 +27,4 @@ for key in result:
     shutil.copy(study/(key+'summary.csv'),out/('v5-'+key+'summary.csv'))
 for name in ('references.html','references.pdf','FALCON.bib','references.md'):
     shutil.copy(root/'references'/name,out/name)
+shutil.copy(study/'README.md',out/'transfer-notes.md')

@@ -1,5 +1,11 @@
 # FALCON-Net-Feature-Aggregation-of-Local-Patterns-for-AI-Generated-Image-Detection
 
+> **[独立复现与扩展实验 / Reproduction and extensions](reproduction/README.md)**
+>
+> [V5 跨生成器复核](reproduction/transfer/README.md) · [JPEG 实验报告](reproduction/jpeg/JPEG-study.pdf) · [交互图表](reproduction/viewer/README.md) · [25 篇参考文献](reproduction/references/references.md)
+>
+> The independent study under `reproduction/` includes CPU inference, trained weights and evaluation records. The original FALCON-Net project description follows below.
+
 
 
 ## 📖 Abstract

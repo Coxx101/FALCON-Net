@@ -22,7 +22,7 @@
 <p>V4 用 SDXL 与 Unsplash。V5 基础版使用同样的训练图，加入原分辨率特征。混合版增加 FLUX.1、Qwen-Image 各 50 张与 DIV2K 照片 30 张。适配版再增加 FLUX.2 和 Nano Banana Pro 各 50 张，训练图均与测试图分离。</p>
 <p>V4 默认阈值为 0.5。其余版本各自在同一批 60 张校准照片上将误报控制在 6 张，之后固定阈值。切换预编码会同时改变表中所有模型的输入，原 FALCON-Net 分支始终按 160 像素 Q90 处理。</p>
 <p>独立复核前已选定适配版加预编码。其余结果用于对照。独立组生成图与照片分别来自 WebP 和 PNG，不同来源及编码历史可能影响分数。</p></details>
-<footer><a href="FALCON-v5.zip" download>下载 V5 项目与模型 ↓</a><a href="FALCON-v5.bundle" download>Git 历史 ↓</a><a href="transfer-notes.md" download>实验记录 ↓</a><a href="FALCON-refs.bundle" download>含文献的 Git 归档 ↓</a></footer>
+<footer><a href="transfer-notes.md" download>实验记录 ↓</a><a href="https://github.com/Coxx101/FALCON-Net/tree/main/reproduction">GitHub 项目与权重 ↗</a></footer>
 </main>
 <script>
 const data=__DATA__, get=id=>document.getElementById(id);

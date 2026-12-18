@@ -2,7 +2,7 @@
 
 ## 最值得关注的结果
 
-独立复核使用 [Z-Image-Turbo](https://huggingface.co/datasets/lrzjason/ZImageTurboGen) 和 [Flickr2K](https://huggingface.co/datasets/yangtao9009/Flickr2K) 各 50 张。两组在确认方案前均未参与模型拟合、调参和阈值选择。旧流程为 V4 原版默认阈值，新流程为 adapted 适配版、先编码 Q90，按外部探索结果选定并在 Git 提交 bb0e253 中记录。
+独立复核使用 [Z-Image-Turbo](https://huggingface.co/datasets/lrzjason/ZImageTurboGen) 和 [Flickr2K](https://huggingface.co/datasets/yangtao9009/Flickr2K) 各 50 张。两组在确认方案前均未参与模型拟合、调参和阈值选择。旧流程为 V4 原版默认阈值，新流程为 adapted 适配版、先编码 Q90，按外部探索结果选定并在 Git 提交 [5a8e49a](https://github.com/Coxx101/FALCON-Net/commit/5a8e49a2e1627c9b501c91e5ce40b39f572acb26) 中记录。
 
 |流程|检出 / 50|漏检|误报 / 50|准确率|ROC AUC|
 |---|---:|---:|---:|---:|---:|
@@ -26,7 +26,7 @@
 
 ## 怎样看三组实验
 
-**主测试**用了 200 张全新生成图和 160 张照片。生成器来源沿用 generators/manifest.csv 固定版本，换了 50 条不同于前次的提示词，三组 GenEval2 提示词逐条配对，Nano Banana Pro 独立抽取。照片包含 100 张未使用的 Unsplash 和 60 张 DIV2K。另用 50 张 Unsplash 与 10 张 DIV2K 的得分独立校准每版阈值，让各自误报 6 张，固定后用于所有测试。配置与阈值在终测前提交为 1a25942。
+**主测试**用了 200 张全新生成图和 160 张照片。生成器来源沿用 generators/manifest.csv 固定版本，换了 50 条不同于前次的提示词，三组 GenEval2 提示词逐条配对，Nano Banana Pro 独立抽取。照片包含 100 张未使用的 Unsplash 和 60 张 DIV2K。另用 50 张 Unsplash 与 10 张 DIV2K 的得分独立校准每版阈值，让各自误报 6 张，固定后用于所有测试。配置与阈值在终测前提交为 [0dd1f56](https://github.com/Coxx101/FALCON-Net/commit/0dd1f567a304ec6f1a394dfe7e00222e1696e54b)。
 
 |流程（不加预编码）|检出 / 200|误报 / 160|AUC|
 |---|---:|---:|---:|
@@ -53,7 +53,7 @@ python transfer/predict.py /path/to/image.jpg --variant v5 --original
 python transfer/verify.py
 ```
 
-verify.py 会从保存的特征和参数重算各表，比较结果后写回。Git 不保存神经网络权重，实际单图运行请用完整项目包。inputs.npz、external_inputs.npz、confirm_inputs.npz 保存所需特征和原模型分数，其他 npz 保存新增模型参数。summary.csv、external_summary.csv、confirm_summary.csv 对应三组实验，相关 scores 文件含逐图输出。cal 为校准阈值，roc10 为描述性 ROC 对照。主表中每种生成器 AUC 对全部照片、每种照片来源 AUC 对全部生成图计算。
+verify.py 会从保存的特征和参数重算各表，比较结果后写回。main 分支包含单图推理所需的 highres/160/both.pt。inputs.npz、external_inputs.npz、confirm_inputs.npz 保存所需特征和原模型分数，其他 npz 保存新增模型参数。summary.csv、external_summary.csv、confirm_summary.csv 对应三组实验，相关 scores 文件含逐图输出。cal 为校准阈值，roc10 为描述性 ROC 对照。主表中每种生成器 AUC 对全部照片、每种照片来源 AUC 对全部生成图计算。
 
 ### 从源图重建
 

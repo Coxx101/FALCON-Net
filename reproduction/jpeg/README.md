@@ -30,7 +30,7 @@ python sensitivity.py
 
 如从完整项目包重新推理，请先运行 python evaluate.py。只评估一个模型时可以传入 both、inp 或 lvp。权重在 ../highres/160，重新训练单分支使用 python train_branches.py。训练、推理和统计均覆盖同名结果，建议在副本内进行。
 
-若只使用 Git 历史，需要先按上一级 highres 说明从原始归档恢复数据和双分支权重，在本目录执行 python prepare.py /path/to/hr.zip 重建测试输入，再训练单分支、推理和统计。Git 不包含数据及模型权重。报告文字针对本次归档，重新训练后应核对数字再使用。report.py 生成归档版图表，Linux 默认使用 Noto Sans CJK，其他系统可用 CJK_REGULAR 和 CJK_BOLD 指定字体文件。
+main 分支包含三组权重。请按 highres 说明恢复数据，并在本目录执行 python prepare.py /path/to/hr.zip 重建测试输入后再推理和统计。报告文字针对本次归档，重新训练后应核对数字再使用。report.py 生成归档版图表，Linux 默认使用 Noto Sans CJK，其他系统可用 CJK_REGULAR 和 CJK_BOLD 指定字体文件。
 
 ## 本次运行要点
 
