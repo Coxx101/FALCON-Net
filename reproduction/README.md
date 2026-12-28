@@ -1,5 +1,7 @@
 # FALCON-Net 课程复现
 
+[课程报告与结果表](report/) · [**整包下载（13.2 MB）**](https://raw.githubusercontent.com/Coxx101/FALCON-Net/v5.1-report/reproduction/report/FALCON-all.zip) · [Word](https://raw.githubusercontent.com/Coxx101/FALCON-Net/v5.1-report/reproduction/report/FALCON-report.docx) · [PDF](https://raw.githubusercontent.com/Coxx101/FALCON-Net/v5.1-report/reproduction/report/FALCON-report.pdf) · [实验数据与复算代码](https://raw.githubusercontent.com/Coxx101/FALCON-Net/v5.1-report/reproduction/report/FALCON-data.zip)
+
 本目录收录五个阶段的代码、七份训练权重、数据清单、逐图预测、图表和报告。原始图像与训练集裁剪需从各阶段列出的数据源重建。下文及子目录文档中的项目根目录均指 `reproduction/`。版本标签保留各阶段实验快照，权重在后续提交中集中加入，请用 main 分支运行。
 
 ## 快速开始

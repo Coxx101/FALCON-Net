@@ -1,5 +1,7 @@
 # FALCON-Net-Feature-Aggregation-of-Local-Patterns-for-AI-Generated-Image-Detection
 
+> [V5 课程报告](reproduction/report/) · [**整包下载（13.2 MB）**](https://raw.githubusercontent.com/Coxx101/FALCON-Net/v5.1-report/reproduction/report/FALCON-all.zip) · [Word](https://raw.githubusercontent.com/Coxx101/FALCON-Net/v5.1-report/reproduction/report/FALCON-report.docx) · [PDF](https://raw.githubusercontent.com/Coxx101/FALCON-Net/v5.1-report/reproduction/report/FALCON-report.pdf) · [实验数据与复算代码](https://raw.githubusercontent.com/Coxx101/FALCON-Net/v5.1-report/reproduction/report/FALCON-data.zip)
+
 > **[独立复现与扩展实验 / Reproduction and extensions](reproduction/README.md)**
 >
 > [V5 跨生成器复核](reproduction/transfer/README.md) · [JPEG 实验报告](reproduction/jpeg/JPEG-study.pdf) · [交互图表](reproduction/viewer/README.md) · [25 篇参考文献](reproduction/references/references.md)
